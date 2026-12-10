@@ -1,7 +1,7 @@
-# Elghamry-1 (`ELG-1`) — `Gaia DR4 1382999264817481088`
+# ELG-1 — `Gaia DR4 1382999264817481088`
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Designation:** `Elghamry-1` (`ELG-1`) · `Gaia DR4 1382999264817481088` · `WISEA J155337.86+402844.9`  
+**Designation:** `ELG-1` · `Gaia DR4 1382999264817481088` · `WISEA J155337.86+402844.9`  
 **Coordinates (ICRS, J2016.0):** `RA = 238.407615°`, `Dec = +40.479216°` (`l = 64.59°`, `b = +50.36°`)  
 **Distance:** `171.79 ± 0.71 pc` (`ϖ = 5.821 ± 0.024 mas`, `RUWE = 1.012`)
 
@@ -14,7 +14,7 @@ A kinematically mature (`v_tan = 55.4 km/s`), UV-faint (`GALEX NUV = 2.61σ`), r
 
 ## Verification Plate
 
-![Elghamry-1 Verification Plate](figures/elg1_verification_plate.png)
+![ELG-1 Verification Plate](figures/elg1_verification_plate.png)
 
 ## Reproduce Offline
 

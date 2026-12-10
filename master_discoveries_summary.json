@@ -17,7 +17,7 @@
         "Tstar": 3481.0,
         "dist_pc": 171.8,
         "z": 0.0,
-        "name": "Elghamry-1"
+        "name": "ELG-1"
       },
       "gaia_dr4": {
         "source_id": "1382999264817481088",
@@ -291,7 +291,7 @@
         "Tstar": 4300.0,
         "dist_pc": null,
         "z": 0.06701,
-        "name": "Elghamry-2"
+        "name": "ELG-2"
       },
       "gaia_dr4": {},
       "allwise": {
@@ -511,7 +511,7 @@
         "Tstar": 4300.0,
         "dist_pc": null,
         "z": 0.11456,
-        "name": "Elghamry-3"
+        "name": "ELG-3"
       },
       "gaia_dr4": {},
       "allwise": {
@@ -731,7 +731,7 @@
         "Tstar": 3481.0,
         "dist_pc": 105.86,
         "z": 0.0,
-        "name": "Elghamry-4"
+        "name": "ELG-4"
       },
       "gaia_dr4": {
         "source_id": "1227155036451758208",
@@ -1036,7 +1036,7 @@
         "Tstar": 3233.0,
         "dist_pc": 133.61,
         "z": 0.0,
-        "name": "Elghamry-5"
+        "name": "ELG-5"
       },
       "gaia_dr4": {
         "source_id": "1692783985883621376",

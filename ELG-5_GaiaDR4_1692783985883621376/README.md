@@ -1,7 +1,7 @@
-# Elghamry-5 (`ELG-5`) — `Gaia DR4 1692783985883621376`
+# ELG-5 — `Gaia DR4 1692783985883621376`
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Designation:** `Elghamry-5` (`ELG-5`) · `Gaia DR4 1692783985883621376` · `WISEA J120432.28+763304.8`  
+**Designation:** `ELG-5` · `Gaia DR4 1692783985883621376` · `WISEA J120432.28+763304.8`  
 **Coordinates (ICRS, J2016.0):** `RA = 181.134115°`, `Dec = +76.551309°` (`l = 126.48°`, `b = +40.25°`)  
 **Distance:** `133.61 ± 0.24 pc` (`ϖ = 7.485 ± 0.013 mas`, `RUWE = 1.066`)
 
@@ -14,7 +14,7 @@ A gyrochronologically ancient (`P_rot = 51.34 d` → `~5 Gyr`), kinematically ma
 
 ## Verification Plate
 
-![Elghamry-5 Verification Plate](figures/elg5_verification_plate.png)
+![ELG-5 Verification Plate](figures/elg5_verification_plate.png)
 
 ## Reproduce Offline
 

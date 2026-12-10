@@ -1,7 +1,7 @@
-# Elghamry-3 (`ELG-3`) — `SDSS J115942.61+674249.7`
+# ELG-3 — `SDSS J115942.61+674249.7`
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Designation:** `Elghamry-3` (`ELG-3`) · `SDSS J115942.61+674249.7` · `WISEA J115942.61+674249.7`  
+**Designation:** `ELG-3` · `SDSS J115942.61+674249.7` · `WISEA J115942.61+674249.7`  
 **Coordinates (ICRS):** `RA = 179.92737°`, `Dec = +67.71381°`  
 **Redshift:** `z = 0.11456` (`D_L ≈ 533 Mpc`, `log M* = 11.05` / `1.1 × 10¹¹ M_☉`, `fracDeV = 1.00`, `C = 3.02`)
 
@@ -14,7 +14,7 @@
 
 ## Verification Plate
 
-![Elghamry-3 Verification Plate](figures/elg3_verification_plate.png)
+![ELG-3 Verification Plate](figures/elg3_verification_plate.png)
 
 ## Reproduce Offline
 

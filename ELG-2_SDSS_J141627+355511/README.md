@@ -1,7 +1,7 @@
-# Elghamry-2 (`ELG-2`) — `SDSS J141627.18+355511.0`
+# ELG-2 — `SDSS J141627.18+355511.0`
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Designation:** `Elghamry-2` (`ELG-2`) · `SDSS J141627.18+355511.0` · `DESI J214.1133+35.9196`  
+**Designation:** `ELG-2` · `SDSS J141627.18+355511.0` · `DESI J214.1133+35.9196`  
 **Coordinates (ICRS):** `RA = 214.11333°`, `Dec = +35.91965°`  
 **Redshift:** `z = 0.06701` (`D_L ≈ 301 Mpc`, `log M* = 10.36`, `fracDeV = 0.966`, `C = 2.79`)
 
@@ -14,7 +14,7 @@
 
 ## Verification Plate
 
-![Elghamry-2 Verification Plate](figures/elg2_verification_plate.png)
+![ELG-2 Verification Plate](figures/elg2_verification_plate.png)
 
 ## Reproduce Offline
 

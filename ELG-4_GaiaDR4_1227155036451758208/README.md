@@ -1,7 +1,7 @@
-# Elghamry-4 (`ELG-4`) — `Gaia DR4 1227155036451758208`
+# ELG-4 — `Gaia DR4 1227155036451758208`
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Designation:** `Elghamry-4` (`ELG-4`) · `Gaia DR4 1227155036451758208` · `WISEA J141635.61+135935.0` · `ZTF18abdinfj`  
+**Designation:** `ELG-4` · `Gaia DR4 1227155036451758208` · `WISEA J141635.61+135935.0` · `ZTF18abdinfj`  
 **Coordinates (ICRS, J2016.0):** `RA = 214.148460°`, `Dec = +13.993006°` (`l = 3.71°`, `b = +66.19°`)  
 **Distance:** `105.86 ± 0.11 pc` (`ϖ = 9.446 ± 0.010 mas`, `RUWE = 0.981`)
 
@@ -14,7 +14,7 @@ A nearby (`105.9 pc`), astrometrically clean (`RUWE = 0.981`) late-K/early-M dwa
 
 ## Verification Plate
 
-![Elghamry-4 Verification Plate](figures/elg4_verification_plate.png)
+![ELG-4 Verification Plate](figures/elg4_verification_plate.png)
 
 ## Reproduce Offline
 

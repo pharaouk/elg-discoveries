@@ -1,7 +1,7 @@
 {
-  "catalog": "ELG Astronomical Discoveries (ELG-1 through ELG-9)",
+  "catalog": "ELG Astronomical Discoveries (ELG-1 through ELG-13)",
   "author": "Farouk Elghamry (@pharaouk)",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "red_controls_file": "shared_controls/allwise_red_controls_neowise.csv",
   "discoveries": {
     "ELG-1": {
@@ -2249,6 +2249,257 @@
             "n": 0
           }
         }
+      }
+    },
+    "ELG-10": {
+      "designation": "ELG-10",
+      "slug": "elg-10-j165842",
+      "author": "Farouk Elghamry (@pharaouk)",
+      "ra_deg": 254.677508,
+      "dec_deg": 31.066716,
+      "component_A": {
+        "desi_targetid": "39628502659500192",
+        "sdss": "SDSS J165842.81+310359.8",
+        "gaia_dr4": "1309963547811264000",
+        "ra": 254.678397,
+        "dec": 31.066625,
+        "z": 1.595513,
+        "G": 20.625,
+        "plx_mas": -0.73,
+        "ruwe": 0.991
+      },
+      "component_B": {
+        "desi_targetid": "39628502659500152",
+        "ra": 254.676618,
+        "dec": 31.066808,
+        "z": 1.594755
+      },
+      "sep_arcsec": 5.523,
+      "dz": 0.000759,
+      "dv_kms": 87.7,
+      "projected_kpc": 47.0,
+      "decam_dr10_foreground_lens_galaxies": 0,
+      "desi_spectra_7781px": {
+        "n_bins": 491,
+        "corr_raw": 0.9129,
+        "corr_lines_hp": 0.7997,
+        "flux_ratio_med": 1.826,
+        "flux_ratio_mad": 0.265,
+        "ratio_blue_lt5500": 1.422,
+        "ratio_red_gt6500": 2.006
+      },
+      "catalog_shield": {
+        "Lemon19": 0,
+        "Dawes22": 0,
+        "He23": 0,
+        "Lemon23": 0,
+        "VLASS": 0,
+        "FIRST": 0,
+        "NVSS": 0,
+        "LoTSS": 0,
+        "OpenAlex": 0,
+        "Zenodo": 0,
+        "arXiv": 0
+      }
+    },
+    "ELG-11": {
+      "designation": "ELG-11",
+      "slug": "elg-11-j092614",
+      "author": "Farouk Elghamry (@pharaouk)",
+      "tic_id": "198083655",
+      "gaia_dr4": "1121130435856384512",
+      "ra_deg": 141.561936,
+      "dec_deg": 73.539783,
+      "b_deg": 36.51,
+      "d_pc": 608.5,
+      "G": 14.87,
+      "M_G": 5.949,
+      "bp_rp": 1.334,
+      "ruwe": 0.952,
+      "gaia_3band_dip": {
+        "dG": 0.484,
+        "dBP": 0.493,
+        "dRP": 0.485,
+        "dBP_dRP": 1.015,
+        "skew_G": 8.07,
+        "rv_err_kms": 6.22,
+        "rv_transits": 46
+      },
+      "allwise": {
+        "w1": 12.517,
+        "w2": 12.573,
+        "w3": 12.684,
+        "w1_w3": -0.167
+      },
+      "orbit": {
+        "P_d": 40.982232,
+        "P_pri_d": 40.982633,
+        "P_sec_d": 40.981831,
+        "sec_residuals_min": [
+          -1.13,
+          2.76,
+          -1.63
+        ],
+        "phi_sec": 0.19957,
+        "D_pri_hr": 3.17,
+        "D_sec_hr": 10.25,
+        "e": 0.6734,
+        "omega_deg": 128.42,
+        "a_rsun": 56.46,
+        "r_peri_rsun": 18.44,
+        "K1_pred_kms": 47.16
+      },
+      "tess_sectors_analyzed": [
+        14,
+        20,
+        40,
+        47,
+        53,
+        60,
+        74
+      ],
+      "ztf_eclipse_mjds": [
+        59690.34228,
+        59903.364,
+        60354.26345
+      ],
+      "catalog_shield": {
+        "Villanova_Live_TESS_EB": 0,
+        "Prsa22": 0,
+        "IJspeert21": 0,
+        "Howard22": 0,
+        "Green23": 0,
+        "Gaia_DR4_EB": 0,
+        "Gaia_DR3_EB": 0,
+        "VSX": 0,
+        "ZTF_Var": 0,
+        "ASASSN": 0,
+        "OpenAlex": 0,
+        "Zenodo": 0,
+        "arXiv": 0
+      }
+    },
+    "ELG-12": {
+      "designation": "ELG-12",
+      "slug": "elg-12-j082037",
+      "author": "Farouk Elghamry (@pharaouk)",
+      "ra_deg": 125.156723,
+      "dec_deg": 2.134754,
+      "component_A": {
+        "desi_targetid": "39627841184206937",
+        "ra": 125.155623,
+        "dec": 2.134127,
+        "z": 2.883916,
+        "gaia_dr4": "3090164652338096768",
+        "G": 21.14
+      },
+      "component_B": {
+        "desi_targetid": "39627841184206991",
+        "ra": 125.157824,
+        "dec": 2.135381,
+        "z": 2.884371
+      },
+      "sep_arcsec": 9.114,
+      "dz": 0.000455,
+      "dv_kms": 35.1,
+      "projected_kpc": 72.0,
+      "decam_gap_snr": 0.55,
+      "desi_spectra_7781px": {
+        "n_bins": 491,
+        "corr_raw": 0.7936,
+        "corr_lines": 0.7629,
+        "flux_ratio_med": 2.015,
+        "flux_ratio_mad": 0.586,
+        "frac_mad": 0.291,
+        "ratio_blue": 2.029,
+        "ratio_red": 1.974,
+        "red_over_blue": 0.973,
+        "achrom_dev": 0.0277,
+        "same_sparcl_id": false
+      },
+      "line_correlations": {
+        "LyA_forest_3950_4550": 0.514,
+        "LyA_NV": 0.832,
+        "C_IV": 0.847
+      },
+      "catalog_shield": {
+        "Milliquas": 0,
+        "Lemon19": 0,
+        "Dawes22": 0,
+        "He23": 0,
+        "Lemon23": 0,
+        "VLASS": 0,
+        "FIRST": 0,
+        "NVSS": 0,
+        "RACS": 0,
+        "eRASS1": 0,
+        "4XMM": 0,
+        "2SXPS": 0,
+        "OpenAlex": 0,
+        "Zenodo": 0,
+        "arXiv": 0
+      }
+    },
+    "ELG-13": {
+      "designation": "ELG-13",
+      "slug": "elg-13-j013147",
+      "author": "Farouk Elghamry (@pharaouk)",
+      "gaia_dr4": "5008051168444580608",
+      "ra_deg": 22.94969,
+      "dec_deg": -41.10045,
+      "b_deg": -73.75,
+      "d_pc": 241.7,
+      "G": 12.772,
+      "M_G": 5.856,
+      "teff": 5109.8,
+      "logg": 4.472,
+      "ruwe": 1.018,
+      "gaia_3band_dip": {
+        "dG": 0.337,
+        "dBP": 0.35,
+        "dRP": 0.328,
+        "dBP_dRP": 1.066,
+        "skew_G": 10.99,
+        "rv_err_kms": 0.84,
+        "rv_transits": 78
+      },
+      "w1_w3": 0.002,
+      "nearest_gaia_neighbor_arcsec": 44.26,
+      "orbit": {
+        "P_d": 30.60925,
+        "T0_pri_mjd": 58360.8898,
+        "pri_oc_hr": [
+          0.0,
+          -0.12,
+          0.0
+        ],
+        "sec_oc_hr": [
+          1.69,
+          1.7
+        ],
+        "phi_sec": 0.5023,
+        "ecosw": 0.0036,
+        "baseline_days": 2923.3,
+        "tess_sectors": [
+          2,
+          69,
+          107
+        ]
+      },
+      "catalog_shield": {
+        "Prsa22": 0,
+        "IJspeert21": 0,
+        "Howard22": 0,
+        "Green23": 0,
+        "Gaia_DR4_EB": 0,
+        "VSX": 0,
+        "ASASSN": 0,
+        "VLASS": 0,
+        "RACS": 0,
+        "eRASS1": 0,
+        "OpenAlex": 0,
+        "Zenodo": 0,
+        "arXiv": 0
       }
     }
   }

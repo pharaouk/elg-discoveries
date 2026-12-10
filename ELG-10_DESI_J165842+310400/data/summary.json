@@ -1,0 +1,51 @@
+{
+  "designation": "ELG-10",
+  "slug": "elg-10-j165842",
+  "author": "Farouk Elghamry (@pharaouk)",
+  "ra_deg": 254.677508,
+  "dec_deg": 31.066716,
+  "component_A": {
+    "desi_targetid": "39628502659500192",
+    "sdss": "SDSS J165842.81+310359.8",
+    "gaia_dr4": "1309963547811264000",
+    "ra": 254.678397,
+    "dec": 31.066625,
+    "z": 1.595513,
+    "G": 20.625,
+    "plx_mas": -0.73,
+    "ruwe": 0.991
+  },
+  "component_B": {
+    "desi_targetid": "39628502659500152",
+    "ra": 254.676618,
+    "dec": 31.066808,
+    "z": 1.594755
+  },
+  "sep_arcsec": 5.523,
+  "dz": 0.000759,
+  "dv_kms": 87.7,
+  "projected_kpc": 47.0,
+  "decam_dr10_foreground_lens_galaxies": 0,
+  "desi_spectra_7781px": {
+    "n_bins": 491,
+    "corr_raw": 0.9129,
+    "corr_lines_hp": 0.7997,
+    "flux_ratio_med": 1.826,
+    "flux_ratio_mad": 0.265,
+    "ratio_blue_lt5500": 1.422,
+    "ratio_red_gt6500": 2.006
+  },
+  "catalog_shield": {
+    "Lemon19": 0,
+    "Dawes22": 0,
+    "He23": 0,
+    "Lemon23": 0,
+    "VLASS": 0,
+    "FIRST": 0,
+    "NVSS": 0,
+    "LoTSS": 0,
+    "OpenAlex": 0,
+    "Zenodo": 0,
+    "arXiv": 0
+  }
+}

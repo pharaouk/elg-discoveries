@@ -1,0 +1,77 @@
+{
+  "designation": "ELG-11",
+  "slug": "elg-11-j092614",
+  "author": "Farouk Elghamry (@pharaouk)",
+  "tic_id": "198083655",
+  "gaia_dr4": "1121130435856384512",
+  "ra_deg": 141.561936,
+  "dec_deg": 73.539783,
+  "b_deg": 36.51,
+  "d_pc": 608.5,
+  "G": 14.87,
+  "M_G": 5.949,
+  "bp_rp": 1.334,
+  "ruwe": 0.952,
+  "gaia_3band_dip": {
+    "dG": 0.484,
+    "dBP": 0.493,
+    "dRP": 0.485,
+    "dBP_dRP": 1.015,
+    "skew_G": 8.07,
+    "rv_err_kms": 6.22,
+    "rv_transits": 46
+  },
+  "allwise": {
+    "w1": 12.517,
+    "w2": 12.573,
+    "w3": 12.684,
+    "w1_w3": -0.167
+  },
+  "orbit": {
+    "P_d": 40.982232,
+    "P_pri_d": 40.982633,
+    "P_sec_d": 40.981831,
+    "sec_residuals_min": [
+      -1.13,
+      2.76,
+      -1.63
+    ],
+    "phi_sec": 0.19957,
+    "D_pri_hr": 3.17,
+    "D_sec_hr": 10.25,
+    "e": 0.6734,
+    "omega_deg": 128.42,
+    "a_rsun": 56.46,
+    "r_peri_rsun": 18.44,
+    "K1_pred_kms": 47.16
+  },
+  "tess_sectors_analyzed": [
+    14,
+    20,
+    40,
+    47,
+    53,
+    60,
+    74
+  ],
+  "ztf_eclipse_mjds": [
+    59690.34228,
+    59903.364,
+    60354.26345
+  ],
+  "catalog_shield": {
+    "Villanova_Live_TESS_EB": 0,
+    "Prsa22": 0,
+    "IJspeert21": 0,
+    "Howard22": 0,
+    "Green23": 0,
+    "Gaia_DR4_EB": 0,
+    "Gaia_DR3_EB": 0,
+    "VSX": 0,
+    "ZTF_Var": 0,
+    "ASASSN": 0,
+    "OpenAlex": 0,
+    "Zenodo": 0,
+    "arXiv": 0
+  }
+}

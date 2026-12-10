@@ -1,10 +1,10 @@
-# ELG Astronomical Discoveries (`ELG-1` through `ELG-9`)
+# ELG Astronomical Discoveries (`ELG-1` through `ELG-13`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Release Date:** December 10, 2026  
+**Release Date:** December 11, 2026  
 **License:** MIT (verification scripts and derived tables; underlying survey data are public domain / public archive releases)
 
-This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for nine previously unreported astronomical discoveries across live **Gaia DR4**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10**, **Pan-STARRS1**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **LoTSS**, **GALEX**).
+This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for thirteen previously unreported astronomical discoveries across live **Gaia DR4**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **TESS (`2018–2026`)**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10 / DES DR2**, **Pan-STARRS1**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **RACS**, **LoTSS**, **GALEX**).
 
 ---
 
@@ -31,6 +31,17 @@ This repository provides **100% offline-reproducible verification scripts, froze
 
 ---
 
+## Wave 3 — Lensless Quasar Twins & Long-Period Eccentric Binaries (`ELG-10` – `ELG-13`)
+
+| Designation | Sky Object & Coordinates (ICRS) | Class | Headline Verified Signature (2026-12-11) | Offline Verification |
+|---|---|---|---|---|
+| **[`ELG-10`](ELG-10_DESI_J165842+310400/)** | `DESI J165842.6+310400` · `254.67751°, +31.06672°` (Hercules) | **Lensless `5.52"` `z = 1.595` QSO twin** (`47 kpc` projected) | `z = 1.59551 / 1.59475` (`Δv = 88 km/s`); `0` foreground lens galaxies in DECam DR10; `7,781`-px DESI spectra match (`r_raw = 0.913`, `r_lines = 0.800`, smooth `1.42 -> 2.01` slope); `0` hits across 4 strong-lens catalogs, radio, OpenAlex, Zenodo, arXiv | `python3 ELG-10_DESI_J165842+310400/verify_elg10.py` |
+| **[`ELG-11`](ELG-11_TIC198083655_GaiaDR4_1121130435856384512/)** | `TIC 198083655` (`Gaia DR4 1121130435856384512`) · `141.56194°, +73.53978°` (`b = +36.5°`, UMa) | **Ultra-eccentric `e = 0.673` `K4V+K4V` binary** (`d = 608.5 pc`) | **`P = 40.98223 d`**, `e = 0.6734`, `ω = 128.4°`; `3.17 h` periastron primary vs **`10.25 h` (`3.23×` wider!) flat-bottom apastron secondary** at `φ_sec = 0.1996`; locked to `1–3 min` across **7 TESS sectors + 3 ZTF dips** + Gaia RVS (`RV_err = 6.22 km/s`, `46` transits); `0/13` catalog/lit hits | `python3 ELG-11_TIC198083655_GaiaDR4_1121130435856384512/verify_elg11.py` |
+| **[`ELG-12`](ELG-12_DESI_J082037+020805/)** | `DESI J082037.6+020805` · `125.15672°, +2.13475°` (Hydra) | **Achromatic lensless `9.11"` `z = 2.884` QSO twin** (`72 kpc` projected) | Single strict achromatic lensless survivor in `1,647,483` DESI-DR1 QSOs (`Δv = 35.1 km/s`); pitch-black DECam gap (`gapSNR = 0.55`); **`F_A/F_B = 2.015`, `R/B = 0.973` (`2.7%` flat over `5,000 Å`)**, `Lyα+NV r = +0.832`, `C IV r = +0.847`, **`Lyα forest r = +0.514`**; `0/15` catalog/lit hits | `python3 ELG-12_DESI_J082037+020805/verify_elg12.py` |
+| **[`ELG-13`](ELG-13_GaiaDR4_5008051168444580608/)** | `Gaia DR4 5008051168444580608` · `22.94969°, -41.10045°` (`b = -73.8°`, Phoenix) | **Nearby `242 pc` `P = 30.61 d` `K1V+K1V` twin binary** (`G = 12.77`) | Isolated (`0` neighbors `< 44"`, `RUWE = 1.018`, `W1-W3 = +0.002`); **locked to `7 min` RMS over `8 yr`** across TESS S02 (2018), S69 (2023), S107 (2026) (`P = 30.609250 d`, **`φ_sec = 0.50230`**, `e cos ω = +0.0036`); `RV_err = 0.84 km/s` (`78` transits); `0/13` catalog/lit hits | `python3 ELG-13_GaiaDR4_5008051168444580608/verify_elg13.py` |
+
+---
+
 ## Quickstart: Reproduce Every Number & Figure Offline (< 15 Seconds)
 
 ```bash
@@ -48,6 +59,12 @@ python3 ELG-6_GaiaDR4_2244790053399892608/verify_elg6.py
 python3 ELG-7_GaiaDR4_5400670862165771008/verify_elg7.py
 python3 ELG-8_GaiaDR4_5382685703794320768/verify_elg8.py
 python3 ELG-9_GaiaDR4_3715719801411960320/verify_elg9.py
+
+# Wave 3 — Lensless Quasar Twins & Long-Period Eccentric Binaries
+python3 ELG-10_DESI_J165842+310400/verify_elg10.py
+python3 ELG-11_TIC198083655_GaiaDR4_1121130435856384512/verify_elg11.py
+python3 ELG-12_DESI_J082037+020805/verify_elg12.py
+python3 ELG-13_GaiaDR4_5008051168444580608/verify_elg13.py
 ```
 
 Every script reads only local frozen public-archive CSV/JSON files inside its own folder (plus `shared_controls/allwise_red_controls_neowise.csv`), prints a full verification ledger, and regenerates the 4-panel verification plate under `figures/`.
@@ -71,3 +88,4 @@ If you use these catalogs, verification scripts, or follow-up target lists in yo
   url          = {https://github.com/pharaouk/elg-discoveries}
 }
 ```
+

@@ -1,0 +1,61 @@
+{
+  "designation": "ELG-12",
+  "slug": "elg-12-j082037",
+  "author": "Farouk Elghamry (@pharaouk)",
+  "ra_deg": 125.156723,
+  "dec_deg": 2.134754,
+  "component_A": {
+    "desi_targetid": "39627841184206937",
+    "ra": 125.155623,
+    "dec": 2.134127,
+    "z": 2.883916,
+    "gaia_dr4": "3090164652338096768",
+    "G": 21.14
+  },
+  "component_B": {
+    "desi_targetid": "39627841184206991",
+    "ra": 125.157824,
+    "dec": 2.135381,
+    "z": 2.884371
+  },
+  "sep_arcsec": 9.114,
+  "dz": 0.000455,
+  "dv_kms": 35.1,
+  "projected_kpc": 72.0,
+  "decam_gap_snr": 0.55,
+  "desi_spectra_7781px": {
+    "n_bins": 491,
+    "corr_raw": 0.7936,
+    "corr_lines": 0.7629,
+    "flux_ratio_med": 2.015,
+    "flux_ratio_mad": 0.586,
+    "frac_mad": 0.291,
+    "ratio_blue": 2.029,
+    "ratio_red": 1.974,
+    "red_over_blue": 0.973,
+    "achrom_dev": 0.0277,
+    "same_sparcl_id": false
+  },
+  "line_correlations": {
+    "LyA_forest_3950_4550": 0.514,
+    "LyA_NV": 0.832,
+    "C_IV": 0.847
+  },
+  "catalog_shield": {
+    "Milliquas": 0,
+    "Lemon19": 0,
+    "Dawes22": 0,
+    "He23": 0,
+    "Lemon23": 0,
+    "VLASS": 0,
+    "FIRST": 0,
+    "NVSS": 0,
+    "RACS": 0,
+    "eRASS1": 0,
+    "4XMM": 0,
+    "2SXPS": 0,
+    "OpenAlex": 0,
+    "Zenodo": 0,
+    "arXiv": 0
+  }
+}

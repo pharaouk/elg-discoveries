@@ -1,4 +1,4 @@
-# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-5`)
+# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-9`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Repository:** `https://github.com/pharaouk/elg-discoveries`  
@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Master Observing Target Table
+## 1. Wave-1 Master Observing Target Table (`ELG-1` – `ELG-5`, Mid-IR Anomalies)
 
 | Target | Primary Designation | RA (ICRS) | Dec (ICRS) | Optical Mag | `W3` / `W4` (Vega) | Highest-Priority Facility & Mode | Est. On-Source Time | Decisive Physical Discriminant |
 |---|---|---|---|---|---:|---|---:|---|
@@ -29,3 +29,18 @@
 3. **`ELG-4` & `ELG-5` (`180–183 K` Mature Dwarfs):**
    - **Offset sub-arcsecond centroid (`> 0.3"`) in `JWST MIRI F1280W` or `ALMA` (`ELG-4`) / `NOEMA` (`ELG-5`):** Confirms a rare chance alignment with an optically invisible dusty submillimeter galaxy.
    - **Point-source or symmetric disk alignment (`< 0.1"`) centered on the Gaia DR4 star:** Confirms an extreme `180 K` circumstellar emitter (`f_IR = 1.2%–1.8%`) around a mature (`~5 Gyr` for `ELG-5`) K/M dwarf.
+
+---
+
+## 3. Wave-2 Observing Target Table (`ELG-6` – `ELG-9`, Gaia DR4 Compact-Object Binaries)
+
+| Target | Gaia DR4 Source ID | RA / Dec (ICRS) | `G` Mag & SpType | Orbit (`P`, `e`, `m2`) | Pred. `K1` | Recommended Facility & Mode | Est. Time (2 Epochs) | Decisive Confirmation Test |
+|---|---|---|---|---|---:|---|---:|---|
+| **`ELG-6`** | `2244790053399892608` | `303.36706°, +64.66653°` | `G = 15.23` (`G4V`) | `67.45 d`, `e = 0.197`, **`1.94 [1.74, 2.15] M_☉`** | **`37.0 km/s`** | **Keck HIRES / Gemini-N MAROON-X** (`R ≥ 30,000`) | `2 × 15 min` (spaced `~34 d`) | Direct `~74 km/s` peak-to-peak RV lock confirms massive NS / mass-gap-edge remnant & rules out SB2 |
+| **`ELG-7`** | `5400670862165771008` | `166.82496°, -36.11455°` | `G = 16.31` (`K1V`) | `422.77 d`, `e = 0.361`, **`1.90 [1.60, 2.26] M_☉`** | **`27.6 km/s`** | **VLT UVES / Magellan MIKE** (`R ≥ 25,000`) | `2 × 25 min` (spaced `~150 d`) | Confirms `K1 ≈ 28 km/s` reflex orbit around zero-jitter massive neutron star; MeerKAT L-band pulsar search |
+| **`ELG-8`** | `5382685703794320768` | `172.74030°, -42.06858°` | `G = 16.16` (`G6V`) | `313.46 d`, `e = 0.505`, **`1.70 [1.48, 1.94] M_☉`** | **`35.3 km/s`** | **VLT UVES / Magellan MIKE** (`R ≥ 25,000`) | `2 × 25 min` (near periastron) | Captures steep `i = 80.3°`, `e = 0.51` `~71 km/s` peak-to-peak RV swing around zero-jitter NS; MeerKAT pulsar search |
+| **`ELG-9`** | `3715719801411960320` | `200.43509°, +3.76885°` | `G = 15.62` (`G5V`) | `1,156.28 d`, `e = 0.609`, **`1.63 [1.49, 1.79] M_☉`** | **`15.3 km/s`** | **Keck HIRES / VLT UVES** (`R ≥ 20,000`) | `2 × 20 min` (near periastron) | Captures steep `e = 0.61` periastron RV swing for a high-latitude (`b = +65.5°`) halo/thick-disk dormant NS |
+
+### Wave-2 Scientific Priority Note
+- **`ELG-6` (`m2 = 1.94 [1.74, 2.15] M_☉`, `P = 67.45 d`, `G = 15.23`)** is the highest-priority immediate follow-up target: its short `67-day` period enables full orbital phase coverage in a single observing semester, its Gaia DR4 RVS error (`4.73 km/s` across `49` transits) already independently confirms strong orbital reflex motion matching the predicted `3.74 km/s` scatter of a `K1 = 37.0 km/s` orbit, and its mass probes the upper neutron-star / lower mass-gap boundary (`~2.0 M_☉`).
+- **`ELG-8` (`m2 = 1.70 M_☉`, `P = 313.5 d`, `i = 80.3°`, `0.000 mas` jitter)** offers the second-largest radial-velocity amplitude (`K1 = 35.3 km/s`, `71 km/s` peak-to-peak) and sits only `7.4°` on the sky from `ELG-7`, enabling joint southern-hemisphere VLT UVES / Magellan MIKE + MeerKAT scheduling.

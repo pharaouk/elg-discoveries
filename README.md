@@ -1,14 +1,14 @@
-# ELG Astronomical Discoveries (`ELG-1` through `ELG-5`)
+# ELG Astronomical Discoveries (`ELG-1` through `ELG-9`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Release Date:** December 10, 2026  
 **License:** MIT (verification scripts and derived tables; underlying survey data are public domain / public archive releases)
 
-This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and the companion research manuscript** for five previously unreported mid-infrared astronomical anomalies discovered across live **Gaia DR4**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR24**, **DECam Legacy DR10**, and **Pan-STARRS1**.
+This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for nine previously unreported astronomical discoveries across live **Gaia DR4**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10**, **Pan-STARRS1**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **LoTSS**, **GALEX**).
 
 ---
 
-## Discovery Catalog (`ELG-1` – `ELG-5`)
+## Wave 1 — Mid-Infrared Stellar & Passive-Elliptical Anomalies (`ELG-1` – `ELG-5`)
 
 | Designation | Sky Object & Coordinates (ICRS) | Class | Headline Verified Signature (2026-12-10) | Offline Verification |
 |---|---|---|---|---|
@@ -20,16 +20,34 @@ This repository provides **100% offline-reproducible verification scripts, froze
 
 ---
 
-## Quickstart: Reproduce Every Number & Figure Offline (< 10 Seconds)
+## Wave 2 — Unindexed Gaia DR4 Dormant Compact-Object Binaries (`ELG-6` – `ELG-9`)
+
+| Designation | Sky Object & Coordinates (ICRS) | Class | Headline Verified Signature (2026-12-10) | Offline Verification |
+|---|---|---|---|---|
+| **[`ELG-6`](ELG-6_GaiaDR4_2244790053399892608/)** | `Gaia DR4 2244790053399892608` · `303.36706°, +64.66653°` (`b = +16.2°`, Cepheus) | **Short-period massive NS candidate** (`G4V`, `d = 919.5 pc`) | **`m2 = 1.94 [1.74, 2.15] M_☉` (`f_M = 1.036 M_☉`)**, **`P = 67.45 ± 0.07 d`**, `e = 0.197`, `a0 = 0.357 mas` (`17.1σ`), `tuwe = 1.061`, `gof = 0.92`, `608/647 AL`; **Gaia RVS `err = 4.73 km/s` (`n = 49`) matches predicted `K1 = 37.0 km/s` (`3.74 km/s`)**; bare 2MASS AAA/AllWISE; single-MS `+3.03m`, MS-triple `+0.94m`; `0` OpenAlex/Zenodo/arXiv/SkyDex/X-ray/radio | `python3 ELG-6_GaiaDR4_2244790053399892608/verify_elg6.py` |
+| **[`ELG-7`](ELG-7_GaiaDR4_5400670862165771008/)** | `Gaia DR4 5400670862165771008` · `166.82496°, -36.11455°` (`b = +22.2°`, Centaurus) | **Zero-jitter massive NS candidate** (`K1V`, `d = 1,303 pc`) | **`m2 = 1.90 [1.60, 2.26] M_☉` (`f_M = 1.201 M_☉`)**, `P = 422.77 ± 1.70 d`, `e = 0.361`, `a0 = 0.899 mas` (`18.1σ`), `tuwe = 1.010`, `gof = -1.13`, **`jitter = 0.000 mas`**, `720/762 AL`; live `24`-ch `SPHEREx` bare `5,091 K` photosphere; single-MS `+3.50m`, MS-triple `+1.17m` (`1.93×`); `0` OpenAlex/Zenodo/arXiv/SkyDex/X-ray/radio | `python3 ELG-7_GaiaDR4_5400670862165771008/verify_elg7.py` |
+| **[`ELG-8`](ELG-8_GaiaDR4_5382685703794320768/)** | `Gaia DR4 5382685703794320768` · `172.74030°, -42.06858°` (`b = +18.4°`, Centaurus) | **Edge-on zero-jitter NS candidate** (`G6V`, `d = 1,538 pc`) | **`m2 = 1.70 [1.48, 1.94] M_☉` (`f_M = 0.957 M_☉`)**, `P = 313.46 ± 1.72 d`, **`e = 0.505`**, **`i = 80.3°`** (`K1 = 35.3 km/s`), `a0 = 0.579 mas` (`16.1σ`), `tuwe = 0.978`, `gof = -1.98`, **`jitter = 0.000 mas`**, `787/856 AL`; single-MS `+2.70m`, MS-triple `+0.66m`; `0` OpenAlex/Zenodo/arXiv/SkyDex/X-ray/radio | `python3 ELG-8_GaiaDR4_5382685703794320768/verify_elg8.py` |
+| **[`ELG-9`](ELG-9_GaiaDR4_3715719801411960320/)** | `Gaia DR4 3715719801411960320` · `200.43509°, +3.76885°` (`b = +65.5°`, Virgo) | **High-latitude eccentric NS candidate** (`G5V`, `d = 1,231 pc`) | **`m2 = 1.63 [1.49, 1.79] M_☉` (`f_M = 0.854 M_☉`)**, `P = 1,156.28 ± 10.93 d`, **`e = 0.609`**, `a0 = 1.662 mas` (`22.1σ`), `tuwe = 0.975`, `gof = 0.58`, `403/434 AL`; `358` flat ZTF epochs (`MAD = 0.0188m`); single-MS `+2.67m`, MS-triple `+0.65m`; `0` OpenAlex/Zenodo/arXiv/SkyDex/X-ray/radio | `python3 ELG-9_GaiaDR4_3715719801411960320/verify_elg9.py` |
+
+---
+
+## Quickstart: Reproduce Every Number & Figure Offline (< 15 Seconds)
 
 ```bash
 pip install -r requirements.txt
 
+# Wave 1 — Mid-Infrared Stellar & Passive-Elliptical Anomalies
 python3 ELG-1_GaiaDR4_1382999264817481088/verify_elg1.py
 python3 ELG-2_SDSS_J141627+355511/verify_elg2.py
 python3 ELG-3_SDSS_J115942+674249/verify_elg3.py
 python3 ELG-4_GaiaDR4_1227155036451758208/verify_elg4.py
 python3 ELG-5_GaiaDR4_1692783985883621376/verify_elg5.py
+
+# Wave 2 — Unindexed Gaia DR4 Dormant Compact-Object Binaries
+python3 ELG-6_GaiaDR4_2244790053399892608/verify_elg6.py
+python3 ELG-7_GaiaDR4_5400670862165771008/verify_elg7.py
+python3 ELG-8_GaiaDR4_5382685703794320768/verify_elg8.py
+python3 ELG-9_GaiaDR4_3715719801411960320/verify_elg9.py
 ```
 
 Every script reads only local frozen public-archive CSV/JSON files inside its own folder (plus `shared_controls/allwise_red_controls_neowise.csv`), prints a full verification ledger, and regenerates the 4-panel verification plate under `figures/`.

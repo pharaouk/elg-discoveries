@@ -1,0 +1,98 @@
+\documentclass[twocolumn,10pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{natbib}
+
+\title{\textbf{Multi-Epoch NASA SPHEREx DR1, Gaia DR4, and DESI DR1 Identification of Five Previously Unreported Mid-Infrared Stellar and Passive-Elliptical Anomalies (\textit{Elghamry-1} through \textit{Elghamry-5})}}
+\author{Farouk Elghamry\\
+\small Independent Researcher (\texttt{https://github.com/pharaouk/elghamry-discoveries})}
+\date{December 10, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Archival searches for extreme circumstellar mid-infrared (mid-IR) excesses around mature main-sequence stars and galaxy-wide mid-IR waste-heat anomalies are predominantly limited by two astrophysical interlopers: chance alignments with optically faint background dusty galaxies (DOGs/AGN) in the stellar regime, and polycyclic aromatic hydrocarbon (PAH)-dominated dusty starbursts in the extragalactic regime. Using newly public Gaia DR4, NASA SPHEREx DR1 ($0.75\text{--}5.01\,\mu\mathrm{m}$), DESI DR1, SDSS DR18, 10-year NEOWISE-R, CatWISE2020, ZTF DR24, and DECam Legacy DR10 archives, we present two falsification frameworks and five previously uncataloged mid-IR anomalies (\textit{Elghamry-1} through \textit{Elghamry-5}; verified absent from SIMBAD anomaly classes, AAVSO VSX, VizieR debris-disk catalogs, OpenAlex, arXiv, Zenodo, and Skydex as of 2026 December 10). In the stellar regime, \textit{Elghamry-1} (Gaia DR4~1382999264817481088, $d=171.8\,\mathrm{pc}$, $v_{\mathrm{tan}}=55.4\,\mathrm{km\,s^{-1}}$, UV-quiet M2V) hosts a $547\,\mathrm{K}$ ($f_{\mathrm{IR}}=4.59\%$, $W3=25.5\sigma$, $W4=6.1\sigma$) excess locked to the star via $>21\sigma$ CatWISE2020 proper motion and 10.4-yr NEOWISE-R co-motion ($\kappa=0.978$), oscillating by $\Delta W2=0.488\,\mathrm{mag}$ ($8.8\times$ the dispersion of 22 all-sky red controls) while optical ZTF stays flat ($\mathrm{MAD}=0.016\,\mathrm{mag}$) and 104-channel 2026 NASA SPHEREx DR1 confirms a $3.5\text{--}5.01\,\mu\mathrm{m}$ excess ($F_{4.6}/F_{3.4}=0.831$). Two additional mature dwarfs---\textit{Elghamry-4} ($d=105.9\,\mathrm{pc}$, $183\,\mathrm{K}$, $W3=44.9\sigma$, $W4=17.8\sigma$, $P_{\mathrm{chance}}=1\text{ in }10.4\times10^6$, $r=+0.81$ optical/IR wave) and \textit{Elghamry-5} ($d=133.6\,\mathrm{pc}$, $P_{\mathrm{rot}}=51.34\,\mathrm{d}$ $\sim5\,\mathrm{Gyr}$, $0.44\%$ $W1$ stability over 9.4~yr, $180\,\mathrm{K}$, $3.3\,\mu\mathrm{m}$ PAH $=-7.0\sigma$)---exhibit clean $<5\,\mu\mathrm{m}$ SPHEREx photospheres. In the extragalactic regime, inverting the selection to audit all $36{,}252$ strictly spectroscopically passive SDSS DR18 ellipticals yields exactly two ($0.0055\%$) isolated, radio-dead warm-MIR survivors: \textit{Elghamry-2} (SDSS~J141627.18+355511.0, $z=0.06701$, $\gamma_{\mathrm{MIR}}\approx46\text{--}52\%$, $2{,}114\,\mathrm{s}$ DESI DR1 showing $-9.6\sigma$ H$\alpha$ and $-8.0\sigma$ H$\beta$ absorption with zero emission lines) and \textit{Elghamry-3} (SDSS~J115942.61+674249.7, $z=0.11456$, $1.1\times10^{11}\,M_\odot$, $\gamma_{\mathrm{MIR}}\approx30\%$), both exhibiting flat 110--116-channel SPHEREx continua without a starburst $3.29\,\mu\mathrm{m}$ PAH peak. We evaluate extreme natural interpretations alongside technosignature benchmarks and present decisive JWST MIRI, ALMA/NOEMA, Keck/VLT, and Chandra/VLA follow-up tests.
+\end{abstract}
+
+\section{Introduction}
+Mid-infrared (mid-IR) excess surveys probe both rare late-stage planetary collisions around mature main-sequence stars \citep{Meng2015,Melis2021,Kenworthy2023} and thermal waste-heat technosignatures on stellar or galactic scales \citep{Dyson1960,Wright2014,Griffith2015,Suazo2024}. Two systematic contaminants dominate archival searches: optically dark dusty background galaxies (DOGs) aligned within WISE's $6.1''$ $W3$ PSF around cool dwarfs \citep{Ren2024}, and dusty starburst galaxies whose $3.29\,\mu\mathrm{m}$ PAH emission dominates mid-IR-selected galaxy samples such as G-HAT \citep{Griffith2015}.
+
+Here we combine Gaia DR4, 2025--2026 NASA SPHEREx DR1 ($0.75\text{--}5.01\,\mu\mathrm{m}$), DESI DR1, SDSS DR18, CatWISE2020, 10-year NEOWISE-R, ZTF DR24, and DECam Legacy DR10 to break both degeneracies prior to dedicated telescope allocation, reporting five previously uncataloged anomalies (\textit{Elghamry-1} through \textit{Elghamry-5}) with complete offline verification code.
+
+\section{Data and Verification Methodologies}
+All numerical results are computed offline from frozen public archive tables archived at \url{https://github.com/pharaouk/elghamry-discoveries}:
+\begin{enumerate}
+\item \textbf{Mid-IR Co-Motion ($\kappa$):} From semi-annual NEOWISE-R visits ($\mathrm{qual\_frame}>0$, $\mathrm{qi\_fact}>0$, $\mathrm{saa\_sep}>5$) and independent CatWISE2020 astrometry \citep{Marocco2021}, we compute $\kappa = (\vec{\mu}_{\mathrm{NEOWISE}}\cdot\vec{\mu}_{\mathrm{Gaia}})/|\vec{\mu}_{\mathrm{Gaia}}|^2$.
+\item \textbf{Red-Control Falsification:} Twenty-two high-latitude clean red AllWISE point sources ($W1\in[9.8,12.4]$, $W1-W2\in[0.18,0.55]$, $W3\,\mathrm{SNR}\ge10$) establish a 10-year NEOWISE-R instrumental baseline of median $\sigma_{W2}=0.0141\,\mathrm{mag}$ and median peak-to-peak $\Delta W2=0.051\,\mathrm{mag}$.
+\item \textbf{NASA SPHEREx DR1 Spectrophotometry:} Calibrated \texttt{IMAGE}-\texttt{ZODI} cutouts with \texttt{WAVE-TAB} WCS wavelengths and local sigma-clipped sky subtraction reproduce AllWISE $W1/W2$ within $<10\%$ on steady stars.
+\item \textbf{Inverted Dead-Elliptical Selection:} Auditing all $36{,}252$ SDSS DR18 passive De Vaucouleurs ellipticals ($\mathrm{fracDeV}\ge0.85$, $C\ge2.55$, $\mathrm{BPT}=-1$, $\log\mathrm{sSFR}<-11.3$, $D_n4000\ge1.75$) eliminates $>99.99\%$ of dusty starbursts before applying $W3\ge10\sigma$, $W4\ge3.5\sigma$, $W1-W2<0.65$, $W2-W3\ge2.25$, DECam DR10 visual isolation, and NVSS radio vetoes.
+\item \textbf{Positive Controls \& Zero-Error Novelty Audit:} Our stellar pipeline blindly re-recovered Project Hephaistos Candidate A \citep{Suazo2024}, Gaia DR4~1768914166695591296, and Gaia DR4~5628404318169472 (all excluded as prior discoveries). Every object in Table~\ref{tab:summary} returned zero prior anomaly hits across SIMBAD, AAVSO VSX, Gaia DR4 BH/NSS/Exoplanets, VizieR (\citealt{Cotten2016,McDonald2012}; verified with $\beta$~Pic positive controls), OpenAlex, arXiv, Zenodo, and Skydex on 2026 December 10.
+\end{enumerate}
+
+\section{Results: \textit{Elghamry-1} through \textit{Elghamry-5}}
+
+\begin{table*}[t]
+\centering
+\caption{Summary of the Five Previously Unreported Mid-Infrared Anomalies (\textit{Elghamry-1} through \textit{Elghamry-5}).}
+\label{tab:summary}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+Designation & Primary ID & R.A., Decl. (deg) & $d$ / $z$ & Mid-IR Excess & Key Multi-Archive Proof & Decisive Follow-Up \\
+\midrule
+\textit{Elghamry-1} & Gaia DR4 1382999264817481088 & 238.40762, $+40.47922$ & 171.8 pc & $547\,$K, $f_{\mathrm{IR}}=4.59\%$ & $>21\sigma$ CatWISE PM, $\Delta W2=0.488\,$m, 104-ch SPHEREx & JWST MIRI LRS (10\,$\mu$m) \\
+\textit{Elghamry-2} & SDSS J141627.18+355511.0 & 214.11333, $+35.91965$ & $z=0.06701$ & $W2-W3=+2.85$, $\gamma\sim46\text{--}52\%$ & 2,114\,s DESI $-9.6\sigma$ H$\alpha$ abs, 110-ch SPHEREx 0 PAH & JWST MIRI MRS + Chandra \\
+\textit{Elghamry-3} & SDSS J115942.61+674249.7 & 179.92737, $+67.71381$ & $z=0.11456$ & $W2-W3=+2.39$, $\gamma\sim30\%$ & $1.1\times10^{11}\,M_\odot$, NVSS $1.1\sigma$, 116-ch SPHEREx flat & JWST MIRI MRS + Chandra \\
+\textit{Elghamry-4} & Gaia DR4 1227155036451758208 & 214.14846, $+13.99301$ & 105.9 pc & $183\,$K, $f_{\mathrm{IR}}=1.76\%$ & $P_{\mathrm{chance}}=1/10.4$M, $W3=44.9\sigma$, $r=+0.81$ wave & JWST MIRI F1280W / ALMA \\
+\textit{Elghamry-5} & Gaia DR4 1692783985883621376 & 181.13412, $+76.55131$ & 133.6 pc & $180\,$K, $f_{\mathrm{IR}}=1.18\%$ & $P_{\mathrm{rot}}=51.34\,$d ($\sim5\,$Gyr), 0.44\% steady, PAH $-7\sigma$ & JWST MIRI F1280W / NOEMA \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+\subsection{\textit{Elghamry-1}: Co-Moving Oscillating $547\,\mathrm{K}$ Excess Around a UV-Quiet M2V Dwarf}
+\textit{Elghamry-1} (Gaia DR4~1382999264817481088, $d=171.79\,\mathrm{pc}$, $T_{\mathrm{eff}}=3{,}481\,\mathrm{K}$, $v_{\mathrm{tan}}=55.4\,\mathrm{km\,s^{-1}}$, $\mathrm{RUWE}=1.012$, GALEX $\mathrm{NUV}=2.61\sigma$, NVSS $-1.24\sigma$, zero DECam galaxies $<7.5''$) shows $W1=12.007$, $W2=11.557$, $W3=10.083$ ($25.5\sigma$), and $W4=8.338$ ($6.1\sigma$). CatWISE2020 measures $(-70.24\pm3.80,+46.42\pm3.90)\,\mathrm{mas\,yr^{-1}}$ ($>21\sigma$) and 22 NEOWISE-R visits yield $(-53.56,+39.40)\,\mathrm{mas\,yr^{-1}}$ ($\kappa=0.978$ vs.\ Gaia $(-54.80,+40.28)\,\mathrm{mas\,yr^{-1}}$), ruling out a stationary background DOG. Across 2014--2024, $W2$ oscillates by $\Delta W2=0.488\,\mathrm{mag}$ ($\sigma_{W2}=0.1248\,\mathrm{mag}$, $8.8\times$ red controls) while ZTF $r$-band stays flat ($\mathrm{MAD}=0.016\,\mathrm{mag}$). Live 2026.07 NASA SPHEREx DR1 (104 channels) confirms $F_{4.6}/F_{3.4}=0.831$ ($W2_{\mathrm{syn}}=11.622$) rising cleanly above the $3{,}481\,\mathrm{K}$ photosphere (Fig.~\ref{fig:elg1}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/elg1_verification_plate.png}
+\caption{Offline verification plate for \textit{Elghamry-1} (Gaia DR4~1382999264817481088): 16-year $4.6\,\mu\mathrm{m}$ oscillation vs.\ flat ZTF optical light, $0.75\text{--}22\,\mu\mathrm{m}$ SED with 104-channel NASA SPHEREx DR1, 22-star red-control falsification with CatWISE/NEOWISE co-motion proof, and DECam DR10 / AllWISE $W3$ cutouts.}
+\label{fig:elg1}
+\end{figure*}
+
+\subsection{\textit{Elghamry-2} and \textit{Elghamry-3}: The Two Isolated PAH-Poor Passive Warm-MIR Ellipticals in SDSS DR18}
+Only $2/36{,}252$ ($0.0055\%$) pure passive SDSS DR18 ellipticals survive all morphological, neighbor, and radio vetoes. \textit{Elghamry-2} (SDSS~J141627.18+355511.0, $z=0.06701$, $\log M_*/M_\odot=10.36$, $\mathrm{NVSS}=-0.53\sigma$, $\mathrm{NUV}=2.73\sigma$, $W2-W3=+2.85$, $\gamma_{\mathrm{MIR}}\approx46\text{--}52\%$) is confirmed by a $2{,}114\,\mathrm{s}$ DESI DR1 optical spectrum to exhibit pure H$\alpha$ ($-9.6\sigma$) and H$\beta$ ($-8.0\sigma$) absorption, weak H$\delta$ (ruling out post-starburst E+A), and zero [O\,\textsc{ii}]/[O\,\textsc{iii}]/[N\,\textsc{ii}]/[S\,\textsc{ii}] emission, alongside a 110-channel SPHEREx spectrum lacking the $3.29\,\mu\mathrm{m}$ PAH starburst bump (Fig.~\ref{fig:elg2}). Its $5\times$ more massive twin, \textit{Elghamry-3} (SDSS~J115942.61+674249.7, $z=0.11456$, $1.1\times10^{11}\,M_\odot$, $\mathrm{fracDeV}=1.00$, $\mathrm{NVSS}=1.08\sigma$, $W3=15.2\sigma$, $W4=8.7\sigma$ img, $\gamma_{\mathrm{MIR}}\approx30\%$), exhibits rock-steady 10-yr NEOWISE-R photometry ($\sigma_{W1}=0.0093\,\mathrm{mag}$) and a flat 116-channel SPHEREx continuum.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/elg2_verification_plate.png}
+\caption{Offline verification plate for \textit{Elghamry-2} (SDSS~J141627.18+355511.0): rest-frame 110-channel NASA SPHEREx DR1 spectrum vs.\ starburst $3.29\,\mu\mathrm{m}$ PAH template, $2{,}114\,\mathrm{s}$ DESI DR1 pure passive absorption EWs, $0.75\text{--}22\,\mu\mathrm{m}$ SED, and DECam DR10 / AllWISE $W3$ cutouts.}
+\label{fig:elg2}
+\end{figure*}
+
+\subsection{\textit{Elghamry-4} and \textit{Elghamry-5}: Cool ($180\text{--}183\,\mathrm{K}$) Mature Dwarfs}
+\textit{Elghamry-4} ($d=105.86\,\mathrm{pc}$, $P_{\mathrm{chance}}=1\text{ in }10.37\times10^6$, $W3=44.9\sigma$, $W4=17.8\sigma$, $183\,\mathrm{K}$, $f_{\mathrm{IR}}=1.76\%$) pairs a clean 115-channel SPHEREx $<5\,\mu\mathrm{m}$ photosphere with a $35\%$ multi-year ZTF wave correlated with NEOWISE-R ($r=+0.81$) and flare-free TESS photometry ($0.30\%$ RMS). \textit{Elghamry-5} ($d=133.61\,\mathrm{pc}$, $P_{\mathrm{rot}}=51.34\,\mathrm{d}$ $\sim5\,\mathrm{Gyr}$, $V=-36.7\,\mathrm{km\,s^{-1}}$) shows $0.44\%$ $W1$ stability over $9.42\,\mathrm{yr}$ (514 NEOWISE epochs), $180\,\mathrm{K}$ excess ($f_{\mathrm{IR}}=1.18\%$), and zero $3.3\,\mu\mathrm{m}$ PAH ($-7.0\sigma$) in 111 SPHEREx channels.
+
+\section{Discussion and Decisive Follow-Up}
+Natural explanations must be tested first: (1) for \textit{Elghamry-1}, a hypervelocity terrestrial-zone giant impact \citep{Meng2015,Kenworthy2023} on a mature M2V dwarf is decisively tested by JWST MIRI LRS ($5\text{--}14\,\mu\mathrm{m}$) searching for $10\,\mu\mathrm{m}$ silicate emission vs.\ a smooth blackbody; (2) for \textit{Elghamry-2} and \textit{Elghamry-3}, heavily obscured ($A_V>5$) Compton-thick nuclei are decisively tested via JWST MIRI MRS ($5\text{--}28\,\mu\mathrm{m}$ PAH/[Ne\,\textsc{v}]/[O\,\textsc{iv}]) and Chandra/VLA 3~GHz; and (3) for \textit{Elghamry-4} and \textit{Elghamry-5}, sub-arcsecond JWST MIRI F1280W or millimeter interferometry (ALMA Band~7 for \textit{Elghamry-4}; NOEMA $1.3\,\mathrm{mm}$ for northern circumpolar \textit{Elghamry-5} at $\delta=+76.6^\circ$) distinguishes bound $180\,\mathrm{K}$ circumstellar emission from optically dark $<1''$ sub-mm DOGs.
+
+\begin{thebibliography}{99}
+\bibitem[Cotten \& Song(2016)]{Cotten2016} Cotten, T.~H., \& Song, I. 2016, ApJS, 225, 15
+\bibitem[Dyson(1960)]{Dyson1960} Dyson, F.~J. 1960, Science, 131, 1667
+\bibitem[Griffith et al.(2015)]{Griffith2015} Griffith, R.~L., Wright, J.~T., Maldonado, J., et al. 2015, ApJS, 217, 25
+\bibitem[Kenworthy et al.(2023)]{Kenworthy2023} Kenworthy, M., Lock, S., Kennedy, G., et al. 2023, Nature, 622, 251
+\bibitem[Marocco et al.(2021)]{Marocco2021} Marocco, F., et al. 2021, ApJS, 253, 8
+\bibitem[McDonald et al.(2012)]{McDonald2012} McDonald, I., Zijlstra, A.~A., \& Boyer, M.~L. 2012, MNRAS, 427, 343
+\bibitem[Melis et al.(2021)]{Melis2021} Melis, C., Olofsson, J., Song, I., et al. 2021, ApJ, 913, 131
+\bibitem[Meng et al.(2015)]{Meng2015} Meng, H.~Y.~A., Su, K.~Y.~L., Rieke, G.~H., et al. 2015, ApJ, 805, 77
+\bibitem[Ren et al.(2024)]{Ren2024} Ren, T., Garrett, M.~A., \& Siemion, A.~P.~V. 2024, MNRAS, 535, L1
+\bibitem[Suazo et al.(2024)]{Suazo2024} Suazo, M., Zackrisson, E., Mahto, P.~K., et al. 2024, MNRAS, 531, 695
+\bibitem[Wright et al.(2014)]{Wright2014} Wright, J.~T., Mullan, B., Sigurdsson, S., \& Povich, M.~S. 2014, ApJ, 792, 26
+\end{thebibliography}
+
+\end{document}

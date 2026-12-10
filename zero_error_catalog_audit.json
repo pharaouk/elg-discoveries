@@ -1,0 +1,237 @@
+{
+  "positive_controls": {
+    "CottenSong2016": {
+      "source": "J/ApJS/225/15",
+      "status": "HIT",
+      "count": 1,
+      "sample": " 1.4\t086.821250\t-51.066111\tbet Pic                \t-51 03 58\tP\t  12.39048\t 11.94781\t   5.76477\t  6.61697\t 2.65626\t 1.12451\t 8.17787\t 0.31035"
+    },
+    "Patel2014_WISE_Debris": {
+      "source": "J/ApJS/212/10",
+      "status": "CLEAR",
+      "count": 0,
+      "sample": ""
+    },
+    "McDonald2012_IRexcess": {
+      "source": "J/MNRAS/427/343",
+      "status": "HIT",
+      "count": 1,
+      "sample": " 0.04\t086.8211986\t-51.0665114\t 27321\t 86.82118072\t-51.06671341\t     19.440\t 8325\t           8.60\t420.00\t 2200\t  0.000\t 9.334e-17\t 2.1\t086.82"
+    },
+    "Suazo2024_Hephaistos": {
+      "source": "J/MNRAS/531/695",
+      "status": "CLEAR",
+      "count": 0,
+      "sample": ""
+    },
+    "B_vsx_Variables": {
+      "source": "B/vsx/vsx",
+      "status": "HIT",
+      "count": 1,
+      "sample": " 0.71\t327.5568237\t 14.1148596\t 8024143\tGaia DR3 1768914166695591296  \t0\t327.55682\t 14.11486\tROT                           \t \t 13.060\t \tG    "
+    }
+  },
+  "targets": {
+    "ELG-1": {
+      "vizier": {
+        "CottenSong2016": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "Patel2014_WISE_Debris": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "McDonald2012_IRexcess": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "Suazo2024_Hephaistos": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "B_vsx_Variables": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        }
+      },
+      "gaia_dr4": {
+        "gaiadr4.bh_two_body_orbit": {
+          "status": "CLEAR",
+          "detail": 0
+        },
+        "gaiadr4.nss_two_body_orbit": {
+          "status": "CLEAR",
+          "detail": 0
+        },
+        "gaiadr3.nss_two_body_orbit": {
+          "status": "CLEAR",
+          "detail": 0
+        },
+        "gaiadr4.gaia_exoplanet_candidates": {
+          "status": "CLEAR",
+          "detail": 0
+        }
+      }
+    },
+    "ELG-2": {
+      "vizier": {
+        "CottenSong2016": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "Patel2014_WISE_Debris": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "McDonald2012_IRexcess": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "Suazo2024_Hephaistos": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "B_vsx_Variables": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        }
+      },
+      "gaia_dr4": {}
+    },
+    "ELG-3": {
+      "vizier": {
+        "CottenSong2016": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "Patel2014_WISE_Debris": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "McDonald2012_IRexcess": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "Suazo2024_Hephaistos": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "B_vsx_Variables": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        }
+      },
+      "gaia_dr4": {}
+    },
+    "ELG-4": {
+      "vizier": {
+        "CottenSong2016": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "Patel2014_WISE_Debris": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "McDonald2012_IRexcess": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "Suazo2024_Hephaistos": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "B_vsx_Variables": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        }
+      },
+      "gaia_dr4": {
+        "gaiadr4.bh_two_body_orbit": {
+          "status": "CLEAR",
+          "detail": 0
+        },
+        "gaiadr4.nss_two_body_orbit": {
+          "status": "CLEAR",
+          "detail": 0
+        },
+        "gaiadr3.nss_two_body_orbit": {
+          "status": "CLEAR",
+          "detail": 0
+        },
+        "gaiadr4.gaia_exoplanet_candidates": {
+          "status": "CLEAR",
+          "detail": 0
+        }
+      }
+    },
+    "ELG-5": {
+      "vizier": {
+        "CottenSong2016": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "Patel2014_WISE_Debris": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "McDonald2012_IRexcess": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "Suazo2024_Hephaistos": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        },
+        "B_vsx_Variables": {
+          "status": "CLEAR",
+          "count": 0,
+          "sample": ""
+        }
+      },
+      "gaia_dr4": {
+        "gaiadr4.bh_two_body_orbit": {
+          "status": "CLEAR",
+          "detail": 0
+        },
+        "gaiadr4.nss_two_body_orbit": {
+          "status": "CLEAR",
+          "detail": 0
+        },
+        "gaiadr3.nss_two_body_orbit": {
+          "status": "CLEAR",
+          "detail": 0
+        },
+        "gaiadr4.gaia_exoplanet_candidates": {
+          "status": "CLEAR",
+          "detail": 0
+        }
+      }
+    }
+  }
+}

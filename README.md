@@ -1,10 +1,10 @@
-# ELG Astronomical Discoveries (`ELG-1` through `ELG-18`)
+# ELG Astronomical Discoveries (`ELG-1` through `ELG-22`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Release Date:** December 11, 2026  
 **License:** MIT (verification scripts and derived tables; underlying survey data are public domain / public archive releases)
 
-This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for eighteen previously unreported astronomical discoveries across live **Gaia DR4**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **TESS (`2018–2026`)**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10 / DES DR2**, **Pan-STARRS1**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **RACS**, **LoTSS**, **GALEX**).
+This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for twenty-two previously unreported astronomical discoveries across live **Gaia DR4**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **TESS (`2018–2026`)**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10 / DES DR2**, **Pan-STARRS1**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **RACS**, **LoTSS**, **GALEX**).
 
 ---
 
@@ -51,6 +51,17 @@ This repository provides **100% offline-reproducible verification scripts, froze
 | **[`ELG-16`](ELG-16_GaiaDR4_2834349940557361152/)** | `Gaia DR4 2834349940557361152` · `339.32085°, +19.88989°` (Pegasus) | **Bright (`G = 14.55`) unbound orphan HVS `F2` SG** (`d = 2.039 kpc`) | **`v_GC(RV=0) = 577.9 km/s`** (`550.7 km/s` after ZP); **`26.8σ` parallax locked to `0.15%` DR3→DR4** (`0.4913 -> 0.4905 mas`); **ZTF steady `0.011 mag` RMS across `2,673` `g+r` epochs**; `0` vari/NSS, inbound non-GC/non-LMC (`r_min_GC = 8.22 kpc`); `0/10` catalog/lit hits | `python3 ELG-16_GaiaDR4_2834349940557361152/verify_elg16.py` |
 | **[`ELG-17`](ELG-17_GaiaDR4_6739963161094198528/)** | `Gaia DR4 6739963161094198528` · `295.17112°, -37.26168°` (Corona Australis) | **`710.5 km/s` retrograde orphan HVS `F6` SG** (`d = 3.217 kpc`) | **`v_GC(RV=0) = 710.5 km/s`** (`639.6 km/s` after ZP, `v_tan = 953.4 km/s`); **`0.07σ` DR3→DR4 parallax lock** (`0.3143 -> 0.3109 mas`, `11.5σ`), `RUWE = 0.961`, `GOF = -1.35`, `0` neighbors `< 15"`, `0` vari/NSS, pure retrograde (`v_y = -705 km/s`), `0` disk crossings; `0/13` hits | `python3 ELG-17_GaiaDR4_6739963161094198528/verify_elg17.py` |
 | **[`ELG-18`](ELG-18_DESI_J085741+691048/)** | `DESI J085741.3+691048` (`AllWISE J085741.26+691048.5`) · `134.42192°, +69.18014°` (UMa) | **Extreme `z = 1.900` 4-trough `LoBAL` quasar** (Redrock failure rescue) | Four synchronized `~10,000 km/s` outflow troughs (**`BI_CIV = 14,771 km/s` [`99.5%` sat], `BI_SiIV = 14,372`, `BI_AlIII = 7,576`, `BI_MgII = 7,237`**), **`W1-W2 = +1.602`**, `W2-W3 = +3.257`, Gaia zero plx/PM; Redrock failed (`GALAXY z = 1.1120`); `0/9` hits | `python3 ELG-18_DESI_J085741+691048/verify_elg18.py` |
+
+---
+
+## Wave 5 — Gaia DR4 Unbound Hypervelocity Stars & Dark Compact-Remnant Binaries (`ELG-19` – `ELG-22`)
+
+| Designation | Sky Object & Coordinates (ICRS) | Class | Headline Verified Signature (2026-12-11) | Offline Verification |
+|---|---|---|---|---|
+| **[`ELG-19`](ELG-19_GaiaDR4_5678992473885604096/)** | `Gaia DR4 5678992473885604096` · `142.81184°, -17.55855°` (Hydra) | **RV-independent unbound HVS `F/G` dwarf** (`d = 1.969 kpc`) | **`v_gal >= 564.6 km/s` across ALL possible RVs** (`+66.2 km/s` above `MWPotential2014` `v_esc = 498.4 km/s`); `13.8σ` DR3→DR4 parallax lock (`0.31σ`), `RUWE = 0.993`, 7.1-yr ZTF `σ_r = 0.0185` (`487` ep), `0` nbs `< 10"`; `0` lit/SkyDex hits | `python3 ELG-19_GaiaDR4_5678992473885604096/verify_elg19.py` |
+| **[`ELG-20`](ELG-20_GaiaDR4_6523504127999377024/)** | `Gaia DR4 6523504127999377024` · `359.68768°, -50.69278°` (Phoenix) | **DR4-RV-confirmed unbound halo HVS** (`d = 2.058 kpc`) | **Newly measured Gaia DR4 `RV = +204.3 ± 7.0 km/s`** + `26.6σ` parallax -> **`v_gal = 574.9 km/s` (`+65.1 km/s > v_esc`)**, plunging inbound from `R = 46, Z = -7.7 kpc`, `RUWE = 1.049`, `0` nbs `< 10"`; `0` lit/SkyDex hits | `python3 ELG-20_GaiaDR4_6523504127999377024/verify_elg20.py` |
+| **[`ELG-21`](ELG-21_GaiaDR4_2136089207143596160/)** | `Gaia DR4 2136089207143596160` · `293.35286°, +51.59949°` (Cygnus) | **Nearby (`188.7 pc`) M-dwarf + dark `0.484 M_☉` remnant** | **`143.6σ` Gaia DR4 circular (`e = 0.050`) `1,341.5 d` orbit (`gof = -0.044`)**: `0.196 M_☉` metal-poor M-dwarf orbiting an optical & GALEX-UV-dark `0.484 ± 0.011 M_☉` degenerate remnant (`2.47 × M_1`), 7.6-yr ZTF `σ_r = 0.0195` (`1,974` ep); `0` lit/SkyDex hits | `python3 ELG-21_GaiaDR4_2136089207143596160/verify_elg21.py` |
+| **[`ELG-22`](ELG-22_GaiaDR4_2106526225689672576/)** | `Gaia DR4 2106526225689672576` · `285.99539°, +45.95913°` (Lyra) | **Eccentric (`e = 0.680`) dark `1.00 M_☉` compact-object binary** | **`63.1σ` Gaia DR4 `1,362.6 d` orbit (`gof = +0.695`)**: `1.03 M_☉` F7V dwarf (`d = 1,012 pc`, `110.4σ` plx) + dark `0.995 ± 0.047 M_☉` ultra-massive WD/CO candidate (`fluxratio = 0`), 7.6-yr ZTF `σ_r = 0.0127` (`2,944` ep), `0` nbs `< 10"`; `0` lit/SkyDex hits | `python3 ELG-22_GaiaDR4_2106526225689672576/verify_elg22.py` |
 
 ---
 

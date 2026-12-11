@@ -1,0 +1,33 @@
+{
+  "designation": "ELG-22",
+  "source_id": "2106526225689672576",
+  "ra": 285.99539,
+  "dec": 45.95913,
+  "d_pc": 1012.4,
+  "plx_dr4_mas": 0.98778,
+  "plx_dr4_err": 0.00895,
+  "ruwe_dr3": 2.16,
+  "G": 13.8977,
+  "M_G": 3.87,
+  "bp_rp": 0.7536,
+  "teff": 6297.9,
+  "logg": 4.2,
+  "mh": -0.09,
+  "period_d": 1362.5798,
+  "ecc": 0.68042,
+  "significance": 63.146,
+  "gof": 0.6949,
+  "m1_msun": 1.02806,
+  "m2_msun": 0.99511,
+  "m2_lower": 0.9473,
+  "fluxratio_upper": 0.0,
+  "ztf_r_std": 0.0127,
+  "ztf_total_epochs": 2944,
+  "gaia_neighbors_10as": 0,
+  "catalog_shield": {
+    "openalex": 0,
+    "arxiv": 0,
+    "zenodo": 0,
+    "skydex": 0
+  }
+}

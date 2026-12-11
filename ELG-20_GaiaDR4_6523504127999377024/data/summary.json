@@ -1,0 +1,32 @@
+{
+  "designation": "ELG-20",
+  "source_id": "6523504127999377024",
+  "ra": 359.68768,
+  "dec": -50.69278,
+  "d_pc": 2058.2,
+  "plx_dr4_mas": 0.48587,
+  "plx_dr4_err": 0.01824,
+  "plx_dr3_mas": 0.53745,
+  "pmra": -31.09149,
+  "pmdec": -57.96089,
+  "rv_dr4_kms": 204.295,
+  "rv_dr4_err": 7.021,
+  "G": 15.48679,
+  "M_G": 3.92,
+  "bp_rp": 0.6935,
+  "teff": 6399.5,
+  "logg": 4.26,
+  "mh": -0.76,
+  "ruwe": 1.0485,
+  "v_gal_kms": 574.89,
+  "v_esc_kms": 509.8,
+  "dv_above_esc_kms": 65.08,
+  "gaia_neighbors_10as": 0,
+  "catalog_shield": {
+    "simbad": 0,
+    "openalex": 0,
+    "arxiv": 0,
+    "zenodo": 0,
+    "skydex": 0
+  }
+}

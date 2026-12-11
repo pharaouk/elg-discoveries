@@ -1,0 +1,33 @@
+{
+  "designation": "ELG-19",
+  "source_id": "5678992473885604096",
+  "ra": 142.81184,
+  "dec": -17.55855,
+  "d_pc": 1969.1,
+  "plx_dr4_mas": 0.50784,
+  "plx_dr4_err": 0.03669,
+  "plx_dr3_mas": 0.52847,
+  "pmra": 57.32282,
+  "pmdec": -9.34031,
+  "pm_masyr": 58.0789,
+  "G": 16.49005,
+  "M_G": 5.02,
+  "bp_rp": 0.8966,
+  "teff": 6011.5,
+  "logg": 4.5,
+  "mh": -0.45,
+  "ruwe": 0.9933,
+  "v_gal_min_kms": 564.7,
+  "v_gal_rv0_kms": 602.9,
+  "v_esc_kms": 498.4,
+  "ztf_r_std": 0.0185,
+  "ztf_total_epochs": 487,
+  "gaia_neighbors_10as": 0,
+  "catalog_shield": {
+    "simbad": 0,
+    "openalex": 0,
+    "arxiv": 0,
+    "zenodo": 0,
+    "skydex": 0
+  }
+}

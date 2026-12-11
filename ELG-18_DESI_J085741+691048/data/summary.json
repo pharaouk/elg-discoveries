@@ -1,0 +1,101 @@
+{
+  "designation": "ELG-18",
+  "slug": "elg-18-j085741",
+  "author": "Farouk Elghamry (@pharaouk)",
+  "desi_targetid": "39633483055762517",
+  "gaia_dr4": "1118196831458034944",
+  "allwise": "AllWISE J085741.26+691048.5",
+  "ra_deg": 134.421919,
+  "dec_deg": 69.180141,
+  "z_redrock_wrong": 1.112,
+  "zwarn": 4,
+  "z_sys": 1.8999,
+  "z_walls": {
+    "SiIV": 1.9319,
+    "CIV": 1.905,
+    "AlIII": 1.8862,
+    "MgII": 1.8947
+  },
+  "beta_continuum": -0.66,
+  "troughs": {
+    "SiIV_1397": {
+      "lam_rest_A": 1396.76,
+      "lam_sys_A": 4050.4,
+      "lam_trough_min_A": 3924.8,
+      "v_min_kms": 0.0,
+      "v_max_kms": 22000.0,
+      "v_deepest_kms": 9300.0,
+      "max_depth_frac": 0.967,
+      "ew_rest_A": 67.9,
+      "BI_kms": 14372.0,
+      "AI_kms": 15103.0
+    },
+    "CIV_1549": {
+      "lam_rest_A": 1549.06,
+      "lam_sys_A": 4492.0,
+      "lam_trough_min_A": 4333.2,
+      "v_min_kms": 2200.0,
+      "v_max_kms": 22000.0,
+      "v_deepest_kms": 10600.0,
+      "max_depth_frac": 0.995,
+      "ew_rest_A": 74.9,
+      "BI_kms": 14771.0,
+      "AI_kms": 14941.0
+    },
+    "AlIII_1857": {
+      "lam_rest_A": 1857.4,
+      "lam_sys_A": 5386.2,
+      "lam_trough_min_A": 5278.4,
+      "v_min_kms": 2000.0,
+      "v_max_kms": 22000.0,
+      "v_deepest_kms": 6000.0,
+      "max_depth_frac": 0.754,
+      "ew_rest_A": 55.8,
+      "BI_kms": 7576.0,
+      "AI_kms": 7903.0
+    },
+    "MgII_2799": {
+      "lam_rest_A": 2798.75,
+      "lam_sys_A": 8116.0,
+      "lam_trough_min_A": 7858.8,
+      "v_min_kms": 2700.0,
+      "v_max_kms": 22000.0,
+      "v_deepest_kms": 9500.0,
+      "max_depth_frac": 0.702,
+      "ew_rest_A": 75.9,
+      "BI_kms": 7237.0,
+      "AI_kms": 7305.0
+    }
+  },
+  "allwise_phot": {
+    "W1": 16.147,
+    "e_W1": 0.051,
+    "W2": 14.545,
+    "e_W2": 0.046,
+    "W3": 11.288,
+    "e_W3": 0.15,
+    "W4": 8.873,
+    "e_W4": 0.457,
+    "W1_W2": 1.602,
+    "W2_W3": 3.257
+  },
+  "gaia_dr4_astrom": {
+    "G": 20.567,
+    "bp_rp": 1.127,
+    "plx": 0.146,
+    "plx_err": 0.512,
+    "pm": 0.147,
+    "ruwe": 1.032
+  },
+  "catalog_shield": {
+    "Milliquas_v8": 0,
+    "SDSS_DR16Q": 0,
+    "VLASS": 0,
+    "LoTSS_DR2": 0,
+    "eRASS1": 0,
+    "4XMM": 0,
+    "OpenAlex": 0,
+    "arXiv": 0,
+    "Zenodo": 0
+  }
+}

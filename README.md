@@ -1,10 +1,10 @@
-# ELG Astronomical Discoveries (`ELG-1` through `ELG-13`)
+# ELG Astronomical Discoveries (`ELG-1` through `ELG-18`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Release Date:** December 11, 2026  
 **License:** MIT (verification scripts and derived tables; underlying survey data are public domain / public archive releases)
 
-This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for thirteen previously unreported astronomical discoveries across live **Gaia DR4**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **TESS (`2018–2026`)**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10 / DES DR2**, **Pan-STARRS1**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **RACS**, **LoTSS**, **GALEX**).
+This repository provides **100% offline-reproducible verification scripts, frozen public archive tables, compressed cutouts, publication plates, and companion documentation** for eighteen previously unreported astronomical discoveries across live **Gaia DR4**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **TESS (`2018–2026`)**, **SDSS DR18**, **AllWISE / 10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR23/DR24**, **DECam Legacy DR10 / DES DR2**, **Pan-STARRS1**, and all-sky X-ray/radio/UV archives (**eRASS1**, **2RXS**, **4XMM**, **CSC2**, **VLASS**, **NVSS**, **FIRST**, **RACS**, **LoTSS**, **GALEX**).
 
 ---
 
@@ -39,6 +39,18 @@ This repository provides **100% offline-reproducible verification scripts, froze
 | **[`ELG-11`](ELG-11_TIC198083655_GaiaDR4_1121130435856384512/)** | `TIC 198083655` (`Gaia DR4 1121130435856384512`) · `141.56194°, +73.53978°` (`b = +36.5°`, UMa) | **Ultra-eccentric `e = 0.673` `K4V+K4V` binary** (`d = 608.5 pc`) | **`P = 40.98223 d`**, `e = 0.6734`, `ω = 128.4°`; `3.17 h` periastron primary vs **`10.25 h` (`3.23×` wider!) flat-bottom apastron secondary** at `φ_sec = 0.1996`; locked to `1–3 min` across **7 TESS sectors + 3 ZTF dips** + Gaia RVS (`RV_err = 6.22 km/s`, `46` transits); `0/13` catalog/lit hits | `python3 ELG-11_TIC198083655_GaiaDR4_1121130435856384512/verify_elg11.py` |
 | **[`ELG-12`](ELG-12_DESI_J082037+020805/)** | `DESI J082037.6+020805` · `125.15672°, +2.13475°` (Hydra) | **Achromatic lensless `9.11"` `z = 2.884` QSO twin** (`72 kpc` projected) | Single strict achromatic lensless survivor in `1,647,483` DESI-DR1 QSOs (`Δv = 35.1 km/s`); pitch-black DECam gap (`gapSNR = 0.55`); **`F_A/F_B = 2.015`, `R/B = 0.973` (`2.7%` flat over `5,000 Å`)**, `Lyα+NV r = +0.832`, `C IV r = +0.847`, **`Lyα forest r = +0.514`**; `0/15` catalog/lit hits | `python3 ELG-12_DESI_J082037+020805/verify_elg12.py` |
 | **[`ELG-13`](ELG-13_GaiaDR4_5008051168444580608/)** | `Gaia DR4 5008051168444580608` · `22.94969°, -41.10045°` (`b = -73.8°`, Phoenix) | **Nearby `242 pc` `P = 30.61 d` `K1V+K1V` twin binary** (`G = 12.77`) | Isolated (`0` neighbors `< 44"`, `RUWE = 1.018`, `W1-W3 = +0.002`); **locked to `7 min` RMS over `8 yr`** across TESS S02 (2018), S69 (2023), S107 (2026) (`P = 30.609250 d`, **`φ_sec = 0.50230`**, `e cos ω = +0.0036`); `RV_err = 0.84 km/s` (`78` transits); `0/13` catalog/lit hits | `python3 ELG-13_GaiaDR4_5008051168444580608/verify_elg13.py` |
+
+---
+
+## Wave 4 — Extreme DESI-DR1 Quasars & Pure-Astrometric Unbound Orphan Hypervelocity Stars (`ELG-14` – `ELG-18`)
+
+| Designation | Sky Object & Coordinates (ICRS) | Class | Headline Verified Signature (2026-12-11) | Offline Verification |
+|---|---|---|---|---|
+| **[`ELG-14`](ELG-14_DESI_J021903+121118/)** | `DESI J021903.3+121118` (`VLASS1QLCIR J021903.31+121118.4`) · `34.76376°, +12.18840°` (Aries) | **Dust-reddened `z = 2.0704` CSS radio quasar** (Redrock failure rescue) | `6` UV lines locked (`>34σ`: `Lyα, N V, Si IV, C IV, C III], Mg II`) after Redrock misclassified as `GALAXY z = 1.6524 (zwarn = 4)`; **`19.6 mJy NVSS -> 8.09 mJy VLASS` (`α = -1.16`)**, `β_λ = +1.23`, `W1-W2 = +1.06`, `W2-W3 = +3.85`; `0/10` catalog/lit hits | `python3 ELG-14_DESI_J021903+121118/verify_elg14.py` |
+| **[`ELG-15`](ELG-15_GaiaDR4_2925474440614717312/)** | `Gaia DR4 2925474440614717312` · `100.19254°, -23.05979°` (Canis Major) | **Pure-astrometric unbound orphan HVS `G5V`** (`d = 1.704 kpc`) | **`v_GC(RV=0) = 602.0 km/s`** (`575.1 km/s` after `+0.025 mas` ZP); `17.9σ` parallax locked DR3→DR4 (`0.648 -> 0.587 mas`), `PM = 87.2 mas/yr`, `RUWE = 1.026`, `56` vis, `0` neighbors `< 15"`, `0` vari/NSS, inbound non-GC/non-LMC (`r_min_GC = 9.23 kpc`); `0/11` catalog/lit hits | `python3 ELG-15_GaiaDR4_2925474440614717312/verify_elg15.py` |
+| **[`ELG-16`](ELG-16_GaiaDR4_2834349940557361152/)** | `Gaia DR4 2834349940557361152` · `339.32085°, +19.88989°` (Pegasus) | **Bright (`G = 14.55`) unbound orphan HVS `F2` SG** (`d = 2.039 kpc`) | **`v_GC(RV=0) = 577.9 km/s`** (`550.7 km/s` after ZP); **`26.8σ` parallax locked to `0.15%` DR3→DR4** (`0.4913 -> 0.4905 mas`); **ZTF steady `0.011 mag` RMS across `2,673` `g+r` epochs**; `0` vari/NSS, inbound non-GC/non-LMC (`r_min_GC = 8.22 kpc`); `0/10` catalog/lit hits | `python3 ELG-16_GaiaDR4_2834349940557361152/verify_elg16.py` |
+| **[`ELG-17`](ELG-17_GaiaDR4_6739963161094198528/)** | `Gaia DR4 6739963161094198528` · `295.17112°, -37.26168°` (Corona Australis) | **`710.5 km/s` retrograde orphan HVS `F6` SG** (`d = 3.217 kpc`) | **`v_GC(RV=0) = 710.5 km/s`** (`639.6 km/s` after ZP, `v_tan = 953.4 km/s`); **`0.07σ` DR3→DR4 parallax lock** (`0.3143 -> 0.3109 mas`, `11.5σ`), `RUWE = 0.961`, `GOF = -1.35`, `0` neighbors `< 15"`, `0` vari/NSS, pure retrograde (`v_y = -705 km/s`), `0` disk crossings; `0/13` hits | `python3 ELG-17_GaiaDR4_6739963161094198528/verify_elg17.py` |
+| **[`ELG-18`](ELG-18_DESI_J085741+691048/)** | `DESI J085741.3+691048` (`AllWISE J085741.26+691048.5`) · `134.42192°, +69.18014°` (UMa) | **Extreme `z = 1.900` 4-trough `LoBAL` quasar** (Redrock failure rescue) | Four synchronized `~10,000 km/s` outflow troughs (**`BI_CIV = 14,771 km/s` [`99.5%` sat], `BI_SiIV = 14,372`, `BI_AlIII = 7,576`, `BI_MgII = 7,237`**), **`W1-W2 = +1.602`**, `W2-W3 = +3.257`, Gaia zero plx/PM; Redrock failed (`GALAXY z = 1.1120`); `0/9` hits | `python3 ELG-18_DESI_J085741+691048/verify_elg18.py` |
 
 ---
 

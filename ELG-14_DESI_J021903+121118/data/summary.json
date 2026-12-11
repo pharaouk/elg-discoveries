@@ -1,0 +1,121 @@
+{
+  "designation": "ELG-14",
+  "slug": "elg-14-j021903",
+  "author": "Farouk Elghamry (@pharaouk)",
+  "desi_targetid": "39628079307428090",
+  "vlass": "VLASS1QLCIR J021903.31+121118.4",
+  "nvss": "NVSS 021903+121118",
+  "allwise": "AllWISE J021903.28+121118.0",
+  "gaia_dr4": "72968951738565376",
+  "ra_deg": 34.763762,
+  "dec_deg": 12.188402,
+  "z_redrock_wrong": 1.6524,
+  "zwarn": 4,
+  "z_true": 2.0704,
+  "z_std": 0.0037,
+  "lines": {
+    "LyA_1216": {
+      "lam_rest": 1215.67,
+      "lam_obs": 3737.3,
+      "z_line": 2.07427,
+      "fwhm_A": 12.3,
+      "fwhm_kms": 988.0,
+      "flux_int_1e17": 89.9,
+      "snr_int": 9.5
+    },
+    "NV_1240": {
+      "lam_rest": 1240.14,
+      "lam_obs": 3817.12,
+      "z_line": 2.07797,
+      "fwhm_A": 17.9,
+      "fwhm_kms": 1406.0,
+      "flux_int_1e17": 54.7,
+      "snr_int": 7.4
+    },
+    "SiIV_1397": {
+      "lam_rest": 1396.76,
+      "lam_obs": 4288.67,
+      "z_line": 2.07044,
+      "fwhm_A": 6.7,
+      "fwhm_kms": 471.0,
+      "flux_int_1e17": 22.6,
+      "snr_int": 6.1
+    },
+    "CIV_1549": {
+      "lam_rest": 1549.06,
+      "lam_obs": 4767.51,
+      "z_line": 2.07768,
+      "fwhm_A": 16.5,
+      "fwhm_kms": 1039.0,
+      "flux_int_1e17": 69.5,
+      "snr_int": 21.5
+    },
+    "HeII_1640": {
+      "lam_rest": 1640.42,
+      "lam_obs": 5024.89,
+      "z_line": 2.06317,
+      "fwhm_A": 10.1,
+      "fwhm_kms": 600.0,
+      "flux_int_1e17": 1.7,
+      "snr_int": 0.7
+    },
+    "CIII_1909": {
+      "lam_rest": 1908.73,
+      "lam_obs": 5859.72,
+      "z_line": 2.06996,
+      "fwhm_A": 41.1,
+      "fwhm_kms": 2103.0,
+      "flux_int_1e17": 35.2,
+      "snr_int": 14.8
+    },
+    "MgII_2799": {
+      "lam_rest": 2798.75,
+      "lam_obs": 8592.95,
+      "z_line": 2.07028,
+      "fwhm_A": 107.2,
+      "fwhm_kms": 3740.0,
+      "flux_int_1e17": 26.1,
+      "snr_int": 18.0
+    }
+  },
+  "radio": {
+    "nvss_1p4ghz_mjy": 19.6,
+    "nvss_err": 0.7,
+    "vlass_3p0ghz_mjy": 8.09,
+    "vlass_err": 0.237,
+    "vlass_sep_as": 0.295,
+    "alpha_rad": -1.16
+  },
+  "wise": {
+    "W1": 15.86,
+    "W2": 14.797,
+    "W3": 10.952,
+    "W4": 8.519,
+    "W1_W2": 1.063,
+    "W2_W3": 3.845
+  },
+  "sdss": {
+    "g": 21.577,
+    "r": 20.502,
+    "i": 19.89,
+    "z": 19.274,
+    "g_minus_z": 2.303
+  },
+  "gaia_dr4_astrom": {
+    "G": 20.257,
+    "ruwe": 0.987,
+    "pm_masyr": 0.351
+  },
+  "catalog_shield": {
+    "Milliquas_v8": 0,
+    "BZCAT5": 0,
+    "Fermi_4FGL": 0,
+    "WISE_Blazar": 0,
+    "eRASS1": 0,
+    "2RXS": 0,
+    "4XMM": 0,
+    "OpenAlex": 0,
+    "arXiv": 0,
+    "Zenodo": 0
+  }
+}

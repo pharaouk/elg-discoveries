@@ -1,0 +1,83 @@
+\documentclass[twocolumn,10pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{natbib}
+
+\title{\textbf{Wide-Separation Lensless DESI DR1 Quasar Twins and Redrock-Failure Rescues of Extreme Dust-Reddened Radio and Four-Trough LoBAL Quasars (\textit{ELG-10}, \textit{ELG-12}, \textit{ELG-14}, \textit{ELG-18})}}
+\author{Farouk Elghamry\\
+\small Independent Researcher (\texttt{https://github.com/pharaouk/elg-discoveries})}
+\date{December 11, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Auditing full 7,781-pixel DESI~DR1 spectra together with DECam Legacy DR10 imaging, AllWISE, VLASS/NVSS, and Gaia DR4 astrometry reveals four previously uncataloged extragalactic anomalies (\textit{ELG-10}, \textit{ELG-12}, \textit{ELG-14}, and \textit{ELG-18}; zero hits across Milliquas~v8, SDSS~DR16Q, published strong-lens catalogs, BZCAT5, OpenAlex, arXiv, Zenodo, and Skydex). First, we report two wide-separation quasar pairs lacking any visible foreground lens in deep DECam DR10 imaging: \textit{ELG-10} ($\theta=5.523''$, $z=1.59551/1.59475$, $\Delta v=87.7\,\mathrm{km\,s^{-1}}$, $r_{\mathrm{raw}}=0.913$, $r_{\mathrm{lines}}=0.800$), and \textit{ELG-12} ($\theta=9.114''$, $72.0\,\mathrm{kpc}$, $z=2.88392/2.88437$, $\Delta v=35.1\,\mathrm{km\,s^{-1}}$), the sole strict achromatic lensless survivor among $1{,}647{,}483$ DESI DR1 quasars with a pitch-black inter-image gap ($\mathrm{SNR}=0.55$), a $2.77\%$-flat flux ratio ($F_A/F_B=2.015$, $R/B=0.973$ over $5{,}000\,\text{\AA}$), tight Ly$\alpha$+N\,\textsc{v} ($r=+0.832$) and C\,\textsc{iv} ($r=+0.847$) similarity, and correlated foreground Ly$\alpha$ forest ($r=+0.514$). Second, we rescue two Cosmic-Noon blowout quasars misclassified as galaxies ($\mathrm{zwarn}=4$) by \texttt{Redrock}: \textit{ELG-14} (six UV lines locked at $z_{\mathrm{true}}=2.0704\pm0.0037$, $g-z=+2.30$, $W1-W2=+1.063$, compact steep-spectrum radio $19.6\to8.09\,\mathrm{mJy}$, $\alpha=-1.16$) and \textit{ELG-18} ($z_{\mathrm{sys}}=1.8999$, $W1-W2=+1.602$), an extreme four-trough LoBAL quasar with synchronized $\sim10{,}000\,\mathrm{km\,s^{-1}}$ outflows ($\mathrm{BI}_{\mathrm{CIV}}=14{,}771\,\mathrm{km\,s^{-1}}$ at $99.5\%$ saturation, $\mathrm{BI}_{\mathrm{SiIV}}=14{,}372$, $\mathrm{BI}_{\mathrm{AlIII}}=7{,}576$, $\mathrm{BI}_{\mathrm{MgII}}=7{,}237\,\mathrm{km\,s^{-1}}$). All results are 100\% offline-reproducible.
+\end{abstract}
+
+\section{Introduction}
+DESI~DR1 \citep{DESI2025} provides $3{,}600\text{--}9{,}824\,\text{\AA}$ spectroscopy for $>1.64\times10^6$ quasars and millions of flagged $\mathrm{zwarn}>0$ targets. Two high-value populations frequently slip past standard catalogs: (1) wide ($5''\text{--}10''$) achromatic quasar twins without visible foreground lens galaxies, probing either high-$M/L$ dark group lenses \citep{Inada2003,Napier2023} or rare synchronized physical binary quasars \citep{Hennawi2006,Findlay2018}; and (2) heavily reddened compact steep-spectrum (CSS) radio quasars and saturated low-ionization broad absorption line (LoBAL) winds that cause \texttt{Redrock} to mislabel them as $\mathrm{zwarn}=4$ galaxies \citep{Hall2002,Trump2006,Fawcett2023}.
+
+\section{Offline Verification Methods}
+All four objects are reproduced offline from frozen 7,781-pixel SPARCL DESI~DR1 spectra and multi-survey photometry at \url{https://github.com/pharaouk/elg-discoveries}. For \textit{ELG-10} and \textit{ELG-12}, distinct fiber \texttt{TARGETID}s at $5.52''$ and $9.11''$ rule out fiber crosstalk; we measure 491-bin raw and continuum-subtracted spectral correlations, blue/red flux-ratio flatness ($R/B$), Ly$\alpha$ forest correlation, and DECam DR10 inter-image gap SNR. For \textit{ELG-14}, six Gaussian UV line centroids lock $z_{\mathrm{true}}=2.0704\pm0.0037$, paired with NVSS/VLASS spectral index $\alpha_{\mathrm{rad}}=\ln(S_{3.0}/S_{1.4})/\ln(3.0/1.4)$. For \textit{ELG-18}, we integrate the standard \citet{Weymann1991} balnicity index $\mathrm{BI}=\int_{3000}^{25000}[1-f(v)/0.9]C(v)\,dv$ across Si\,\textsc{iv}, C\,\textsc{iv}, Al\,\textsc{iii}, and Mg\,\textsc{ii}.
+
+\section{Results}
+
+\begin{table*}[t]
+\centering
+\caption{Verified DESI~DR1 Extragalactic Discoveries (\textit{ELG-10}, \textit{ELG-12}, \textit{ELG-14}, \textit{ELG-18}).}
+\label{tab:desi}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+ID & DESI Designation & R.A., Decl. (deg) & Redshift $z$ & Class & Headline Verified Measurement & Shield \\
+\midrule
+\textit{ELG-10} & DESI J165842.6+310400 & 254.67751, $+31.06672$ & 1.59551 / 1.59475 & Lensless $5.52''$ twin & $\Delta v=87.7\,\mathrm{km/s}$, $r_{\mathrm{raw}}=0.913$, $r_{\mathrm{lines}}=0.800$, $0$ DECam lens & 0/11 \\
+\textit{ELG-12} & DESI J082037.6+020805 & 125.15672, $+2.13475$ & 2.88392 / 2.88437 & Achromatic $9.11''$ twin & $\Delta v=35.1\,\mathrm{km/s}$, $F_A/F_B=2.015$ ($R/B=0.973$), Ly$\alpha$ forest $r=0.514$ & 0/15 \\
+\textit{ELG-14} & DESI J021903.3+121118 & 34.76376, $+12.18840$ & 2.0704 (RR: 1.6524) & Reddened CSS QSO & 6 UV lines ($>34\sigma$), NVSS/VLASS $19.6\to8.09\,\mathrm{mJy}$ ($\alpha=-1.16$), $W1-W2=+1.06$ & 0/10 \\
+\textit{ELG-18} & DESI J085741.3+691048 & 134.42192, $+69.18014$ & 1.8999 (RR: 1.1120) & 4-trough LoBAL QSO & $\mathrm{BI}_{\mathrm{CIV}}=14{,}771$ (99.5\% sat), $\mathrm{BI}_{\mathrm{SiIV}}=14{,}372$, $W1-W2=+1.602$ & 0/9 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+\subsection{Lensless Quasar Twins (\textit{ELG-10} and \textit{ELG-12})}
+\textit{ELG-10} ($\theta=5.523''$, $47.0\,\mathrm{kpc}$, $z=1.59551/1.59475$, $\Delta v=87.7\,\mathrm{km\,s^{-1}}$) shows strong spectral similarity ($r_{\mathrm{raw}}=0.913$, $r_{\mathrm{lines}}=0.800$) with zero foreground DECam DR10 galaxies and a smooth blue-to-red ratio gradient ($1.422\to2.006$). \textit{ELG-12} ($\theta=9.114''$, $72.0\,\mathrm{kpc}$, $z=2.88392/2.88437$, $\Delta v=35.1\,\mathrm{km\,s^{-1}}$; Fig.~\ref{fig:elg12}) is the single strict achromatic lensless survivor across $1{,}647{,}483$ DESI DR1 quasars: its inter-image DECam gap is dark ($\mathrm{SNR}=0.55$), while $F_A/F_B=2.015$ stays achromatic to $2.77\%$ ($R/B=0.973$) across $5{,}000\,\text{\AA}$, with Ly$\alpha$+N\,\textsc{v} $r=+0.832$, C\,\textsc{iv} $r=+0.847$, and foreground Ly$\alpha$ forest ($3{,}950\text{--}4{,}550\,\text{\AA}$) $r=+0.514$.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/elg12_verification_plate.png}
+\caption{Offline verification plate for \textit{ELG-12} (DESI~J082037.6+020805): DECam DR10 cutout showing dark $9.11''$ gap ($\mathrm{SNR}=0.55$), scaled DESI DR1 spectra ($r_{\mathrm{raw}}=0.794$), flat achromatic flux ratio ($R/B=0.973$), and verification summary.}
+\label{fig:elg12}
+\end{figure*}
+
+\subsection{Redrock-Failure Blowout Rescues (\textit{ELG-14} and \textit{ELG-18})}
+\textit{ELG-14} (\texttt{zwarn}$=4$, \texttt{Redrock} \texttt{GALAXY} $z=1.6524$) is locked at $z_{\mathrm{true}}=2.0704\pm0.0037$ by six UV lines (C\,\textsc{iv} $21.5\sigma$, Mg\,\textsc{ii} $18.0\sigma$, C\,\textsc{iii}] $14.8\sigma$, Ly$\alpha$ $9.5\sigma$, N\,\textsc{v} $7.4\sigma$, Si\,\textsc{iv} $6.1\sigma$), paired with red optical/MIR colors ($g-z=+2.303$, $W1-W2=+1.063$, $W2-W3=+3.845$) and steep-spectrum compact radio emission ($19.6\to8.09\,\mathrm{mJy}$, $\alpha=-1.16$, CSS class). \textit{ELG-18} (\texttt{zwarn}$=4$, \texttt{Redrock} \texttt{GALAXY} $z=1.1120$; Fig.~\ref{fig:elg18}) is rescued as an extreme $z_{\mathrm{sys}}=1.8999$ four-trough LoBAL quasar ($W1-W2=+1.602$, $W2-W3=+3.257$, zero Gaia parallax/PM) with synchronized $0\text{--}22{,}000\,\mathrm{km\,s^{-1}}$ absorption in Si\,\textsc{iv} ($\mathrm{BI}=14{,}372\,\mathrm{km\,s^{-1}}$), C\,\textsc{iv} ($\mathrm{BI}=14{,}771\,\mathrm{km\,s^{-1}}$, $99.5\%$ saturated), Al\,\textsc{iii} ($\mathrm{BI}=7{,}576$), and Mg\,\textsc{ii} ($\mathrm{BI}=7{,}237\,\mathrm{km\,s^{-1}}$).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/elg18_verification_plate.png}
+\caption{Offline verification plate for \textit{ELG-18} (DESI~J085741.3+691048): DECam DR10 cutout, full DESI DR1 spectrum showing four synchronized $\sim10{,}000\,\mathrm{km\,s^{-1}}$ LoBAL troughs at $z_{\mathrm{sys}}=1.8999$, balnicity/depth comparison, and verification ledger.}
+\label{fig:elg18}
+\end{figure*}
+
+\section{Follow-Up Priorities}
+Deep NIR imaging (JWST NIRCam / Keck NIRC2 AO) of \textit{ELG-12} and \textit{ELG-10} immediately tests for a high-$z$ dark group lens inside the $9.11''$ and $5.52''$ gaps, while multi-epoch $8\,\mathrm{m}$ spectroscopy distinguishes gravitational time delays from binary-quasar variability. Near-IR spectroscopy (Keck NIRES / Gemini GNIRS) of \textit{ELG-14} and \textit{ELG-18} measures rest-frame H$\beta$/[O\,\textsc{iii}] black-hole masses and nuclear outflow energetics, complemented by VLBA imaging of \textit{ELG-14}'s young CSS radio jet.
+
+\begin{thebibliography}{99}
+\bibitem[DESI Collaboration(2025)]{DESI2025} DESI Collaboration, Abdul-Karim, M., et al. 2025, arXiv:2503.14745
+\bibitem[Fawcett et al.(2023)]{Fawcett2023} Fawcett, V.~A., Alexander, D.~M., Brodzeller, A., et al. 2023, MNRAS, 525, 5575
+\bibitem[Findlay et al.(2018)]{Findlay2018} Findlay, J.~R., Prochaska, J.~X., Hennawi, J.~F., et al. 2018, ApJS, 236, 44
+\bibitem[Hall et al.(2002)]{Hall2002} Hall, P.~B., Anderson, S.~F., Strauss, M.~A., et al. 2002, ApJS, 141, 267
+\bibitem[Hennawi et al.(2006)]{Hennawi2006} Hennawi, J.~F., Strauss, M.~A., Oguri, M., et al. 2006, AJ, 131, 1
+\bibitem[Inada et al.(2003)]{Inada2003} Inada, N., Oguri, M., Pindor, B., et al. 2003, Nature, 426, 810
+\bibitem[Napier et al.(2023)]{Napier2023} Napier, K., Sharon, K., Dahle, H., et al. 2023, ApJ, 959, 134
+\bibitem[Trump et al.(2006)]{Trump2006} Trump, J.~R., Hall, P.~B., Reichard, T.~A., et al. 2006, ApJS, 165, 1
+\bibitem[Weymann et al.(1991)]{Weymann1991} Weymann, R.~J., Morris, S.~L., Foltz, C.~B., \& Hewett, P.~C. 1991, ApJ, 373, 23
+\end{thebibliography}
+
+\end{document}

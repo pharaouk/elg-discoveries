@@ -30,3 +30,17 @@ python3 verify_elg16.py
 ```
 
 ![ELG-16 Verification Plate](figures/elg16_verification_plate.png)
+
+---
+
+## Reproducibility & Package Contents
+
+- **Offline Verification Script:** [`verify_elg16.py`](verify_elg16.py) — recomputes all core diagnostics from frozen local archive data and regenerates the 4-panel verification plate.
+- **Frozen Archive Bundle:** [`data/elg-16-j223717_bundle.json`](data/elg-16-j223717_bundle.json) (plus compact [`data/summary.json`](data/summary.json)).
+- **Compressed Cutout:** [`assets/cutout.webp`](assets/cutout.webp).
+- **Verification Plate:** [`figures/elg16_verification_plate.png`](figures/elg16_verification_plate.png).
+- **Skydex Ledger Page:** [https://skydex.org/elg-16-j223717](https://skydex.org/elg-16-j223717)
+
+```bash
+python3 ELG-16_GaiaDR4_2834349940557361152/verify_elg16.py
+```

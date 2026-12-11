@@ -29,3 +29,17 @@ python3 verify_elg22.py
 ```
 
 ![ELG-22 Verification Plate](figures/elg22_verification_plate.png)
+
+---
+
+## Reproducibility & Package Contents
+
+- **Offline Verification Script:** [`verify_elg22.py`](verify_elg22.py) — recomputes all core diagnostics from frozen local archive data and regenerates the 4-panel verification plate.
+- **Frozen Archive Bundle:** [`data/elg-22-j190359_bundle.json`](data/elg-22-j190359_bundle.json) (plus compact [`data/summary.json`](data/summary.json)).
+- **Compressed Cutout:** [`assets/cutout.webp`](assets/cutout.webp).
+- **Verification Plate:** [`figures/elg22_verification_plate.png`](figures/elg22_verification_plate.png).
+- **Skydex Ledger Page:** [https://skydex.org/elg-22-j190359](https://skydex.org/elg-22-j190359)
+
+```bash
+python3 ELG-22_GaiaDR4_2106526225689672576/verify_elg22.py
+```

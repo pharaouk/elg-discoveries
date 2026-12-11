@@ -1,8 +1,8 @@
-# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-9`)
+# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-22`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Repository:** `https://github.com/pharaouk/elg-discoveries`  
-**Date:** December 10, 2026
+**Date:** December 11, 2026
 
 ---
 
@@ -16,31 +16,50 @@
 | **`ELG-4`** | `Gaia DR4 1227155036451758208` | `14:16:35.63` (`214.14846°`) | `+13:59:34.8` (`+13.99301°`) | `G = 13.41` | `8.84` / `6.58` (`9.2 / 19.6 mJy`) | **JWST MIRI `F1280W`/`F1800W`** (`0.4"`) or **ALMA Band 7** + **Keck/HIRES** | `5 min` MIRI / `10 min` ALMA; `10 min` opt | Sub-arcsecond astrometric alignment (`183 K` circumstellar disk/ring vs. optically dark `<1"` DOG) + `Li I`/`Hα` |
 | **`ELG-5`** | `Gaia DR4 1692783985883621376` | `12:04:32.19` (`181.13412°`) | `+76:33:04.7` (`+76.55131°`) | `G = 14.75` | `10.10` / `8.12` (`2.9 / 4.7 mJy`) | **JWST MIRI `F1280W`/`F1800W`** (`0.4"`) or **NOEMA / SMA `1.3 mm`** *(northern circumpolar at `Dec = +76.6°`)* | `8 min` MIRI / `25 min` NOEMA | Sub-arcsecond alignment (`~5-Gyr` `180 K` bound ring/structure vs. optically dark background DOG) |
 
----
-
-## 2. Diagnostic Decision Matrix
-
-1. **`ELG-1` (Co-Moving Oscillating `547 K` M2V Dwarf):**
-   - **Silicate emission at `9.7 / 18 μm` (`JWST MIRI LRS`) + optical youth/RV diagnostics (`Hα`, `Li I 6708 Å`):** Confirms a post-giant-impact silicate vapor/debris cloud (`ASASSN-21qj` / `ID8` analog) around an older field M dwarf.
-   - **Smooth featureless `547 K` blackbody continuum across `5–14 μm` with single-star mature RV and zero `Li I`:** Strongly disfavors standard micron-scale silicate collision dust and prioritizes multi-epoch MIR monitoring.
-2. **`ELG-2` & `ELG-3` (Passive Warm-MIR Ellipticals — `2 / 36,252` in SDSS DR18):**
-   - **Strong `7.7/11.3 μm` PAH or high-ionization `[Ne V] 14.3/24.3 μm` lines (`JWST MIRI MRS`) or hard X-ray (`Chandra` `2–8 keV`) / `VLA 3 GHz` core detection:** Confirms a heavily obscured (`A_V > 5`) Compton-thick AGN torus or buried nuclear starburst.
-   - **Null X-ray/radio detection + smooth, PAH-weak, `[Ne V]`-free `~250–350 K` mid-IR continuum across `5–28 μm`:** Isolates an exceptionally rare class of quiescent warm-MIR elliptical galaxies requiring resolved mid-IR imaging.
-3. **`ELG-4` & `ELG-5` (`180–183 K` Mature Dwarfs):**
-   - **Offset sub-arcsecond centroid (`> 0.3"`) in `JWST MIRI F1280W` or `ALMA` (`ELG-4`) / `NOEMA` (`ELG-5`):** Confirms a rare chance alignment with an optically invisible dusty submillimeter galaxy.
-   - **Point-source or symmetric disk alignment (`< 0.1"`) centered on the Gaia DR4 star:** Confirms an extreme `180 K` circumstellar emitter (`f_IR = 1.2%–1.8%`) around a mature (`~5 Gyr` for `ELG-5`) K/M dwarf.
+### Wave-1 Diagnostic Decision Matrix
+1. **`ELG-1` (Co-Moving Oscillating `547 K` M2V Dwarf):** Silicate emission at `9.7 / 18 μm` (`JWST MIRI LRS`) + optical youth/RV diagnostics confirms a post-giant-impact silicate vapor/debris cloud (`ASASSN-21qj` / `ID8` analog) around an older field M dwarf; a smooth featureless `547 K` continuum with single-star mature RV and zero `Li I` disfavors standard micron-scale silicate dust and prioritizes multi-epoch MIR monitoring.
+2. **`ELG-2` & `ELG-3` (Passive Warm-MIR Ellipticals — `2 / 36,252` in SDSS DR18):** Strong `7.7/11.3 μm` PAH or `[Ne V] 14.3/24.3 μm` (`JWST MIRI MRS`) or hard X-ray (`Chandra`) / `VLA 3 GHz` core detection confirms a heavily obscured (`A_V > 5`) Compton-thick AGN torus or buried nuclear starburst; null X-ray/radio + smooth, PAH-weak, `[Ne V]`-free continuum isolates an exceptionally rare class of quiescent warm-MIR ellipticals.
+3. **`ELG-4` & `ELG-5` (`180–183 K` Mature Dwarfs):** An offset sub-arcsecond centroid (`> 0.3"`) in `JWST MIRI F1280W` or `ALMA`/`NOEMA` confirms a chance alignment with an optically dark sub-mm galaxy; alignment `< 0.1"` centered on the Gaia DR4 star confirms an extreme `180 K` circumstellar emitter (`f_IR = 1.2%–1.8%`) around a mature (`~5 Gyr` for `ELG-5`) K/M dwarf.
 
 ---
 
-## 3. Wave-2 Observing Target Table (`ELG-6` – `ELG-9`, Gaia DR4 Compact-Object Binaries)
+## 2. Wave-2 & Wave-5 Compact-Object Binaries (`ELG-6` – `ELG-9`, `ELG-21`, `ELG-22`)
 
-| Target | Gaia DR4 Source ID | RA / Dec (ICRS) | `G` Mag & SpType | Orbit (`P`, `e`, `m2`) | Pred. `K1` | Recommended Facility & Mode | Est. Time (2 Epochs) | Decisive Confirmation Test |
+| Target | Gaia DR4 Source ID | RA / Dec (ICRS) | `G` Mag & SpType | Orbit (`P`, `e`, `m_2`) | Pred. `K_1` | Recommended Facility & Mode | Est. Time (2 Epochs) | Decisive Confirmation Test |
 |---|---|---|---|---|---:|---|---:|---|
-| **`ELG-6`** | `2244790053399892608` | `303.36706°, +64.66653°` | `G = 15.23` (`G4V`) | `67.45 d`, `e = 0.197`, **`1.94 [1.74, 2.15] M_☉`** | **`37.0 km/s`** | **Keck HIRES / Gemini-N MAROON-X** (`R ≥ 30,000`) | `2 × 15 min` (spaced `~34 d`) | Direct `~74 km/s` peak-to-peak RV lock confirms massive NS / mass-gap-edge remnant & rules out SB2 |
-| **`ELG-7`** | `5400670862165771008` | `166.82496°, -36.11455°` | `G = 16.31` (`K1V`) | `422.77 d`, `e = 0.361`, **`1.90 [1.60, 2.26] M_☉`** | **`27.6 km/s`** | **VLT UVES / Magellan MIKE** (`R ≥ 25,000`) | `2 × 25 min` (spaced `~150 d`) | Confirms `K1 ≈ 28 km/s` reflex orbit around zero-jitter massive neutron star; MeerKAT L-band pulsar search |
-| **`ELG-8`** | `5382685703794320768` | `172.74030°, -42.06858°` | `G = 16.16` (`G6V`) | `313.46 d`, `e = 0.505`, **`1.70 [1.48, 1.94] M_☉`** | **`35.3 km/s`** | **VLT UVES / Magellan MIKE** (`R ≥ 25,000`) | `2 × 25 min` (near periastron) | Captures steep `i = 80.3°`, `e = 0.51` `~71 km/s` peak-to-peak RV swing around zero-jitter NS; MeerKAT pulsar search |
-| **`ELG-9`** | `3715719801411960320` | `200.43509°, +3.76885°` | `G = 15.62` (`G5V`) | `1,156.28 d`, `e = 0.609`, **`1.63 [1.49, 1.79] M_☉`** | **`15.3 km/s`** | **Keck HIRES / VLT UVES** (`R ≥ 20,000`) | `2 × 20 min` (near periastron) | Captures steep `e = 0.61` periastron RV swing for a high-latitude (`b = +65.5°`) halo/thick-disk dormant NS |
+| **`ELG-6`** | `2244790053399892608` | `303.36706°, +64.66653°` | `G = 15.23` (`G4V`) | `67.45 d`, `e = 0.197`, **`1.94 [1.74, 2.15] M_☉`** | **`37.0 km/s`** | **Keck HIRES / Gemini-N MAROON-X** (`R ≥ 30,000`) + **GBT/FAST** | `2 × 15 min` (spaced `~34 d`) | Direct `~74 km/s` peak-to-peak RV lock confirms massive NS / mass-gap-edge remnant & rules out SB2 |
+| **`ELG-7`** | `5400670862165771008` | `166.82496°, -36.11455°` | `G = 16.31` (`K1V`) | `422.77 d`, `e = 0.361`, **`1.90 [1.60, 2.26] M_☉`** | **`27.6 km/s`** | **VLT UVES / Magellan MIKE** (`R ≥ 25,000`) + **MeerKAT L-band** | `2 × 25 min` (spaced `~150 d`) | Confirms `K_1 ≈ 28 km/s` reflex orbit around zero-jitter massive neutron star; radio pulsar search |
+| **`ELG-8`** | `5382685703794320768` | `172.74030°, -42.06858°` | `G = 16.16` (`G6V`) | `313.46 d`, `e = 0.505`, **`1.70 [1.48, 1.94] M_☉`** | **`35.3 km/s`** | **VLT UVES / Magellan MIKE** (`R ≥ 25,000`) + **MeerKAT L-band** | `2 × 25 min` (near periastron) | Captures steep `i = 80.3°`, `e = 0.51` `~71 km/s` peak-to-peak RV swing around zero-jitter NS |
+| **`ELG-9`** | `3715719801411960320` | `200.43509°, +3.76885°` | `G = 15.62` (`G5V`) | `1,156.28 d`, `e = 0.609`, **`1.63 [1.49, 1.79] M_☉`** | **`15.3 km/s`** | **Keck HIRES / VLT UVES** (`R ≥ 20,000`) | `2 × 20 min` (near periastron) | Captures steep `e = 0.61` periastron RV swing for high-latitude (`b = +65.5°`) halo/thick-disk dormant NS |
+| **`ELG-21`** | `2136089207143596160` | `293.35286°, +51.59949°` | `G = 17.21` (`M4V`, `188.7 pc`) | `1,341.52 d`, `e = 0.050`, **`0.484 [0.474, 0.495] M_☉`** | **`9.8 km/s`** | **Keck HIRES/NIRSPEC** or **HST/COS + WFC3 UVIS** | `2 × 25 min` RV; `1 orbit` UV | Confirms `9.8 km/s` circular orbit & constrains cooling age (`T_eff < 7,000 K`) of nearby `0.484 M_☉` cool WD |
+| **`ELG-22`** | `2106526225689672576` | `285.99539°, +45.95913°` | **`G = 13.90`** (`F7V`, `1,012 pc`) | `1,362.58 d`, **`e = 0.680`**, **`0.995 [0.947, 1.042] M_☉`** | **`16.9 km/s`** | **Keck HIRES / HARPS-N / TRES** (`R ≥ 30,000`) + **Keck NIRES** | `2 × 10 min` optical; `15 min` NIR | Sharp `i = 78.9°`, `e = 0.68` periastron RV confirmation + NIR line-profile test ruling out inner `0.50+0.50 M_☉` M-dwarf pair |
 
-### Wave-2 Scientific Priority Note
-- **`ELG-6` (`m2 = 1.94 [1.74, 2.15] M_☉`, `P = 67.45 d`, `G = 15.23`)** is the highest-priority immediate follow-up target: its short `67-day` period enables full orbital phase coverage in a single observing semester, its Gaia DR4 RVS error (`4.73 km/s` across `49` transits) already independently confirms strong orbital reflex motion matching the predicted `3.74 km/s` scatter of a `K1 = 37.0 km/s` orbit, and its mass probes the upper neutron-star / lower mass-gap boundary (`~2.0 M_☉`).
-- **`ELG-8` (`m2 = 1.70 M_☉`, `P = 313.5 d`, `i = 80.3°`, `0.000 mas` jitter)** offers the second-largest radial-velocity amplitude (`K1 = 35.3 km/s`, `71 km/s` peak-to-peak) and sits only `7.4°` on the sky from `ELG-7`, enabling joint southern-hemisphere VLT UVES / Magellan MIKE + MeerKAT scheduling.
+### Compact-Binary Priority Notes
+- **`ELG-6` (`P = 67.45 d`, `m_2 = 1.94 M_☉`, `G = 15.23`)** is the fastest semester-scale NS confirmation target (`K_1 = 37.0 km/s`, already echoed by Gaia DR4 RVS `err = 4.73 km/s` over `49` transits).
+- **`ELG-22` (`G = 13.90`, `P = 1,362.6 d`, `e = 0.680`, `m_2 = 0.995 M_☉`)** is the brightest target in the compact-binary cohort and requires only `10 min` per epoch on `4m–10m` echelle spectrographs to confirm `K_1 = 16.9 km/s` (echoed by Gaia DR4 RVS `err = 4.86 km/s` over `51` transits) and test ultra-massive ONe WD / low-mass NS vs. inner M-dwarf triple.
+- **`ELG-7` & `ELG-8`** sit only `7.4°` apart in Centaurus, enabling joint southern-hemisphere VLT UVES / Magellan MIKE + MeerKAT pulsar campaigns.
+
+---
+
+## 3. Wave-3 & Wave-4 Extragalactic DESI DR1 Targets (`ELG-10`, `ELG-12`, `ELG-14`, `ELG-18`)
+
+| Target | Primary Designation | RA / Dec (ICRS) | Mag & Redshift | Key Archival Signature | Highest-Priority Facility & Mode | Est. Time | Decisive Physical Discriminant |
+|---|---|---|---|---|---|---:|---|
+| **`ELG-10`** | `DESI J165842.6+310400` | `254.67751°, +31.06672°` | `G = 20.63`, `z = 1.5955 / 1.5948` | `5.52"` lensless twin (`47 kpc`, `Δv = 88 km/s`, `r_raw = 0.913`, `0` DECam lens) | **Keck NIRC2 AO (`Ks`)** or **HST WFC3/IR** + **Keck LRIS** | `20 min` NIR; `30 min` spec | Searches gap for optically faint `z > 0.8` lens galaxy; checks time-delayed vs. independent flux variability |
+| **`ELG-12`** | `DESI J082037.6+020805` | `125.15672°, +2.13475°` | `G = 21.14`, `z = 2.8839 / 2.8844` | **Achromatic `9.11"` lensless twin (`72 kpc`, `Δv = 35 km/s`, `R/B = 0.973`, `gap SNR = 0.55`, `Lyα` forest `r = 0.514`)** | **JWST NIRCam (`F150W/F277W`)** or **Keck NIRC2 AO** + **VLT X-shooter** (`2` ep) | `15 min` NIRCam; `2 × 45 min` spec | Detects/rules out a high-`z` dark cluster/group lens inside the `9.11"` gap; resolves `R > 6,000` transverse `Lyα` forest absorption & time-delay coherence |
+| **`ELG-14`** | `DESI J021903.3+121118` | `34.76376°, +12.18840°` | `G = 20.26`, `z = 2.0704` | Rescued reddened CSS radio quasar (`19.6 -> 8.09 mJy`, `α = -1.16`, `W1-W2 = +1.06`) | **Keck NIRES / Gemini GNIRS (`JHK`)** + **VLBA `1.4/5 GHz`** | `30 min` NIR; `1 hr` VLBA | Measures rest-frame `Hβ`/`[O III]` `M_BH` & outflow kinematics; VLBA resolves compact `< 1 kpc` young CSS jet |
+| **`ELG-18`** | `DESI J085741.3+691048` | `134.42192°, +69.18014°` | `G = 20.57`, `z = 1.8999` | Rescued extreme 4-trough `LoBAL` (**`BI_CIV = 14,771 km/s`**, `99.5%` sat, `W1-W2 = +1.60`) | **Keck NIRES / Gemini GNIRS (`JHK`)** + **Keck LRIS** (2nd epoch) | `30 min` NIR; `25 min` opt | Measures systemic `Hβ`/`[O III]` redshift & Eddington ratio; tests BAL trough variability (`Δt ~ 3–5 yr` vs. DESI) |
+
+---
+
+## 4. Wave-3, Wave-4 & Wave-5 Galactic Dynamics Targets (`ELG-11`, `ELG-13`, `ELG-15` – `ELG-17`, `ELG-19`, `ELG-20`)
+
+| Target | Gaia DR4 Source ID | RA / Dec (ICRS) | `G` & Dist. | Class & Key Verified Metric | Highest-Priority Facility & Mode | Est. Time | Decisive Confirmation Test |
+|---|---|---|---|---|---|---:|---|
+| **`ELG-11`** | `1121130435856384512` (`TIC 198083655`) | `141.56194°, +73.53978°` | `14.87` (`608.5 pc`) | Ultra-eccentric `K4V+K4V` EB (`P = 40.98 d`, **`e = 0.673`**, `3.17 h` vs `10.25 h`) | **Keck HIRES / Gemini-N MAROON-X / HARPS-N** (`R ≥ 40,000`) | `4 × 15 min` (quadratures + peri) | Double-lined (`SB2`) dynamical masses & radii (`< 1%`) to test K-dwarf inflation & apsidal precession (`dω/dt`) |
+| **`ELG-13`** | `5008051168444580608` | `22.94969°, -41.10045°` | **`12.77`** (`241.7 pc`) | Nearby twin `K1V+K1V` EB (`P = 30.61 d`, `φ_sec = 0.5023`, `8 yr` lock) | **ESO 2.2m FEROS / CTIO CHIRON / HARPS** (`R ≥ 40,000`) | `4 × 10 min` | `< 1%` dynamical masses/radii for bright isolated wide K1V twin benchmark |
+| **`ELG-15`** | `2925474440614717312` | `100.19254°, -23.05979°` | `16.69` (`1.70 kpc`) | Unbound orphan HVS `G5V` (`v_GC(RV=0) = 602.0 km/s`, `RUWE = 1.026`) | **Magellan MIKE / VLT X-shooter / Keck ESI** | `20 min` | Measures `RV` for full 6D backward orbit + `[Fe/H]`, `[α/Fe]` origin tag (LMC/GC/cluster/D⁶) |
+| **`ELG-16`** | `2834349940557361152` | `339.32085°, +19.88989°` | **`14.55`** (`2.04 kpc`) | Bright unbound orphan HVS `F2` (`v_GC(RV=0) = 577.9 km/s`, `26.8σ` plx, `2,673` flat ZTF) | **Keck HIRES / VLT UVES** (`R ≥ 30,000`) | `10 min` | Highest-SNR chemical tagging (`[α/Fe]`, `Ba/Eu`, `v sin i`) + full 6D `RV` lock |
+| **`ELG-17`** | `6739963161094198528` | `295.17112°, -37.26168°` | `15.77` (`3.22 kpc`) | **`710.5 km/s`** pure retrograde orphan HVS (`v_y = -705 km/s`, `0.07σ` DR3->DR4 lock) | **Magellan MIKE / VLT UVES** (`R ≥ 25,000`) | `20 min` | Measures full 6D speed (likely `> 710 km/s`!) + chemical abundances to test extragalactic vs. `D⁶` ejection |
+| **`ELG-19`** | `5678992473885604096` | `142.81184°, -17.55855°` | `16.49` (`1.97 kpc`) | **RV-independent unbound HVS (`v_gal ≥ 564.7 km/s` ALL RVs)**, `487` flat ZTF | **Magellan MIKE / VLT X-shooter / Keck ESI** | `20 min` | Locks exact 3D launch vector (`RV`) & chemical fingerprint of guaranteed unbound star |
+| **`ELG-20`** | `6523504127999377024` | `359.68768°, -50.69278°` | `15.49` (`2.06 kpc`) | **6D DR4-RV-confirmed unbound halo HVS (`RV = +204.3 ± 7.0`, `v_gal = 574.9 km/s`)** | **Magellan MIKE / VLT UVES** (`R ≥ 30,000`) | `15 min` | High-resolution `[α/Fe]`, `Li`, `C/N`, `r`-process chemical forensics of an already-6D-confirmed plunging halo interloper |

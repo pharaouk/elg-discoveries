@@ -1,0 +1,27 @@
+# Companion Research Manuscripts (`ELG-1` through `ELG-22`)
+
+**Author:** Farouk Elghamry (`@pharaouk`)  
+**Last Updated:** December 11, 2026  
+
+This directory contains four self-contained thematic research manuscripts (each provided in both Markdown `.md` and LaTeX `.tex` formats) together with all 22 offline-regenerated 4-panel verification plates under [`figures/`](figures/).
+
+| Paper | Files | Scope & Designations | Core Theme |
+|---|---|---|---|
+| **Paper I** | [`manuscript.md`](manuscript.md) · [`manuscript.tex`](manuscript.tex) | **`ELG-1` – `ELG-5`** (5 objects) | Multi-epoch NASA SPHEREx DR1, Gaia DR4, and DESI DR1 identification of co-moving/mature mid-infrared stellar excesses and PAH-poor passive warm-MIR ellipticals |
+| **Paper II** | [`paper2_compact_object_binaries.md`](paper2_compact_object_binaries.md) · [`paper2_compact_object_binaries.tex`](paper2_compact_object_binaries.tex) | **`ELG-6` – `ELG-9`, `ELG-21`, `ELG-22`** (6 objects) | Six uncataloged Gaia DR4 astrometric dark compact-object binary candidates spanning massive neutron stars (`1.63–1.94 M_☉`), an eccentric `1.00 M_☉` ultra-massive WD/CO remnant, and a nearby `188.7 pc` M-dwarf + cool degenerate companion |
+| **Paper III** | [`paper3_desi_extreme_quasars_lensless_twins.md`](paper3_desi_extreme_quasars_lensless_twins.md) · [`paper3_desi_extreme_quasars_lensless_twins.tex`](paper3_desi_extreme_quasars_lensless_twins.tex) | **`ELG-10`, `ELG-12`, `ELG-14`, `ELG-18`** (4 objects) | Wide-separation lensless achromatic DESI DR1 quasar twins (`5.52"` and `9.11"`) and Redrock-failure rescues of a dust-reddened `z = 2.0704` CSS radio quasar and an extreme `BI_CIV = 14,771 km/s` four-trough `LoBAL` quasar |
+| **Paper IV** | [`paper4_unbound_hvs_and_eccentric_binaries.md`](paper4_unbound_hvs_and_eccentric_binaries.md) · [`paper4_unbound_hvs_and_eccentric_binaries.tex`](paper4_unbound_hvs_and_eccentric_binaries.tex) | **`ELG-11`, `ELG-13`, `ELG-15` – `ELG-17`, `ELG-19`, `ELG-20`** (7 objects) | Five Gaia DR4 unbound orphan hypervelocity stars (`565–711 km/s`) and two long-period detached K-dwarf eclipsing binaries (`P = 30.61 d` and `40.98 d`, `e = 0.673`) locked across 8 years of TESS and ZTF photometry |
+
+## Compiling LaTeX Sources
+
+Each `.tex` file uses standard TeX Live packages (`geometry`, `graphicx`, `amsmath`, `amssymb`, `booktabs`, `hyperref`, `natbib`) and references plates inside `figures/` relative to this directory:
+
+```bash
+cd paper
+pdflatex manuscript.tex
+pdflatex paper2_compact_object_binaries.tex
+pdflatex paper3_desi_extreme_quasars_lensless_twins.tex
+pdflatex paper4_unbound_hvs_and_eccentric_binaries.tex
+```
+
+All underlying tables, frozen public-archive JSON/CSV bundles, and standalone verification scripts reside in the corresponding top-level `ELG-1` through `ELG-22` folders of this repository.

@@ -13,3 +13,17 @@ python3 verify_elg10.py
 ```
 
 ![ELG-10 Verification Plate](figures/elg10_verification_plate.png)
+
+---
+
+## Reproducibility & Package Contents
+
+- **Offline Verification Script:** [`verify_elg10.py`](verify_elg10.py) — recomputes all core diagnostics from frozen local archive data and regenerates the 4-panel verification plate.
+- **Frozen Archive Bundle:** [`data/elg-10-j165842_bundle.json`](data/elg-10-j165842_bundle.json) (plus compact [`data/summary.json`](data/summary.json)).
+- **Compressed Cutout:** [`assets/cutout.webp`](assets/cutout.webp).
+- **Verification Plate:** [`figures/elg10_verification_plate.png`](figures/elg10_verification_plate.png).
+- **Skydex Ledger Page:** [https://skydex.org/elg-10-j165842](https://skydex.org/elg-10-j165842)
+
+```bash
+python3 ELG-10_DESI_J165842+310400/verify_elg10.py
+```

@@ -1,0 +1,88 @@
+\documentclass[twocolumn,10pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{natbib}
+
+\title{\textbf{Five Gaia DR4 Unbound Orphan Hypervelocity Stars and Two Long-Period Detached K-Dwarf Eclipsing Binaries Locked Across 8 Years of TESS and ZTF Photometry (\textit{ELG-11}, \textit{ELG-13}, \textit{ELG-15}--\textit{ELG-17}, \textit{ELG-19}, \textit{ELG-20})}}
+\author{Farouk Elghamry\\
+\small Independent Researcher (\texttt{https://github.com/pharaouk/elg-discoveries})}
+\date{December 11, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Combining 5.5-year Gaia DR4 astrometry and radial velocities with multi-sector TESS (2018--2026) and ZTF~DR24 photometry, we report seven previously uncataloged Galactic stellar dynamics discoveries: five unbound orphan hypervelocity stars (\textit{ELG-15}--\textit{ELG-17}, \textit{ELG-19}, and \textit{ELG-20}) and two long-period detached K-dwarf eclipsing binaries (\textit{ELG-11} and \textit{ELG-13}), all verified zero-hit across prior HVS and eclipsing-binary catalogs, OpenAlex, arXiv, Zenodo, and Skydex. All five HVS are isolated, metal-poor ($[\mathrm{M/H}]=-0.45$ to $-1.05$) F/G single stars ($\mathrm{RUWE}=0.96\text{--}1.21$, DR3$\to$DR4 parallax locked) exceeding the local \texttt{MWPotential2014} escape velocity ($v_{\mathrm{esc}}\approx498\text{--}510\,\mathrm{km\,s^{-1}}$): \textit{ELG-20} ($d=2.058\,\mathrm{kpc}$, $26.6\sigma$ parallax) is 6D-confirmed by a new 83-transit Gaia DR4 radial velocity ($\mathrm{RV}=+204.3\pm7.0\,\mathrm{km\,s^{-1}}$, $v_{\mathrm{gal}}=574.9\,\mathrm{km\,s^{-1}}$, $+65.1\,\mathrm{km\,s^{-1}}>v_{\mathrm{esc}}$); \textit{ELG-19} ($d=1.969\,\mathrm{kpc}$) is mathematically unbound for all possible radial velocities ($\min_{\mathrm{RV}} v_{\mathrm{gal}}=564.7\,\mathrm{km\,s^{-1}}$); \textit{ELG-17} reaches $v_{\mathrm{GC}}(\mathrm{RV}=0)=710.5\,\mathrm{km\,s^{-1}}$ on a pure retrograde halo orbit ($v_y=-705\,\mathrm{km\,s^{-1}}$); and \textit{ELG-15} ($602.0\,\mathrm{km\,s^{-1}}$) and bright \textit{ELG-16} ($G=14.55$, $577.9\,\mathrm{km\,s^{-1}}$, 2,673 ZTF epochs $\sigma=0.011\,\mathrm{mag}$) trace inbound non-GC, non-LMC orbits. In the eclipsing-binary sample, \textit{ELG-11} (TIC~198083655, $P=40.982232\,\mathrm{d}$, $e=0.644\text{--}0.673$, $\phi_{\mathrm{sec}}=0.1996$) exhibits a $3.17\,\mathrm{h}$ periastron primary vs.\ a $10.25\,\mathrm{h}$ ($3.23\times$ wider) flat-bottom apastron secondary locked across 7 TESS sectors + 3 ZTF dips, while nearby \textit{ELG-13} ($d=241.7\,\mathrm{pc}$, $G=12.77$, $P=30.609250\,\mathrm{d}$, $\phi_{\mathrm{sec}}=0.50230$) is locked to $7\,\mathrm{min}$ RMS over $8.0\,\mathrm{yr}$ (TESS S02/S69/S107).
+\end{abstract}
+
+\section{Introduction}
+High-precision Gaia DR4 parallaxes, proper motions, and radial velocities eliminate parallax-outlier false positives in searches for non-Galactic-Center ("orphan") unbound hypervelocity stars \citep{Hills1988,Brown2015,Hattori2018,Marchetti2019,Li2023}. Simultaneously, combining Gaia multi-band dip skewness with multi-year TESS and ZTF monitoring recovers long-period ($P>30\,\mathrm{d}$) detached K-dwarf eclipsing binaries missed by single-sector searches \citep{Torres2010,Prsa2022}. All seven discoveries reported here are 100\% offline-reproducible via \url{https://github.com/pharaouk/elg-discoveries}.
+
+\section{Verification Methodology}
+For the five HVS (\textit{ELG-15}--\textit{ELG-17}, \textit{ELG-19}, \textit{ELG-20}), we transform Gaia DR4 astrometry to Galactocentric coordinates ($R_0=8.122\,\mathrm{kpc}$, $Z_0=20.8\,\mathrm{pc}$, $\vec{v}_\odot=(12.9,245.6,7.78)\,\mathrm{km\,s^{-1}}$; \citealt{Gravity2018,Drimmel2018}), evaluate escape margins against \texttt{MWPotential2014} \citep{Bovy2015}, verify DR3$\to$DR4 parallax stability and ZTF photometric steadiness, and integrate orbits backward ($-80$ to $-150\,\mathrm{Myr}$). For \textit{ELG-11} and \textit{ELG-13}, we fit multi-sector TESS and ZTF eclipse mid-times and invert $(\phi_{\mathrm{sec}}, D_s/D_p)$ via exact Keplerian orbital equations to obtain $(e,\omega)$.
+
+\section{Results}
+
+\begin{table*}[t]
+\centering
+\caption{Verified Parameters of the Five Unbound Hypervelocity Stars (\textit{ELG-15}--\textit{ELG-17}, \textit{ELG-19}, \textit{ELG-20}) and Two Detached K-Dwarf Eclipsing Binaries (\textit{ELG-11}, \textit{ELG-13}).}
+\label{tab:hvs_eb}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llllll@{}}
+\toprule
+ID & Gaia DR4 Source ID & R.A., Decl. (deg) & $d$ / $G$ & Core Verified Kinematic or Orbital Measurement & Multi-Archive Proof \\
+\midrule
+\textit{ELG-15} & 2925474440614717312 & 100.19254, $-23.05979$ & 1.704 kpc / 16.69 & $v_{\mathrm{GC}}(\mathrm{RV}=0)=602.0\,\mathrm{km/s}$ (575.1 w/ ZP) & $17.9\sigma$ plx, $\mathrm{RUWE}=1.026$, inbound non-GC/LMC \\
+\textit{ELG-16} & 2834349940557361152 & 339.32085, $+19.88989$ & 2.039 kpc / 14.55 & $v_{\mathrm{GC}}(\mathrm{RV}=0)=577.9\,\mathrm{km/s}$ (550.7 w/ ZP) & $26.8\sigma$ plx (0.15\% DR3$\to$DR4), 2,673 ZTF $\sigma=0.011$m \\
+\textit{ELG-17} & 6739963161094198528 & 295.17112, $-37.26168$ & 3.217 kpc / 15.77 & $v_{\mathrm{GC}}(\mathrm{RV}=0)=710.5\,\mathrm{km/s}$ ($v_y=-705$) & $0.07\sigma$ DR3$\to$DR4 lock, $\mathrm{RUWE}=0.961$, 0 disk crossings \\
+\textit{ELG-19} & 5678992473885604096 & 142.81184, $-17.55855$ & 1.969 kpc / 16.49 & $\min_{\mathrm{RV}} v_{\mathrm{gal}}=564.7\,\mathrm{km/s}$ ($+66.3>v_{\mathrm{esc}}$) & $13.8\sigma$ plx ($0.31\sigma$ lock), 487 ZTF $\sigma_r=0.0185$m \\
+\textit{ELG-20} & 6523504127999377024 & 359.68768, $-50.69278$ & 2.058 kpc / 15.49 & 6D $v_{\mathrm{gal}}=574.9\,\mathrm{km/s}$ (DR4 $\mathrm{RV}=+204.3$) & $26.6\sigma$ plx, 83 RVS transits, inbound from $R=46\,$kpc \\
+\midrule
+\textit{ELG-11} & 1121130435856384512 & 141.56194, $+73.53978$ & 608.5 pc / 14.87 & $P=40.982232\,\mathrm{d}$, $e=0.644\text{--}0.673$, $\phi_{\mathrm{sec}}=0.1996$ & $3.17\,\mathrm{h}$ vs.\ $10.25\,\mathrm{h}$ ($3.23\times$), 7 TESS + 3 ZTF + RVS \\
+\textit{ELG-13} & 5008051168444580608 & 22.94969, $-41.10045$ & 241.7 pc / 12.77 & $P=30.609250\,\mathrm{d}$, $\phi_{\mathrm{sec}}=0.50230$, $e\cos\omega=+0.0036$ & Locked $7\,\mathrm{min}$ RMS over $8.0\,\mathrm{yr}$ (TESS S02/S69/S107) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+\subsection{Unbound Orphan Hypervelocity Stars (\textit{ELG-15}--\textit{ELG-17}, \textit{ELG-19}, \textit{ELG-20})}
+\textit{ELG-20} ($d=2.058\,\mathrm{kpc}$, $26.6\sigma$ parallax) provides full 6D confirmation via its new 83-transit Gaia DR4 radial velocity ($\mathrm{RV}=+204.30\pm7.02\,\mathrm{km\,s^{-1}}$), yielding $v_{\mathrm{gal}}=574.9\,\mathrm{km\,s^{-1}}$ ($+65.1\,\mathrm{km\,s^{-1}}>v_{\mathrm{esc}}$) on an inbound plunging orbit from $(R,Z)=(46,-7.7)\,\mathrm{kpc}$ (Fig.~\ref{fig:elg20}). \textit{ELG-19} ($d=1.969\,\mathrm{kpc}$, $\mathrm{RUWE}=0.993$) is mathematically unbound regardless of radial velocity ($\min_{\mathrm{RV}} v_{\mathrm{gal}}=564.7\,\mathrm{km\,s^{-1}}$ vs.\ $v_{\mathrm{esc}}=498.4\,\mathrm{km\,s^{-1}}$). \textit{ELG-17} ($d=3.217\,\mathrm{kpc}$, $0.07\sigma$ DR3$\to$DR4 parallax lock) reaches $v_{\mathrm{GC}}(\mathrm{RV}=0)=710.5\,\mathrm{km\,s^{-1}}$ ($639.6\,\mathrm{km\,s^{-1}}$ with $+0.025\,\mathrm{mas}$ ZP) on a pure retrograde orbit ($v_y=-704.9\,\mathrm{km\,s^{-1}}$) with zero disk crossings. \textit{ELG-15} ($602.0\,\mathrm{km\,s^{-1}}$) and bright \textit{ELG-16} ($G=14.55$, $577.9\,\mathrm{km\,s^{-1}}$, $2{,}673$ ZTF epochs steady at $0.011\,\mathrm{mag}$) likewise miss both the Galactic Center ($r_{\min}=8.2\text{--}9.2\,\mathrm{kpc}$) and LMC ($d_{\min}=48\text{--}50\,\mathrm{kpc}$).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/elg20_verification_plate.png}
+\caption{Offline verification plate for \textit{ELG-20} (Gaia DR4~6523504127999377024): DECam cutout, 6D backward Galactic orbit plunging from $R=46\,\mathrm{kpc}$ ($v_{\mathrm{gal}}=574.9\,\mathrm{km\,s^{-1}}$), DR3$\to$DR4 parallax lock, and offline verification ledger.}
+\label{fig:elg20}
+\end{figure*}
+
+\subsection{Long-Period Detached K-Dwarf EBs (\textit{ELG-11} and \textit{ELG-13})}
+\textit{ELG-11} (TIC~198083655, $d=608.5\,\mathrm{pc}$, K4V+K4V; Fig.~\ref{fig:elg11}) combines a $3.17\,\mathrm{h}$ periastron primary with a $10.25\,\mathrm{h}$ ($3.23\times$ wider) flat-bottom apastron secondary at $\phi_{\mathrm{sec}}=0.1996$ ($P=40.982232\,\mathrm{d}$, exact Keplerian $e=0.644$, full fit $e=0.673$, $\omega=128^\circ\text{--}132^\circ$), phase-locked across 7 TESS sectors plus 3 ZTF dips and corroborated by Gaia RVS scatter ($6.22\,\mathrm{km\,s^{-1}}$, 46 transits). Nearby \textit{ELG-13} ($d=241.7\,\mathrm{pc}$, $G=12.77$, $0$ neighbors $<44.3''$) locks $P=30.609250\,\mathrm{d}$ to $7\,\mathrm{min}$ RMS across $8.0\,\mathrm{yr}$ (TESS S02/S69/S107) with $\phi_{\mathrm{sec}}=0.50230$ ($e\cos\omega=+0.0036$).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/elg11_verification_plate.png}
+\caption{Offline verification plate for \textit{ELG-11} (TIC~198083655 / Gaia DR4~1121130435856384512): Pan-STARRS1 cutout, $3.17\,\mathrm{h}$ periastron vs.\ $10.25\,\mathrm{h}$ apastron TESS eclipse profiles ($3.23\times$ duration ratio), multi-sector eclipse depths/timings, and Keplerian verification summary.}
+\label{fig:elg11}
+\end{figure*}
+
+\section{Follow-Up Priorities}
+Single-epoch optical spectroscopy (Keck ESI/HIRES, Magellan MIKE, VLT X-shooter/UVES) will measure full 6D radial velocities for \textit{ELG-15}--\textit{ELG-17} and \textit{ELG-19} and chemical abundance tags ($[\alpha/\mathrm{Fe}]$, $r$-process) for all five HVS to separate extragalactic accretion, cluster ejection, and $D^6$ supernova runaways. Multi-epoch SB2 echelle spectroscopy of \textit{ELG-11} and bright \textit{ELG-13} will yield $<1\%$ dynamical K-dwarf masses and radii.
+
+\begin{thebibliography}{99}
+\bibitem[Bovy(2015)]{Bovy2015} Bovy, J. 2015, ApJS, 216, 29
+\bibitem[Brown(2015)]{Brown2015} Brown, W.~R. 2015, ARA\&A, 53, 15
+\bibitem[Drimmel \& Poggio(2018)]{Drimmel2018} Drimmel, R., \& Poggio, E. 2018, RNAAS, 2, 210
+\bibitem[GRAVITY Collaboration(2018)]{Gravity2018} GRAVITY Collaboration, Abuter, R., et al. 2018, A\&A, 615, L15
+\bibitem[Hattori et al.(2018)]{Hattori2018} Hattori, K., Valluri, M., Bell, E.~F., \& Roederer, I.~U. 2018, ApJ, 866, 121
+\bibitem[Hills(1988)]{Hills1988} Hills, J.~G. 1988, Nature, 331, 687
+\bibitem[Li et al.(2023)]{Li2023} Li, Q.-Z., Huang, Y., Beers, T.~C., et al. 2023, AJ, 166, 12
+\bibitem[Marchetti et al.(2019)]{Marchetti2019} Marchetti, T., Rossi, E.~M., \& Brown, A.~G.~A. 2019, MNRAS, 490, 157
+\bibitem[Prsa et al.(2022)]{Prsa2022} Prsa, A., Kochoska, A., Conroy, K.~E., et al. 2022, ApJS, 258, 16
+\bibitem[Torres et al.(2010)]{Torres2010} Torres, G., Andersen, J., \& Gim\'enez, A. 2010, A\&ARv, 18, 67
+\end{thebibliography}
+
+\end{document}

@@ -88,14 +88,32 @@ python3 ELG-10_DESI_J165842+310400/verify_elg10.py
 python3 ELG-11_TIC198083655_GaiaDR4_1121130435856384512/verify_elg11.py
 python3 ELG-12_DESI_J082037+020805/verify_elg12.py
 python3 ELG-13_GaiaDR4_5008051168444580608/verify_elg13.py
+
+# Wave 4 — Extreme DESI-DR1 Quasars & Pure-Astrometric Unbound Orphan HVS
+python3 ELG-14_DESI_J021903+121118/verify_elg14.py
+python3 ELG-15_GaiaDR4_2925474440614717312/verify_elg15.py
+python3 ELG-16_GaiaDR4_2834349940557361152/verify_elg16.py
+python3 ELG-17_GaiaDR4_6739963161094198528/verify_elg17.py
+python3 ELG-18_DESI_J085741+691048/verify_elg18.py
+
+# Wave 5 — Gaia DR4 Unbound Hypervelocity Stars & Dark Compact-Remnant Binaries
+python3 ELG-19_GaiaDR4_5678992473885604096/verify_elg19.py
+python3 ELG-20_GaiaDR4_6523504127999377024/verify_elg20.py
+python3 ELG-21_GaiaDR4_2136089207143596160/verify_elg21.py
+python3 ELG-22_GaiaDR4_2106526225689672576/verify_elg22.py
 ```
 
-Every script reads only local frozen public-archive CSV/JSON files inside its own folder (plus `shared_controls/allwise_red_controls_neowise.csv`), prints a full verification ledger, and regenerates the 4-panel verification plate under `figures/`.
+Every script reads only local frozen public-archive CSV/JSON files and compressed cutouts inside its own folder (plus `shared_controls/allwise_red_controls_neowise.csv` for Wave 1), prints a full verification ledger, and regenerates the 4-panel verification plate under `figures/`.
 
-## Companion Paper & Telescope Follow-Up Proposals
+## Companion Papers & Telescope Follow-Up Proposals
 
-- **Research Manuscript:** [`paper/manuscript.md`](paper/manuscript.md) and [`paper/manuscript.tex`](paper/manuscript.tex) — *"Multi-Epoch NASA SPHEREx DR1, Gaia DR4, and DESI DR1 Identification of Five Previously Unreported Mid-Infrared Stellar and Passive-Elliptical Anomalies (`ELG-1` through `ELG-5`)"* by **Farouk Elghamry**.
-- **Follow-Up Proposals (JWST MIRI, Keck/VLT, ALMA, Chandra/VLA):** [`outreach/telescope_followup_proposals.md`](outreach/telescope_followup_proposals.md).
+Four self-contained thematic manuscripts (each in Markdown `.md` and LaTeX `.tex`, indexed in [`paper/README.md`](paper/README.md) with all 22 figures in [`paper/figures/`](paper/figures/)) cover the complete `ELG-1` through `ELG-22` catalog:
+
+- **Paper I (`ELG-1` – `ELG-5`):** [`paper/manuscript.md`](paper/manuscript.md) · [`paper/manuscript.tex`](paper/manuscript.tex) — *Mid-Infrared Stellar and Passive-Elliptical Anomalies*
+- **Paper II (`ELG-6` – `ELG-9`, `ELG-21`, `ELG-22`):** [`paper/paper2_compact_object_binaries.md`](paper/paper2_compact_object_binaries.md) · [`paper/paper2_compact_object_binaries.tex`](paper/paper2_compact_object_binaries.tex) — *Six Gaia DR4 Astrometric Dark Compact-Object Binary Candidates*
+- **Paper III (`ELG-10`, `ELG-12`, `ELG-14`, `ELG-18`):** [`paper/paper3_desi_extreme_quasars_lensless_twins.md`](paper/paper3_desi_extreme_quasars_lensless_twins.md) · [`paper/paper3_desi_extreme_quasars_lensless_twins.tex`](paper/paper3_desi_extreme_quasars_lensless_twins.tex) — *Wide-Separation Lensless DESI DR1 Quasar Twins and Redrock-Failure Extreme Quasar Rescues*
+- **Paper IV (`ELG-11`, `ELG-13`, `ELG-15` – `ELG-17`, `ELG-19`, `ELG-20`):** [`paper/paper4_unbound_hvs_and_eccentric_binaries.md`](paper/paper4_unbound_hvs_and_eccentric_binaries.md) · [`paper/paper4_unbound_hvs_and_eccentric_binaries.tex`](paper/paper4_unbound_hvs_and_eccentric_binaries.tex) — *Five Gaia DR4 Unbound Orphan Hypervelocity Stars and Two Long-Period Detached K-Dwarf Eclipsing Binaries*
+- **Follow-Up Observing Proposals (`ELG-1` – `ELG-22`, JWST MIRI/NIRCam, Keck/VLT/Magellan, ALMA/NOEMA/VLBA, Chandra/VLA/MeerKAT):** [`outreach/telescope_followup_proposals.md`](outreach/telescope_followup_proposals.md).
 
 ## Citation
 
@@ -104,7 +122,7 @@ If you use these catalogs, verification scripts, or follow-up target lists in yo
 ```bibtex
 @misc{elg2026_discoveries,
   author       = {Elghamry, Farouk},
-  title        = {Multi-Epoch NASA SPHEREx DR1, Gaia DR4, and DESI DR1 Identification of Five Previously Unreported Mid-Infrared Stellar and Passive-Elliptical Anomalies (ELG-1 through ELG-5)},
+  title        = {The ELG Astronomical Discovery Ledger (ELG-1 through ELG-22): Multi-Archive Gaia DR4, NASA SPHEREx DR1, DESI DR1, TESS, and ZTF Verification Catalog},
   year         = {2026},
   month        = dec,
   howpublished = {GitHub repository and Skydex Astronomical Ledger},

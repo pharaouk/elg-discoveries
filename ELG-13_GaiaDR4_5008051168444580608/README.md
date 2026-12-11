@@ -13,3 +13,17 @@ python3 verify_elg13.py
 ```
 
 ![ELG-13 Verification Plate](figures/elg13_verification_plate.png)
+
+---
+
+## Reproducibility & Package Contents
+
+- **Offline Verification Script:** [`verify_elg13.py`](verify_elg13.py) — recomputes all core diagnostics from frozen local archive data and regenerates the 4-panel verification plate.
+- **Frozen Archive Bundle:** [`data/elg-13-j013147_bundle.json`](data/elg-13-j013147_bundle.json) (plus compact [`data/summary.json`](data/summary.json)).
+- **Compressed Cutout:** [`assets/cutout.webp`](assets/cutout.webp).
+- **Verification Plate:** [`figures/elg13_verification_plate.png`](figures/elg13_verification_plate.png).
+- **Skydex Ledger Page:** [https://skydex.org/elg-13-j013147](https://skydex.org/elg-13-j013147)
+
+```bash
+python3 ELG-13_GaiaDR4_5008051168444580608/verify_elg13.py
+```

@@ -1,4 +1,4 @@
-# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-22`)
+# Telescope Follow-Up Observing Specifications (`ELG-1` through `ELG-26`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
 **Repository:** `https://github.com/pharaouk/elg-discoveries`  
@@ -63,3 +63,17 @@
 | **`ELG-17`** | `6739963161094198528` | `295.17112°, -37.26168°` | `15.77` (`3.22 kpc`) | **`710.5 km/s`** pure retrograde orphan HVS (`v_y = -705 km/s`, `0.07σ` DR3->DR4 lock) | **Magellan MIKE / VLT UVES** (`R ≥ 25,000`) | `20 min` | Measures full 6D speed (likely `> 710 km/s`!) + chemical abundances to test extragalactic vs. `D⁶` ejection |
 | **`ELG-19`** | `5678992473885604096` | `142.81184°, -17.55855°` | `16.49` (`1.97 kpc`) | **RV-independent unbound HVS (`v_gal ≥ 564.7 km/s` ALL RVs)**, `487` flat ZTF | **Magellan MIKE / VLT X-shooter / Keck ESI** | `20 min` | Locks exact 3D launch vector (`RV`) & chemical fingerprint of guaranteed unbound star |
 | **`ELG-20`** | `6523504127999377024` | `359.68768°, -50.69278°` | `15.49` (`2.06 kpc`) | **6D DR4-RV-confirmed unbound halo HVS (`RV = +204.3 ± 7.0`, `v_gal = 574.9 km/s`)** | **Magellan MIKE / VLT UVES** (`R ≥ 30,000`) | `15 min` | High-resolution `[α/Fe]`, `Li`, `C/N`, `r`-process chemical forensics of an already-6D-confirmed plunging halo interloper |
+
+---
+
+## 5. Wave-6 Extreme-Eccentricity Halo Compact Remnants & `< 25 pc` Direct-Imaging Batch (`ELG-23` – `ELG-26`)
+
+| Target | Gaia DR4 Source ID | RA / Dec (ICRS) | `G` & Dist. | Orbit / Kinematic Signature | Highest-Priority Facility & Mode | Est. Time | Decisive Confirmation Test |
+|---|---|---|---|---|---|---:|---|
+| **`ELG-23`** | `1300098832567037568` | `252.37502°, +24.67728°` | `15.72` (`792.6 pc`, `[M/H] = -1.22`) | **`88.6σ`, `1.75`-orbit `P = 1,149.5 d`, `e = 0.823`, `m_2 = 1.249 M_☉` (double MS & MS+MS triple excluded)** | **Keck HIRES / Gemini-N MAROON-X / HARPS-N** + **GBT / FAST** | `3 × 20 min` (**Apr–Jun 2027!**) | Captures the razor-sharp **`ΔRV = 34.1 km/s` periastron whip on `2027-05-18` (MJD `61543.9`)**, locking `e = 0.823`, `m_2 = 1.25 M_☉`, and halo `[α/Fe]` chemistry |
+| **`ELG-24`** | `1523197786317099008` | `197.45721°, +39.22168°` | `15.36` (`578.9 pc`, `b = +77.3°`) | **`0.000 mas` jitter NGP `e = 0.858`, `P = 2,628.8 d`, `m_2 = 1.337 M_☉` Chandrasekhar-edge (92% triple collapse)** | **Keck HIRES / HARPS-N / LBT PEPSI** + **GBT / FAST** | `2 × 20 min` (+ `2030` peri) | Measures baseline RV & `[α/Fe]` now and locks `K_1 = 16.2 km/s` (`ΔRV = 32.5 km/s`) through `2030-09-10` periastron; radio pulsar search |
+| **`ELG-25`** | `5357217647259627648` (`PM J10326-5255`) | `158.16552°, -52.91729°` | `15.58` (`24.71 pc`, `M5.5V`, `K = 11.01`) | **`441.1σ` `JerkColour` (`|a|=7.21, |j|=3.17`), `ΔM_K = +0.054m`, dark `~50 M_Jup` at `0.132"` (`3.25 AU`)** | **VLT SPHERE (`IRDIS H23/K12`) / ERIS** or **JWST NIRCam / Roman CGI** | `30 min` AO / `15 min` JWST | Direct imaging of a dynamically weighed `~50 M_Jup` dark companion at `0.132"` (`3.25 AU`) on the sky plane |
+| **`ELG-26`** | `5207997014358306816` (`SCR J0723-8015`) | `110.98651°, -80.25143°` | `15.03` (`16.32 pc`, `M6V`, `K = 10.44`) | **`456.2σ` `JerkColour` (`|a|=6.53, |j|=1.57`), `ΔM_K = +0.269m`, dark `~65 M_Jup` at `0.294"` (`4.79 AU`)** | **VLT SPHERE (`IRDIS H23/K12`) / ERIS** or **JWST NIRCam / Roman CGI** | `25 min` AO / `15 min` JWST | Wide `0.294"` (`4.79 AU`) separation at just `16.3 pc` — immediate direct-imaging benchmark for cool brown-dwarf / ultracool companion atmospheres |
+
+### Wave-6 Priority Note
+- **`ELG-23`'s `2027-05-18` periastron passage (`MJD 61543.9`, `r_peri = 0.468 AU`)** is the single most time-critical spectroscopic window in the entire catalog: because `e = 0.8233`, almost the entire **`34.1 km/s` RV swing** occurs inside a narrow `~60`-day window centered on **May 18, 2027** (when Hercules transits overhead in the northern spring sky!). Three `20`-minute `R ≥ 30,000` spectra in April, May, and June 2027 will definitively lock the orbit before the next periastron waits until **July 2030**.

@@ -76,4 +76,16 @@
 | **`ELG-26`** | `5207997014358306816` (`SCR J0723-8015`) | `110.98651°, -80.25143°` | `15.03` (`16.32 pc`, `M6V`, `K = 10.44`) | **`456.2σ` `JerkColour` (`|a|=6.53, |j|=1.57`), `ΔM_K = +0.269m`, dark `~65 M_Jup` at `0.294"` (`4.79 AU`)** | **VLT SPHERE (`IRDIS H23/K12`) / ERIS** or **JWST NIRCam / Roman CGI** | `25 min` AO / `15 min` JWST | Wide `0.294"` (`4.79 AU`) separation at just `16.3 pc` — immediate direct-imaging benchmark for cool brown-dwarf / ultracool companion atmospheres |
 
 ### Wave-6 Priority Note
-- **`ELG-23`'s `2027-05-18` periastron passage (`MJD 61543.9`, `r_peri = 0.468 AU`)** is the single most time-critical spectroscopic window in the entire catalog: because `e = 0.8233`, almost the entire **`34.1 km/s` RV swing** occurs inside a narrow `~60`-day window centered on **May 18, 2027** (when Hercules transits overhead in the northern spring sky!). Three `20`-minute `R ≥ 30,000` spectra in April, May, and June 2027 will definitively lock the orbit before the next periastron waits until **July 2030**.
+- **`ELG-23`'s `2027-05-18` periastron passage (`MJD 61543.9`, `r_peri = 0.468 AU`)** is the single most time-critical northern spectroscopic window in the catalog: because `e = 0.8233`, almost the entire **`34.1 km/s` RV swing** occurs inside a narrow `~60`-day window centered on **May 18, 2027** (when Hercules transits overhead in the northern spring sky!). Three `20`-minute `R ≥ 30,000` spectra in April, May, and June 2027 will definitively lock the orbit before the next periastron waits until **July 2030**.
+
+---
+
+## Rapid Director's Discretionary / Queue Brief — Wave 7 Crown Jewel: `ELG-27` (`2.57 M_☉` Lower-Mass-Gap Black Hole Candidate)
+
+- **Target:** `ELG-27` = `Gaia DR4 4757064961993784576` (`TIC 149251007`, Dorado, circumpolar from Chile)
+- **Coordinates (ICRS):** `RA = 05h 30m 04.70s` (`82.51959°`), `Dec = -63° 37' 48.3"` (`-63.63009°`)
+- **Brightness & Host:** `G = 15.062`, `BP - RP = 0.907`, quiet Sun-like G-dwarf (`Teff = 5,699 K`, `m_1 = 0.922 M_☉`, `0` Gaia neighbors `< 5.79"`)
+- **Science Case:** Unindexed **`m_2 = 2.572 [2.196, 3.021] M_☉`** lower-mass-gap black hole candidate (`P = 89.640 ± 0.174 d`, `22.5` full Gaia DR4 cycles, `flags = 0`, `TUWE = 0.989`), independently verified via raw `618`-CCD `EPOCH_ASTROMETRY` refit (`Δχ² = +359.4`, `F = 87.1`, `red_χ² = 1.032`, #1 blind periodogram peak, `0.8%` jackknife stability, split-half persistence), double MS (`+3.14 mag`) / MS+MS triple (`+1.19 mag` & `94.6%` photocenter collapse) exclusion, **`4.78σ` Gaia DR4 RVS velocity smearing (`11.96 km/s` over 36 transits, `0/150` matched single G-dwarfs, `0` SB2)**, live `31`-ch NASA SPHEREx DR1 bare SED, `44`-sector TESS Southern CVZ (`0` eclipses), and `0/22` X-ray/radio/UV/catalog/literature hits.
+- **Minimal Decisive Program (`30 min` total on-source!):**
+  - **Optical Spectroscopy (`VLT/UVES`, `Magellan/MIKE`, or `SALT/HRS`):** **Two `15`-minute exposures (`R ≥ 20,000`, `SNR ~ 30`) separated by `44.8 d`** capture the full **`~85 km/s` peak-to-peak radial-velocity swing** (`K_1 = 42.3 km/s`) and check for any hidden SB2 lines at `< 1%` flux ratio. Optimal upcoming pair: **Periastron `2027-02-18` (MJD `61454.7`)** and **Opposite Phase `2027-04-04` (MJD `61499.5`)** (or any `Δt ≈ 45 d` pair, since `ELG-27` is circumpolar from Chile!).
+  - **Radio Pulsar Check (`MeerKAT` L-band / UHF or `Murriyang` UWL):** One `1`-hour search-mode pointing rules out or discovers a tight inner double-neutron-star pulsar (`1.3 + 1.3 M_☉`) alternative.

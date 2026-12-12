@@ -1,7 +1,7 @@
 {
   "catalog": "ELG Astronomical Discoveries (ELG-1 through ELG-22)",
   "author": "Farouk Elghamry (@pharaouk)",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "red_controls_file": "shared_controls/allwise_red_controls_neowise.csv",
   "discoveries": {
     "ELG-1": {
@@ -3004,6 +3004,97 @@
         "zenodo": 0,
         "skydex": 0
       }
+    },
+    "ELG-23": {
+      "target": {
+        "code": "ELG-23",
+        "slug": "elg-23-j164930",
+        "dir": "ELG-23_GaiaDR4_1300098832567037568",
+        "type": "compact_object_binary",
+        "sid": "1300098832567037568",
+        "ra": 252.37501678462053,
+        "dec": 24.677279597052163
+      },
+      "period_d": 1149.4797512313978,
+      "eccentricity": 0.8232885433905712,
+      "significance": 88.63612,
+      "tuwe": 0.936406,
+      "m1_msun": 0.6322403,
+      "m2_msun": 1.2488043,
+      "m2_ci": [
+        1.2002387,
+        1.2996762
+      ]
+    },
+    "ELG-24": {
+      "target": {
+        "code": "ELG-24",
+        "slug": "elg-24-j130950",
+        "dir": "ELG-24_GaiaDR4_1523197786317099008",
+        "type": "compact_object_binary",
+        "sid": "1523197786317099008",
+        "ra": 197.45720778976383,
+        "dec": 39.22168326298756
+      },
+      "period_d": 2628.8245222266605,
+      "eccentricity": 0.8583150087556093,
+      "significance": 21.625526,
+      "tuwe": 0.9291476,
+      "m1_msun": 0.57559747,
+      "m2_msun": 1.3370699,
+      "m2_ci": [
+        1.2637722,
+        1.4172329
+      ]
+    },
+    "ELG-27": {
+      "target": {
+        "code": "ELG-27",
+        "slug": "elg-27-j053005",
+        "dir": "ELG-27_GaiaDR4_4757064961993784576",
+        "type": "lower_mass_gap_black_hole_candidate",
+        "sid": "4757064961993784576",
+        "ra": 82.5195935876079,
+        "dec": -63.63009438902329
+      },
+      "period_d": 89.63979354008448,
+      "eccentricity": 0.20507948388561525,
+      "significance": 13.064459,
+      "tuwe": 0.9891834,
+      "m1_msun": 0.92231727,
+      "m2_msun": 2.5723972,
+      "m2_ci": [
+        2.1963944,
+        3.0209537
+      ]
+    },
+    "ELG-25": {
+      "target": {
+        "code": "ELG-25",
+        "slug": "elg-25-j103239",
+        "dir": "ELG-25_26_Nearby_25pc_JerkColour_Companions",
+        "type": "nearby_jerkcolour_substellar_companion",
+        "sid": "5357217647259627648",
+        "ra": 158.16551811335836,
+        "dec": -52.91729198764879
+      },
+      "d_pc": 24.71,
+      "jerk_sig": 441.10904,
+      "dark_M2_min_Mjup": 50.3
+    },
+    "ELG-26": {
+      "target": {
+        "code": "ELG-26",
+        "slug": "elg-25-j103239",
+        "dir": "ELG-25_26_Nearby_25pc_JerkColour_Companions",
+        "type": "nearby_jerkcolour_substellar_companion",
+        "sid": "5207997014358306816",
+        "ra": 110.98651345759819,
+        "dec": -80.25142575319238
+      },
+      "d_pc": 16.32,
+      "jerk_sig": 456.18213,
+      "dark_M2_min_Mjup": 64.9
     }
   }
 }

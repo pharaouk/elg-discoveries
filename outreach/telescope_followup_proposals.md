@@ -89,3 +89,11 @@
 - **Minimal Decisive Program (`30 min` total on-source!):**
   - **Optical Spectroscopy (`VLT/UVES`, `Magellan/MIKE`, or `SALT/HRS`):** **Two `15`-minute exposures (`R ≥ 20,000`, `SNR ~ 30`) separated by `44.8 d`** capture the full **`~85 km/s` peak-to-peak radial-velocity swing** (`K_1 = 42.3 km/s`) and check for any hidden SB2 lines at `< 1%` flux ratio. Optimal upcoming pair: **Periastron `2027-02-18` (MJD `61454.7`)** and **Opposite Phase `2027-04-04` (MJD `61499.5`)** (or any `Δt ≈ 45 d` pair, since `ELG-27` is circumpolar from Chile!).
   - **Radio Pulsar Check (`MeerKAT` L-band / UHF or `Murriyang` UWL):** One `1`-hour search-mode pointing rules out or discovers a tight inner double-neutron-star pulsar (`1.3 + 1.3 M_☉`) alternative.
+
+---
+
+## Wave 8 Follow-Up Brief (`ELG-28` through `ELG-31`)
+
+- **`ELG-28` (`EC 21292-5934` / `TIC 231695087`, `RA = 323.23034°`, `Dec = -59.34699°`, `G = 14.39`):** Multi-year southern optical spectroscopy (`VLT/UVES`, `Magellan/MIKE`, `SALT`, `K_1 = 17.2 km/s`) + multi-sector **TESS pulsation `O - C` timing** (`~2,104 s` = `35-min` light-travel-time swing across the `3.67 yr` orbit!) + `MeerKAT` L-band pulsar search (`m_2 ≥ 1.43 M_☉` dark companion around a stripped-core `sdB`).
+- **`ELG-29` (`Gaia DR4 5486406346493956096`, `RA = 113.31938°`, `Dec = -56.91704°`, `G = 16.57`):** **Two `20`-minute `VLT/UVES` or `Magellan/MIKE` spectra spaced by `40.0 d` (`2027-02-11` and `2027-03-23`)** measure the full **`~76 km/s` peak-to-peak circular RV swing** around the `2.061 [1.758, 2.406] M_☉` TOV-limit heavy NS companion; pair with `MeerKAT` radio timing.
+- **`ELG-30` (`441882251351598336`, Perseus) & `ELG-31` (`6810010431261026432`, PsA):** `Keck/HIRES` (`ELG-30`, `K_1 = 20.7 km/s`) & `VLT/UVES` (`ELG-31`, `K_1 = 26.5 km/s`) + `GBT`/`MeerKAT` pulsar timing to confirm bimodal low-kick (`e = 0.057`) vs extreme-kick (`e = 0.787`) heavy `~1.87 M_☉` neutron stars.

@@ -1,0 +1,77 @@
+\documentclass[twocolumn,10pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{natbib}
+
+\title{\textbf{Raw Gaia DR4 Astrometry Uncovers a $123\sigma$ Hot Subdwarf + Dark Chandrasekhar-Limit Companion (\textit{ELG-28}) and Three Heavy Neutron-Star Binaries (\textit{ELG-29}--\textit{ELG-31})}}
+\author{Farouk Elghamry\\
+\small Independent Researcher (\texttt{https://github.com/pharaouk/elg-discoveries})}
+\date{December 12, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+By mining both the unpopulated \texttt{nss\_masses = NULL} subset and the low-mass-host Tolman--Oppenheimer--Volkoff (TOV) boundary of Gaia DR4 \texttt{nss\_two\_body\_orbit}---and independently refitting raw spacecraft along-scan CCD centroids (\texttt{EPOCH\_ASTROMETRY})---we report four previously uncataloged dormant compact-object binaries (\textit{ELG-28}--\textit{ELG-31}). \textit{ELG-28} (EC~21292$-$5934 / TIC~231695087 / Gaia DR4~6458289756891994240, $d=900.4\,\mathrm{pc}$, $b=-43.3^\circ$) is a $123.2\sigma$ wide ($P=1{,}339.3\pm9.0\,\mathrm{d}$, $e=0.110$, $a_0=2.463\,\mathrm{mas}$, $i=71.9^\circ$, $f_M=0.8108\,M_\odot$, omitted from \texttt{nss\_masses}) orbit of a spectroscopically confirmed hot subdwarf~B (sdB) star around a dark $m_2\ge1.431\,M_\odot$ Chandrasekhar-exceeding compact remnant ($\Delta\chi^2=+72{,}317$ across 1,024 raw CCDs; 0.06\% jackknife); its 14-band GALEX-to-AllWISE SED ($G-W1=-0.79$) tracks a pure Rayleigh--Jeans photosphere, excluding single-MS ($+3.41\,\mathrm{mag}$, $23\times$) and MS+MS triple ($+2.00\,\mathrm{mag}$, $6.3\times$) companions in $K$-band. \textit{ELG-29} (Gaia DR4~5486406346493956096, $d=777.9\,\mathrm{pc}$, K-dwarf $M_{G,0}=+6.28$) executes 25.1 circular cycles ($P=79.927\,\mathrm{d}$, $e=0.016$, $\mathrm{TUWE}=0.885$, raw 637-CCD $\Delta\chi^2=+266.5$, $\chi^2_\nu=0.904$, \#1 blind peak) around a dark $2.061\,[1.758,2.406]\,M_\odot$ TOV-limit heavy neutron star ($82.4\times$ single-MS and $7.97\times$ / $77.3\%$ triple collapse excluded; $\sim76\,\mathrm{km\,s^{-1}}$ RV swing every 40~d). Finally, \textit{ELG-30} (441882251351598336, $e=0.057$, $P=1{,}024.4\,\mathrm{d}$, $m_2=1.881\,M_\odot$, 610 raw CCDs) and \textit{ELG-31} (6810010431261026432, $e=0.787$, $P=2{,}265.7\,\mathrm{d}$, $b=-50.2^\circ$, $m_2=1.860\,M_\odot$, 544 raw CCDs) bracket circular versus extreme-kick formation at fixed $\sim1.87\,M_\odot$ heavy neutron-star mass.
+\end{abstract}
+
+\section{Introduction}
+Catalog-level searches of Gaia DR4 \texttt{nss\_masses} systematically miss non-main-sequence primaries such as stripped-core hot subdwarf~B (sdB) stars, where stellar mass grids leave $m_2=\mathrm{NULL}$ \citep{Geier2019,ElBadry2024a}. Simultaneously, short-period ($P<100\,\mathrm{d}$) and extreme-eccentricity ($e>0.75$) orbits around cool K/G dwarfs near the $\sim1.8\text{--}2.2\,M_\odot$ neutron-star TOV boundary provide clean probes of supernova kicks and the dense-matter equation of state without X-ray selection bias. Here we present four previously uncataloged Gaia DR4 compact-object binaries (\textit{ELG-28}--\textit{ELG-31}), each independently reconstructed from raw \texttt{EPOCH\_ASTROMETRY} AL CCD observations and cleared across 18--22 multi-wavelength and literature archives.
+
+\section{Results \& Verification}
+
+\begin{table*}[t]
+\centering
+\caption{Verified Gaia DR4 Astrometric, Raw-CCD, and Companion-Exclusion Parameters for \textit{ELG-28}--\textit{ELG-31}.}
+\label{tab:wave8}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllrrrrrll@{}}
+\toprule
+ID & Gaia DR4 Source ID & Host ($d$ pc) & $P$ (d) & $e$ & $a_0$ (mas, $\sigma$) & $m_2$ ($M_\odot$) & $f_M$ ($M_\odot$) & Raw CCD Refit & Luminous Kill-Test \\
+\midrule
+\textit{ELG-28} & 6458289756891994240 & sdB (900.4) & 1339.3 & 0.110 & 2.463 (123.2$\sigma$) & $\ge1.431$ (NULL) & 0.811 & 1,024 CCDs, $\Delta\chi^2=+72{,}317$, JK 0.06\% & $1\mathrm{MS}\,+3.41^m\,K$; 3ple $+2.00^m\,K$ \\
+\textit{ELG-29} & 5486406346493956096 & K-dwarf (777.9) & 79.93 & 0.016 & 0.511 (12.9$\sigma$) & $2.061\,[1.76,2.41]$ & 1.308 & 637 CCDs, $\Delta\chi^2=+266.5$, $\chi^2_\nu=0.904$ & $1\mathrm{MS}\,+4.79^m$; 3ple $+2.25^m$ \& 77\% \\
+\textit{ELG-30} & 441882251351598336 & K-dwarf (956.8) & 1024.4 & 0.057 & 2.138 (21.4$\sigma$) & $1.881\,[1.64,2.33]$ & 1.088 & 610 CCDs, $\Delta\chi^2=+568.0$, $\chi^2_\nu=0.883$ & $1\mathrm{MS}\,+4.65^m$; 3ple $+2.08^m$ \& 73\% \\
+\textit{ELG-31} & 6810010431261026432 & G-dwarf (1717.0) & 2265.7 & 0.787 & 2.049 (13.9$\sigma$) & $1.860\,[1.62,2.19]$ & 1.131 & 544 CCDs, $\Delta\chi^2=+859.8$, $\chi^2_\nu=1.067$ & $1\mathrm{MS}\,+3.22^m$; 3ple $+0.99^m$ \& 93\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+\subsection{\textit{ELG-28} (EC~21292$-$5934): $123\sigma$ Wide sdB + Dark Chandrasekhar-Limit Companion}
+Spectroscopically classified as a hot subdwarf~B star \citep{Geier2019} and monitored as a TESS hot variable (TIC~231695087), EC~21292$-$5934 executes a $123.2\sigma$, $3.67\,\mathrm{yr}$ orbit ($f_M=0.8108\,M_\odot$, $m_2\ge1.431\,M_\odot$ for $m_1=0.47\,M_\odot$) absent from \texttt{nss\_masses} and Gaia DR3 NSS (Fig.~\ref{fig:elg28}). Its 14-band GALEX/SkyMapper/2MASS/VHS/AllWISE SED falls monotonically as a bare Rayleigh--Jeans tail ($G-W1=-0.79$), ruling out the F/G/K main-sequence companions that dominate ordinary wide sdB binaries by $+3.41\,\mathrm{mag}$ ($23\times$) and ruling out equal-mass MS+MS inner triples by $+2.00\,\mathrm{mag}$ ($6.3\times$) in $K$-band. Beyond spectroscopy ($K_1=17.2\,\mathrm{km\,s^{-1}}$), pulsation $O-C$ light-travel-time timing across $i=71.9^\circ$ predicts a $\sim2{,}104\,\mathrm{s}$ orbital signature.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/elg28_verification_plate.png}
+\caption{Six-panel offline verification plate for \textit{ELG-28} (EC~21292$-$5934 / Gaia DR4~6458289756891994240), showing the electric-blue SkyMapper DR4 cutout, $123.2\sigma$ orbit ($\Delta\chi^2=+72{,}317$ raw CCDs), 14-band UV--MIR Rayleigh--Jeans SED killing MS/triple models, Chandrasekhar mass curve, $K$-band exclusion, and ledger.}
+\label{fig:elg28}
+\end{figure*}
+
+\subsection{\textit{ELG-29}--\textit{ELG-31}: Circular TOV-Limit \& Bimodal-Kick Heavy Neutron Stars}
+\textit{ELG-29} (5486406346493956096) completes 25.1 circular cycles ($P=79.927\,\mathrm{d}$, $e=0.016$, $\mathrm{TUWE}=0.885$, raw 637-CCD \#1 blind peak $\chi^2_\nu=0.904$) around a $2.061\,[1.758,2.406]\,M_\odot$ dark companion, with $K_1=38.1\,\mathrm{km\,s^{-1}}$ ($\sim76\,\mathrm{km\,s^{-1}}$ p2p) testable in two 20-min southern exposures separated by 40~d (2027-02-11 / 2027-03-23; Fig.~\ref{fig:elg29}). \textit{ELG-30} ($e=0.057$, $1.881\,M_\odot$, 610 raw CCDs) and \textit{ELG-31} ($e=0.787$, $1.860\,M_\odot$, 544 raw CCDs, $b=-50.2^\circ$) directly bracket low-kick and extreme-kick heavy neutron-star formation at fixed mass (Fig.~\ref{fig:elg3031}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/elg29_verification_plate.png}
+\caption{Six-panel offline verification plate for \textit{ELG-29} (Gaia DR4~5486406346493956096), highlighting the raw 637-CCD blind periodogram ($P=79.9\,\mathrm{d}$ \#1 global peak), $82\times$ single-MS and $8\times$/77\% triple kill-test, and rapid 40-day $\sim76\,\mathrm{km\,s^{-1}}$ RV confirmation curve.}
+\label{fig:elg29}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/elg30_31_verification_plate.png}
+\caption{Six-panel batch verification plate for \textit{ELG-30} (441882251351598336, $e=0.057$) and \textit{ELG-31} (6810010431261026432, $e=0.787$), contrasting circular and extreme-eccentricity orbits at identical $\sim1.87\,M_\odot$ heavy neutron-star mass.}
+\label{fig:elg3031}
+\end{figure*}
+
+\begin{thebibliography}{}
+\bibitem[El-Badry et al.(2024)]{ElBadry2024a} El-Badry, K., et al.\ 2024, OJAp, 7, 58
+\bibitem[Geier et al.(2019)]{Geier2019} Geier, S., et al.\ 2019, A\&A, 621, A38
+\bibitem[Pecaut \& Mamajek(2013)]{Pecaut2013} Pecaut, M.~J., \& Mamajek, E.~E.\ 2013, ApJS, 208, 9
+\end{thebibliography}
+\end{document}

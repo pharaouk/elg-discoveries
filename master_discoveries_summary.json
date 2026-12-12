@@ -3095,6 +3095,66 @@
       "d_pc": 16.32,
       "jerk_sig": 456.18213,
       "dark_M2_min_Mjup": 64.9
+    },
+    "ELG-28": {
+      "target": {
+        "code": "ELG-28",
+        "slug": "elg-28-j213255",
+        "dir": "ELG-28_EC21292-5934_GaiaDR4_6458289756891994240",
+        "type": "sdb_chandrasekhar_compact_binary",
+        "sid": "6458289756891994240",
+        "ra": 323.23033962396823,
+        "dec": -59.346988687496825
+      },
+      "period_d": 1339.2881314588462,
+      "eccentricity": 0.1100958174700996,
+      "significance": 123.230064,
+      "m2_min_msun": 1.431
+    },
+    "ELG-29": {
+      "target": {
+        "code": "ELG-29",
+        "slug": "elg-29-j073317",
+        "dir": "ELG-29_GaiaDR4_5486406346493956096",
+        "type": "tov_limit_heavy_ns_binary",
+        "sid": "5486406346493956096",
+        "ra": 113.31937994755093,
+        "dec": -56.91704199835637
+      },
+      "period_d": 79.92740511129436,
+      "eccentricity": 0.016300016846325482,
+      "significance": 12.878011,
+      "m2_msun": 2.0606246
+    },
+    "ELG-30": {
+      "target": {
+        "code": "ELG-30",
+        "slug": "elg-30-j032712",
+        "dir": "ELG-30_31_Wide_Heavy_NS_Binaries",
+        "type": "wide_heavy_ns_binary",
+        "sid": "441882251351598336",
+        "ra": 51.801473794222844,
+        "dec": 50.606031437772124
+      },
+      "period_d": 1024.3520851951507,
+      "eccentricity": 0.05712090607262659,
+      "significance": 21.42427,
+      "m2_msun": 1.8806827
+    },
+    "ELG-31": {
+      "target": {
+        "code": "ELG-31",
+        "slug": "elg-30-j032712",
+        "dir": "ELG-30_31_Wide_Heavy_NS_Binaries",
+        "type": "wide_heavy_ns_binary",
+        "sid": "6810010431261026432",
+        "ra": 327.5829607912288,
+        "dec": -28.486270129157628
+      },
+      "period_d": 2265.7075823523655,
+      "eccentricity": 0.7865864563390392,
+      "significance": 13.944438,
+      "m2_msun": 1.8600254
     }
   }
 }

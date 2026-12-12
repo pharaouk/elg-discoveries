@@ -3155,6 +3155,70 @@
       "eccentricity": 0.7865864563390392,
       "significance": 13.944438,
       "m2_msun": 1.8600254
+    },
+    "ELG-32": {
+      "target": {
+        "code": "ELG-32",
+        "slug": "elg-32-j210552",
+        "dir": "ELG-32_GaiaDR4_6480059498710590208",
+        "type": "ultramassive_wd_heavy_ns_binary",
+        "sid": "6480059498710590208",
+        "ra": 316.46787,
+        "dec": -47.30656
+      },
+      "period_d": 1672.2,
+      "eccentricity": 0.518,
+      "significance": 9.8,
+      "m1_msun": 1.214,
+      "m2_msun": 1.905
+    },
+    "ELG-33": {
+      "target": {
+        "code": "ELG-33",
+        "slug": "elg-33-j183527",
+        "dir": "ELG-33_GaiaDR4_4480561186576873856",
+        "type": "nearby_massive_wd_ns_binary",
+        "sid": "4480561186576873856",
+        "ra": 278.86499,
+        "dec": 10.12148
+      },
+      "period_d": 245.72,
+      "eccentricity": 0.379,
+      "significance": 20.9,
+      "m1_msun": 1.032,
+      "m2_msun": 1.558
+    },
+    "ELG-34": {
+      "target": {
+        "code": "ELG-34",
+        "slug": "elg-34-j170916",
+        "dir": "ELG-34_35_Hot_Subdwarf_NS_Binaries",
+        "type": "sdb_neutron_star_binary",
+        "sid": "4128534564505282816",
+        "ra": 257.31932,
+        "dec": -19.43352
+      },
+      "period_d": 1192.9,
+      "eccentricity": 0.035,
+      "significance": 59.6,
+      "m1_msun": 0.47,
+      "m2_msun": 1.511
+    },
+    "ELG-35": {
+      "target": {
+        "code": "ELG-35",
+        "slug": "elg-34-j170916",
+        "dir": "ELG-34_35_Hot_Subdwarf_NS_Binaries",
+        "type": "sdb_neutron_star_binary",
+        "sid": "5342704677904582912",
+        "ra": 173.11278,
+        "dec": -57.65021
+      },
+      "period_d": 1207.4,
+      "eccentricity": 0.105,
+      "significance": 26.5,
+      "m1_msun": 0.47,
+      "m2_msun": 1.625
     }
   }
 }

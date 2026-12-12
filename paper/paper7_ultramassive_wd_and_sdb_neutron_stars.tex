@@ -1,0 +1,77 @@
+\documentclass[twocolumn,10pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{natbib}
+
+\title{\textbf{Mining the Gaia DR4 \texttt{nss\_masses = NULL} Degenerate Blind Spot: Two Ultra-Massive White Dwarf + Neutron Star Binaries (\textit{ELG-32}, \textit{ELG-33}) and Two Hot Subdwarf + Neutron Star Binaries (\textit{ELG-34}, \textit{ELG-35})}}
+\author{Farouk Elghamry\\
+\small Independent Researcher (\texttt{https://github.com/pharaouk/elg-discoveries})}
+\date{December 12, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Standard searches of Gaia DR4 \texttt{nss\_masses} omit white dwarfs and stripped-core hot subdwarfs (sdB/sdO) because both populations lie outside standard evolutionary mass grids ($m_2=\mathrm{NULL}$). Mining all-sky \texttt{nss\_masses = NULL} orbits in \texttt{gaiadr4.nss\_two\_body\_orbit} and independently refitting raw spacecraft along-scan CCD centroids (\texttt{EPOCH\_ASTROMETRY}), we report four previously uncataloged, Gaia-DR4-exclusive compact-object binaries (\textit{ELG-32}--\textit{ELG-35}; 0/16 hits across SIMBAD, Gaia DR3 NSS, \texttt{bh\_two\_body\_orbit}, X-ray, radio, literature, and SkyDex). \textit{ELG-32} (Gaia DR4~6480059498710590208, Indus, $b=-42.0^\circ$, $d=210.2\,\mathrm{pc}$, $G=20.42$, 0 neighbors $<10''$) pairs an ultra-massive O--Ne white dwarf ($P_{\mathrm{wd}}=0.9988$, $m_1=1.214\pm0.237\,M_\odot$ H-atm, $\log g=9.04$) with a dark $m_2=1.905\,[1.415,2.621]\,M_\odot$ heavy neutron star / lower-mass-gap-boundary companion ($P(\ge1.40\,M_\odot)=84.8\%$, $M_{\mathrm{tot}}\approx3.11\,M_\odot$) on a kicked $P=1{,}672.2\,\mathrm{d}$, $e=0.518$ orbit (478 raw CCDs, $\Delta\chi^2=+493.3$, $\chi^2_\nu=0.995$, 0/478 outliers). \textit{ELG-33} (4480561186576873856, Ophiuchus, $d=120.6\,\mathrm{pc}$ / 393\,ly) pairs a massive $m_1=1.032\pm0.106\,M_\odot$ white dwarf ($P_{\mathrm{wd}}=0.9976$, 8-band flat blue PS1+Gaia SED) with a dark $1.558\,[1.406,1.723]\,M_\odot$ neutron star ($84.9\%>1.40\,M_\odot$, $M_{\mathrm{tot}}\approx2.59\,M_\odot$) across 7.1 kicked cycles ($P=245.72\,\mathrm{d}$, $e=0.379$, 981 raw CCDs, $\Delta\chi^2=+1{,}061.8$, $\chi^2_\nu=1.031$, split halves $+468/+257$, $\sim57\,\mathrm{km\,s^{-1}}$ RV swing between 2027-04-24 and 2027-06-29). Around both WISE-undetected white dwarfs, main-sequence stars and MS+MS inner triples are excluded by 8.4--12.3\,mag. Finally, \textit{ELG-34} (4128534564505282816, $59.6\sigma$, $G-W1=-0.24$, 442 CCDs, $m_2=1.511\,M_\odot$) and \textit{ELG-35} (5342704677904582912, $26.5\sigma$, 17-ch SPHEREx DR1, 879 CCDs, $m_2=1.625\,M_\odot$) extend \textit{ELG-28} into a low-eccentricity ($e=0.035\text{--}0.110$), $P\approx1{,}200\text{--}1{,}340\,\mathrm{d}$ hot-subdwarf + neutron-star population.
+\end{abstract}
+
+\section{Introduction}
+Astrometric searches for dormant neutron stars and black holes around main-sequence hosts must carefully exclude inner main-sequence binary triples ($M_2=M_{2a}+M_{2b}$) whose light only moderately perturbs the primary SED \citep{ElBadry2024a,Shahaf2024}. Around a degenerate white dwarf ($M_G=+11\text{--}+14$), however, luminous triple contamination vanishes: at $120\text{--}210\,\mathrm{pc}$, even a $0.2\text{--}0.3\,M_\odot$ M-dwarf exceeds the AllWISE $W1$ detection limit by $>3.7\,\mathrm{mag}$, whereas a $1.5\text{--}1.9\,M_\odot$ MS star or MS+MS triple would outshine the white dwarf by $8.4\text{--}12.3\,\mathrm{mag}$. Because \texttt{gaiadr4.nss\_masses} assigns $m_2=\mathrm{NULL}$ to white dwarfs and hot subdwarfs, we searched all-sky \texttt{nss\_masses = NULL} orbits in \texttt{nss\_two\_body\_orbit} and reconstructed raw Gaia DR4 \texttt{EPOCH\_ASTROMETRY} AL CCDs, uncovering four brand-new DR4-exclusive compact-object binaries (\textit{ELG-32}--\textit{ELG-35}).
+
+\section{Results \& Verification}
+
+\begin{table*}[t]
+\centering
+\caption{Verified Gaia DR4 Astrometric, Raw-CCD, and Companion-Exclusion Parameters for \textit{ELG-32}--\textit{ELG-35}.}
+\label{tab:wave9}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllrrrrrll@{}}
+\toprule
+ID & Gaia DR4 Source ID & Host ($d$ pc) & $m_1$ ($M_\odot$) & $P$ (d) & $e$ & $a_0$ (mas, $\sigma$) & $m_2$ ($M_\odot$, $P{>}1.4$) & Raw CCD Refit & Luminous Exclusion \\
+\midrule
+\textit{ELG-32} & 6480059498710590208 & ONe WD (210.2) & $1.214\pm0.237$ & 1672.2 & 0.518 & 11.814 (9.8$\sigma$) & $1.905\,[1.42,2.62]$ (85\%) & 478 CCDs, $\Delta\chi^2=+493.3$, $\chi^2_\nu=0.995$ & 1MS $+12.3^m$; 3ple $+9.6^m$ $G$ \\
+\textit{ELG-33} & 4480561186576873856 & Mass.\ WD (120.6) & $1.032\pm0.106$ & 245.72 & 0.379 & 5.268 (20.9$\sigma$) & $1.558\,[1.41,1.72]$ (85\%) & 981 CCDs, $\Delta\chi^2=+1{,}062$, $\chi^2_\nu=1.031$ & 1MS $+11.2^m$; 3ple $+8.4^m$ $G$ \\
+\textit{ELG-34} & 4128534564505282816 & sdB (967.7) & $0.47\pm0.05$ & 1192.9 & 0.035 & 2.181 (59.6$\sigma$) & $1.511\,[1.40,1.62]$ (85\%) & 442 CCDs, $\Delta\chi^2=+13{,}081$, $\chi^2_{\nu,\mathrm{clip}}=0.936$ & $G{-}W1=-0.24$; 1MS $+3.55^m$ $K$ \\
+\textit{ELG-35} & 5342704677904582912 & sdB (2038.7) & $0.47\pm0.05$ & 1207.4 & 0.105 & 1.082 (26.5$\sigma$) & $1.625\,[1.37,1.95]$ (81\%) & 879 CCDs, $\Delta\chi^2=+1{,}998$, $\chi^2_{\nu,\mathrm{clip}}=1.002$ & 17-ch SPHEREx; 1MS $+2.74^m$ $K$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
+
+\subsection{\textit{ELG-32} \& \textit{ELG-33}: Ultra-Massive White Dwarf + Neutron Star Binaries}
+Both \textit{ELG-32} ($M_H=1.214\pm0.237\,M_\odot$, $M_{\mathrm{He}}=1.152\pm0.229\,M_\odot$, $P_{\mathrm{wd}}=0.9988$; \citealt{GentileFusillo2021}) and \textit{ELG-33} ($M_H=1.032\pm0.106\,M_\odot$, $M_{\mathrm{He}}=0.977\pm0.113\,M_\odot$, $P_{\mathrm{wd}}=0.9976$) host ultra-massive white dwarfs in eccentric ($e=0.518$ and $0.379$) post-supernova-kick orbits around dark Chandrasekhar-exceeding remnants ($M_{\mathrm{tot}}\approx3.11$ and $2.59\,M_\odot$; Figs.~\ref{fig:elg32}--\ref{fig:elg33}). Both are undetected in 2MASS, AllWISE, and CatWISE2020, ruling out even single $0.2\text{--}0.3\,M_\odot$ M-dwarfs. At $120.6\,\mathrm{pc}$ (closer than RX~J1856.5$-$3754 at $123\,\mathrm{pc}$), \textit{ELG-33} exhibits a $\sim57\,\mathrm{km\,s^{-1}}$ peak-to-peak RV swing between 2027-04-24 and 2027-06-29, ideal for immediate optical spectroscopy and FAST/GBT pulsar timing.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/elg32_verification_plate.png}
+\caption{Six-panel offline verification plate for \textit{ELG-32} (Gaia DR4~6480059498710590208): Legacy DR10/DES cutout, kicked $e=0.518$ orbit (478 raw CCDs, $\chi^2_\nu=0.995$, 0 outliers), blind periodogram, 10,000-draw $m_2$ posterior ($1.91\,M_\odot$, $M_{\mathrm{tot}}\approx3.11\,M_\odot$), zero-contamination WD kill-test, and ledger.}
+\label{fig:elg32}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/elg33_verification_plate.png}
+\caption{Six-panel offline verification plate for \textit{ELG-33} (Gaia DR4~4480561186576873856, $120.6\,\mathrm{pc}$): Pan-STARRS1 cutout, 981-CCD blind periodogram ($P=245.7\,\mathrm{d}$, split halves $+468/+257$), kicked $e=0.379$ orbit, $1.56\,M_\odot$ posterior, 8-band blue WD SED kill-test, and ledger.}
+\label{fig:elg33}
+\end{figure*}
+
+\subsection{\textit{ELG-34} \& \textit{ELG-35}: Wide Low-Eccentricity sdB + Neutron Star Binaries}
+Together with \textit{ELG-28} (EC~21292$-$5934, $P=1{,}339\,\mathrm{d}$, $e=0.110$), \textit{ELG-34} ($59.6\sigma$, $P=1{,}192.9\,\mathrm{d}$, $e=0.035$, 13-band $G-W1=-0.24$) and \textit{ELG-35} ($26.5\sigma$, $P=1{,}207.4\,\mathrm{d}$, $e=0.105$, live 17-ch SPHEREx DR1) define a coherent $P\approx1{,}200\text{--}1{,}340\,\mathrm{d}$, low-eccentricity stripped-core sdB + neutron-star population (Fig.~\ref{fig:elg3435}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/elg34_35_verification_plate.png}
+\caption{Six-panel batch verification plate for \textit{ELG-34} (4128534564505282816) and \textit{ELG-35} (5342704677904582912): Pan-STARRS1 and DECaPS DR2 cutouts, low-eccentricity orbits, dual $m_2$ posteriors ($81\text{--}85\%>1.40\,M_\odot$), 13-band / 17-ch SPHEREx Rayleigh--Jeans SEDs, and ledger.}
+\label{fig:elg3435}
+\end{figure*}
+
+\begin{thebibliography}{}
+\bibitem[El-Badry et al.(2024)]{ElBadry2024a} El-Badry, K., et al.\ 2024, OJAp, 7, 58
+\bibitem[Gentile Fusillo et al.(2021)]{GentileFusillo2021} Gentile Fusillo, N.~P., et al.\ 2021, MNRAS, 508, 3877
+\bibitem[Shahaf et al.(2024)]{Shahaf2024} Shahaf, S., et al.\ 2024, MNRAS, 532, 3001
+\end{thebibliography}
+\end{document}

@@ -1,10 +1,18 @@
 # ELG-36 (`Gaia-BH7 B` · `Gaia DR4 1107730515848486016` · `TIC 705158429`)
 
-> **[CANDIDATE — CROWN JEWEL SURVIVOR (100% NOVEL; 2026-12-13 MODEL ASSUMPTION NOTES)]** — See [`## Audit Status & Corrections (2026-12-13)`](#audit-status--corrections-2026-12-13) below. No prior data or scripts were deleted.
+> **[CANDIDATE — 2026-12-13 HOSTILE AUDIT & PR #973 REVISION]** — Incorporates the independent live 26-BH look-elsewhere, 1,416-star 3D sightline dust wall, and Pan-STARRS1 DR2 stack `g`-band audit by **Joshua Wolk (`@WoshuaJolk`, SkyDex PR `#973`)** plus free-`a_init` natal-kick modeling. No prior data or scripts were deleted.
 
 ---
 
-## Audit Status & Corrections (2026-12-13)
+## Summary & Revisions (2026-12-13)
 
-- **Adversarial audit passed:** Verified `0` prior hits in `El-Badry et al. (2021)` (`J/MNRAS/506/2269`), all Dec 3-9 Gaia DR4 Zenodo dumps (`24819951`, `24886963`, `24883529`, `25017586`), arXiv, SIMBAD, OpenAlex, and SkyDex; live ESA DR4 `tentative_parallax_bias` (`-0.05721` / `-0.04899 mas`) and `blended = 0` verified exact.
-- **Explicit model caveats:** (1) The natal-kick ceiling `v_kick < 1.59 km/s` (`90%` CL) assumes no major orbital expansion from a much tighter initial orbit (`a_init ~ a_now`, `Delta M = 0`); kicks of `~3-8 km/s` retain small survival probability if the outer star started at `~500-2,000 AU`. (2) Even after DR4 parallax bias, `ELG-36`'s noisy `G = 19.6` parallax sits `+2.17 sigma` above `Gaia-BH7` (`0.910 +/- 0.201` vs `0.472 +/- 0.021 mas`), making 1-night optical RV confirmation decisive.
+- **3D Correlated Astrometry Holds:** `χ²_2D(PM) = 1.655` (`p = 0.437`), `Δμ = 0.1124 mas/yr` (`0.1105` conditional; `Δv_tan = 1.13 ± 0.87 < v_esc = 1.54 km/s`), `Δϖ_corr = +2.17σ` (`0.910 ± 0.201` vs `0.472 ± 0.021 mas`; DR3→DR4 PM converged `0.424 → 0.112 mas/yr` while noisy parallax shifted `+1.05σ → +2.17σ`), and full 3D correlated `χ²_3D = 6.162` (`p = 0.104`).
+- **Honest 26-BH Look-Elsewhere Odds (Credit `@WoshuaJolk` PR `#973`):** Local `5.66″` cone odds are `1 in 202,544` (`0 / 50,000` shifted cones, `0` other comoving stars `< 120″`), while honest `100,000 AU` search-area accounting across all 26 confirmed DR4 BHs (`19,444×` area) gives **`1 in 1,454`** on `Gaia-BH7` alone (`≤ 100k AU`), **`1 in 149` (`0.67%`)** across the 25 clean non-`BH14` BHs within `12k AU` (`37.4%` to `100k AU`; `1 in 25` incl. `BH14`).
+- **3D Dust Wall + PS1 Stack `g`-Band Refute `ap_xp` (`1,099 pc`):** `1,416` Gaia DR4 stars within `0.5°` prove sightline extinction saturates at `A_G = 0.618` by `900 pc`, refuting `ELG-36`'s dust-stripped `ap_xp` fit (`1,099 pc`, `A_G = 0.090`). PS1 DR2 stack `g = 20.890 ± 0.049` gives `(g-r)_0 = +1.16` (K5V) and empirical NGP CMD **`d_phot = 1,949–2,244 pc`** (correlated foreground shift `1.42 mag = ~2.8–5.7σ` for `±0.50–0.25 mag` MS spread, superseding the over-counted 7-band independent `14.1σ`).
+- **Free-`a_init` Natal-Kick Bounds:** Free pre-collapse `a_init ∈ [500, 20k]` to `[50, 50k] AU` yields **`v_kick < 3.57–5.15 km/s` (`90%` CL) / `< 4.92–7.64 km/s` (`95%` CL)** (vs `V404 Cygni` `< 6.14 / 8.49 km/s` on `[50, 50k] AU`; fixed `a_init ~ r_now` gives `< 1.59 km/s`).
+
+## Reproduce Offline
+
+```bash
+python3 ELG-36_GaiaDR4_1107730515848486016/verify_elg36.py
+```

@@ -1,11 +1,18 @@
 # ELG-37 (`Gaia DR4 1485978179549964288` + Host `1485978183845369856`)
 
-> **[CANDIDATE — CROWN JEWEL SURVIVOR (WIDE TERTIARY 100% NOVEL; INNER HOST ROW CREDITED TO SEAN RUSSELL 25017586)]** — See [`## Audit Status & Corrections (2026-12-13)`](#audit-status--corrections-2026-12-13) below. No prior data or scripts were deleted.
+> **[CANDIDATE — 2026-12-13 HOSTILE AUDIT POLISH]** — Real wide halo triple + real `3.6°` DR3→DR4 orbital reflex confirmation + dark `1.85 M_☉` inner companion (`NS` vs zero-kick dark `WD+WD` pair vs ultra-massive `WD`). Wide tertiary `ELG-37` (`1485978179549964288`) has `0` prior hits anywhere; inner host row credited to Sean Russell (`Zenodo 25017586`, Dec 9, 2026).
 
 ---
 
-## Audit Status & Corrections (2026-12-13)
+## Summary & Revisions (2026-12-13)
 
-- **Adversarial audit passed on wide triple & reflex lock:** The `5.048"` (`11,399 AU`) wide halo tertiary `ELG-37` (`1485978179549964288`), the `3.6 deg` DR3-to-DR4 orbital-reflex drag proof, and the halo wide-triple analysis have **`0` prior hits** across `El-Badry+2021`, all Zenodo archives, arXiv, SIMBAD, OpenAlex, and SkyDex.
-- **Inner host prior-table attribution:** The *inner binary host* (`1485978183845369856`) previously appeared 3 days earlier as one row (not discussed in prose) in **Sean Russell (`Zenodo 25017586`, Dec 9, 2026, `dr4_fgk_61_clean_lower_mass_gap.csv`)**, who did not identify or mention the wide halo tertiary `ELG-37`.
-- **Additional physical notes:** (1) A tight dark **`WD + WD` inner pair** (`~0.9 + 0.9 M_sun`, zero natal kick — a hierarchical `2+1+1` halo quadruple) is a serious viable alternative alongside a low-kick neutron star (`84.9%`) or single ultra-massive WD (`15.1%`). (2) `v_kick < 0.96 km/s` (`90%` CL) assumes `a_init ~ a_now`; `Delta v_tan = 0.87 +/- 1.29 km/s` is noise-dominated (consistent with `0` and `< v_esc = 0.71 km/s`); raw DR4 `EPOCH_ASTROMETRY` alias refit remains pending ESA DataLink availability; stale docstring in `verify_elg37.py` updated to match script outputs (`3.6 deg`, `< 0.96 km/s`, `chi^2 = 0.474`).
+- **Honest `236`-Target Look-Elsewhere Odds:** Across `43,845` surrounding stars (`3.0°`), `0` match `≤ 0.0813 mas/yr` and `2` match `≤ 0.30 mas/yr` (`0 / 50,000` shifted cones `≤ 0.50`, `0` comoving `< 120″`), giving unextrapolated local `1 in 2.29M` (`≤ 5.05″`; local extrapolated `1 in 46.2M`). Applying an honest `236`-target look-elsewhere penalty across all `236` clean Gaia DR4 dark-remnant candidates gives PM-only **`1 in 9,699` (`1.03 × 10⁻⁴`)** at `≤ 5.05″` (`1.45%` across full `60″` cones at high-latitude density, before adding `1.21σ` parallax, `0.9σ` GSP-Phot distance, halo `u - g` CMD, and the `3.6°` DR3→DR4 reflex lock).
+- **Dark Companion Nature (`NS` vs Zero-Kick `WD+WD` vs Ultra-Massive `WD`):** DPAC bias-corrected `m_2 = 1.852 [1.391, 2.573] M_☉` (matching ESA `nss_masses` `1.831 [1.458, 2.393] M_☉`; `f_M,obs = 0.928 M_☉`) decisively excludes single `1-MS` (`+3.97m`, `39×` brighter) and solar or metal-poor `[Fe/H] = -1.3` halo `MS+MS` pairs (`max f_M,pred ≤ 0.165 M_☉`). A **zero-kick dark `WD + WD` inner pair (`~0.9 + 0.9 M_☉`, `2+1+1` halo quadruple)** is highlighted directly alongside a low-kick single halo NS (`84.9% > 1.38 M_☉`) or single ultra-massive WD (`15.1%`).
+- **Free-`a_init` Natal-Kick Bounds:** If the companion is a single neutron star, free pre-collapse `a_init ∈ [500, 20k]` to `[50, 50k] AU` yields **`v_kick < 1.99–3.17 km/s` (`90%` CL) / `< 2.76–4.95 km/s` (`95%` CL)** (vs fixed-`a_init ~ r_now` `< 0.96 / 1.13 km/s`; `ELG-36` `[50, 50k]` `< 5.15 km/s`; `V404 Cygni` `[50, 50k]` `< 6.14 km/s`), whereas a dark `WD+WD` pair requires zero SN kick.
+- **Prior-Art Verified Live:** `0` hits for `ELG-37` across `El-Badry+2021`, `Tian+2020`, `WDS`, `Tokovinin MSC`, `SIMBAD`, `OpenAlex`, `arXiv`, `Zenodo`, and `SkyDex`; inner host row credited to Sean Russell (`Zenodo 25017586`).
+
+## Reproduce Offline
+
+```bash
+python3 ELG-37_GaiaDR4_1485978179549964288/verify_elg37.py
+```

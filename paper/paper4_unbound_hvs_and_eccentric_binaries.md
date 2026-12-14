@@ -8,6 +8,8 @@
 
 ---
 
+> **2026-12-14 Audit Addendum (Paper IV, credit `@isbeorn` Issue #1):** **ELG-17** was already targeted as **`HVS40`** in public ESO VLT/FORS2 spectrum `ADP.2025-07-04T11:21:13.601` (program `115.27XX.002`, `2025-05-22`, `SNR = 75.4`), retracting `"pending RV"` / `"uncataloged"` wording. Measuring `H-alpha` and metal lines after Paranal barycentric correction (`+21.63 km/s`) gives `RV_bary = -42.1 +/- 5.0 km/s` (`-44.7 / -46.0 km/s` on `H-alpha / Ca I 6162`). Combining with DR4 bias (`plx_corr = 0.3645 +/- 0.0270 mas`, `d = 2.74 kpc`, `R = 5.65 kpc`) yields full 6D `v_GC = 570.0 [515.2, 634.9] km/s` vs inner-Galaxy `v_esc(R = 5.2-5.65 kpc) = 551-603 km/s` (`P(unbound) = 30-63%`; clean `2MASS AAA`, `AllWISE 0000`).
+
 ## Abstract
 
 Combining the 5.5-year astrometric and radial-velocity precision of **Gaia DR4** with multi-sector **TESS (`2018–2026`)** and **ZTF DR24** time-domain photometry uncovers two distinct populations of rare Galactic stellar dynamics targets that escaped earlier DR3 and eclipsing-binary surveys. We report **seven previously uncataloged stellar discoveries**—five unbound orphan hypervelocity stars (`ELG-15`, `ELG-16`, `ELG-17`, `ELG-19`, and `ELG-20`) and two detached long-period K-dwarf eclipsing binaries (`ELG-11` and `ELG-13`), all verified zero-hit across prior hypervelocity catalogs (Brown et al. 2014; Hattori et al. 2018; Marchetti et al. 2019; Li et al. 2021, 2023), eclipsing-binary catalogs (Villanova TESS EB, Prsa et al. 2022, IJspeert et al. 2021, Howard et al. 2022, Green et al. 2023, Gaia DR3/DR4 EB, VSX, ASAS-SN), OpenAlex, arXiv, Zenodo, and Skydex:

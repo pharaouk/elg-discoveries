@@ -6,7 +6,7 @@
 
 ## Audit Status & Corrections (2026-12-13)
 
-- **Mid-IR excess independently reproduced:** External audit reproduced `T ~ 195 K`, `f_IR ~ 1.80%`, and a centered `W4` centroid (`0.22"` from the star). A warm circumstellar debris disk is the leading natural interpretation.
+- **Mid-IR excess independently reproduced:** External audits reproduced `T ~ 195 K`, `f_IR ~ 1.80%`, and a centered `W4` centroid (`0.22"` from the star); **Ricardo Pinho (`@rpinho`, `technosignature-claims-scorecard-2026`, SkyDex follow-up, 2026-12-13)** rates `ELG-4` **`UNEXPLAINED by contamination` (Group E1, on-star `χ = 36`, no `W3` neighbor within `7″`)**. A warm circumstellar debris disk is the leading natural interpretation.
 - **Prior optical variable catalog:** Previously cataloged as an optical variable star (`ZTFJ141635.63+135934.8`, `P ~ 1.00 d`) in **Chen et al. (2020, ApJS 249, 18)**.
 - **SPHEREx PAH caveat:** Expected `3.3 um` PAH flux at SPHEREx depth is only `~1.6 sigma`, so PAH non-detection alone does not rule out dusty origins.
 - **Prior mid-IR catalog (novelty correction):** [Mizuki et al. (2024, AJ 167, 275)](https://arxiv.org/abs/2404.03907), [VizieR J/AJ/167/275](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/AJ/167/275), record 622, has the exact Gaia EDR3 ID `1227155036451758208`, `DebrisW3=1`, `DebrisW4=0`, `FW3=8.454 ± 0.187 mJy`, and `FmodW3=3.004 ± 0.124 mJy`. The W3 observed/model ratio is 2.814; it ranks seventh among the 373 W3-flagged sources in a derived ranking. ELG-4 is a recovery and extension of the known W3 excess, rather than its first report. W4's zero flag does not mean zero W4 flux.

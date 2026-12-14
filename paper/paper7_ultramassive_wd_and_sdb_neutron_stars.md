@@ -8,6 +8,8 @@
 
 ---
 
+> **2026-12-14 Audit Addendum (Paper VII, credit `@isbeorn` Issue #1):** Corrected **ELG-34** TIC ID to **`TIC 100922047`** (`TIC 1288681646` is a `4.61"` neighbor), credited SIMBAD (`HS?`, Geier+2019, Culpan+2022), disclosed closer Gaia neighbors (`4.62"`, `8.70"`), and updated NIR to `VHS DR5 Ks = 14.836` (`0.38 mag` brighter than 2MASS `15.217`). Corrected **ELG-35** TIC ID to **`TIC 451947059`** (`TIC 930320976` is `1.78"` away) and disclosed that 2MASS `Ks = 15.754` is `ph_qual = BUU, rd_flg = 200` (a strict **upper limit**, not a detection; companion exclusion rests on 17-ch SPHEREx DR1 + 2MASS `J` + `Ks` limit).
+
 ## Abstract
 
 Standard searches of the Gaia DR4 binary mass table (`gaiadr4.nss_masses`) systematically omit degenerate white dwarfs and stripped-core hot subdwarfs (`sdB/sdO`) because both populations lie outside main-sequence/giant evolutionary mass grids, leaving `m_2 = NULL`. By systematically mining all-sky `nss_masses = NULL` orbits in `gaiadr4.nss_two_body_orbit` and independently refitting raw spacecraft along-scan CCD centroids (`EPOCH_ASTROMETRY`), we report four previously uncataloged, Gaia-DR4-exclusive compact-object binaries (**`ELG-32` – `ELG-35`**; `0/16` hits across SIMBAD, Gaia DR3 NSS, Gaia DR4 `bh_two_body_orbit`, X-ray, radio, literature, and SkyDex).

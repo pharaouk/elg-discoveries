@@ -1,14 +1,18 @@
 # ELG-38 — `J094605.4+812320.7` (`Gaia DR4 1144725646149849600` + `1144725641860316160`)
 
-> **[REFRAMED CANDIDATE — 2026-12-13]** — Genuine uncataloged `1.284″` lensed / dual quasar candidate, **with prior `"independent 4-decimal BP/RP redshift lock"` retracted due to severe `3.5″ × 2.1″` Gaia `BP/RP` window blending (`C = 2.09 / 2.67`)**.
+> **[WITHDRAWN AS UNCATALOGED DUAL/LENSED QUASAR CANDIDATE — 2026-12-14]** — Severe `3.5″ × 2.1″` Gaia `BP/RP` blending (`C = 2.09 / 2.67`), both components already cataloged in Gaia DR3 `I/356/qsocand` and Gaia DR4 `grav_lens_combination` (`arXiv:2612.05683`), and **no independent QSO evidence on Image B** (credit `@isbeorn`, GitHub Issue #1).
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Discovery Class:** Uncataloged `1.284"` Lensed / Compact Dual Quasar Candidate (Blended Gaia DR4 `z ≈ 0.932`)  
+**Status:** Withdrawn (`status: withdrawn`, retained for transparency)  
 **Sky Location:** Draco / Camelopardalis (`RA = 146.52255°`, `Dec = +81.38909°`, `b = +32.91°`)
 
 ![ELG-38 Revised Proof Plate](figures/elg38_proof_plate.png)
 
-## Key Verified Metrics (2026-12-13 Audited)
+## Audit Status & Corrections (2026-12-14 — Credit `@isbeorn`, GitHub Issue #1)
+- **Prior catalog overlap corrected:** Live VizieR `I/356/qsocand` confirms **both** components were already in Gaia DR3 (`1144725646149849600`, `z = 0.926`, `PQSO = 0.85`; `1144725641860316160`, `z = 1.822`, `PQSO = 0.98`), correcting the prior statement that only one component appeared. The pair is also listed in Gaia DR4 `grav_lens_combination` (`arXiv:2612.05683`).
+- **No independent QSO proof on Image B (`status: withdrawn`):** Per `@isbeorn` Issue #1 (queued for live ESA TAP snapshot post-maintenance), Image B is absent from `gaiadr4.vari_agn`, is classified `star` across the 5 DSC sub-classifiers, and shares `0` simultaneous clean DR4 epochs with Image A (`21/44` clean transits, `rangeG = 0.348 mag`). Combined with severe `BP/RP` blending (`C = 2.09 / 2.67`), `ELG-38` is withdrawn as a claimed uncataloged lensed/dual quasar discovery.
+
+## Historical Verified Metrics (2026-12-13 Audited)
 
 | Parameter | Image A (`1144725646149849600`) | Image B (`1144725641860316160`) |
 |---|---|---|

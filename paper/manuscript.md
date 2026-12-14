@@ -10,6 +10,8 @@
 
 ---
 
+> **2026-12-14 Community Follow-Up Addendum (Paper I, SkyDex `@rpinho` Scorecard):** Ricardo Pinho (`technosignature-claims-scorecard-2026`, SkyDex 2026-12-13) rates **ELG-1** (Group E1, on-star chi=38) and **ELG-4** (Group E1, on-star chi=36; prior W3 excess in Mizuki+2024 per `@HaileyStorm` PR #2) as **UNEXPLAINED by contamination**, while flagging **ELG-5** as **natural explanation LIKELY** (Group D: Legacy DR10 Tractor deblend `f_star = 0.00`, non-PSF `r < 23` galaxies `REX` at `1.55"` and `EXP` at `2.08"`). Combined with Dyson Atlas W4 broadening (`Delta chi^2 = 15.6`), the `1.87"` GALEX UV source, and Hailey Collet unWISE W4 offset (`3.55"`), **ELG-5 is WITHDRAWN as a contaminated candidate**.
+
 ## Abstract
 
 Archival searches for extreme circumstellar mid-infrared (mid-IR) excesses around mature main-sequence stars and galaxy-wide mid-IR waste-heat anomalies are notoriously vulnerable to two astrophysical interlopers: chance alignments with optically faint background dusty galaxies (DOGs/AGN) in the stellar regime, and polycyclic aromatic hydrocarbon (PAH)-dominated dusty starbursts in the extragalactic regime. Leveraging newly public **Gaia DR4**, **NASA SPHEREx DR1 (`0.75–5.01 μm`)**, **DESI DR1**, **SDSS DR18**, **10-year NEOWISE-R**, **CatWISE2020**, **ZTF DR24**, and **DECam Legacy Surveys DR10** data, we present two complementary falsification methodologies and report **five previously uncataloged mid-infrared anomalies** (`ELG-1` through `ELG-5`, all verified absent from SIMBAD anomaly classes, AAVSO VSX, VizieR debris-disk catalogs, OpenAlex, arXiv, Zenodo, and Skydex as of 2026 December 10):

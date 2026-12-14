@@ -8,6 +8,8 @@
 
 ---
 
+> **2026-12-14 Audit Addendum (Paper IX, credit `@isbeorn` Issue #1):** Incorporating the negative `r(a_0, P) = -0.641` covariance (`12x12` MC) widens the companion mass posterior from diagonal `1.852 [1.391, 2.573]` to **`1.850 [1.344, 2.654] M_sun`** with a **`2 sigma` floor of `1.005 M_sun`** (keeping a single massive WD or zero-kick `WD+WD` pair fully open alongside a low-kick NS). Positively, Gaia DR4 5-parameter `all_source_astrometry` independently matches our predicted Northward orbital reflex flip to **`2.7 deg`**.
+
 ## Abstract
 
 We report **`ELG-37`** (`Gaia DR4 1485978179549964288` / `TIC 1000902652` / `PS1 155922126398025187`), a cleanly resolved `K4V` halo subdwarf (`G = 19.184`, `r = 19.14`, `Teff = 4,681 K`, `RUWE = 0.9831`, `gof_al = -0.75`, `excess_noise = 0.000 mas`, `1,022` good AL CCDs across `53` visibility periods) located **`5.048″` WNW (`PA = 279.0°`, `11,399 AU` projected at zero-point-corrected `d = 2,258 pc`)** of the ancient metal-poor Galactic halo G-subdwarf **`Gaia DR4 1485978183845369856`** (`TIC 1000902653`, Boötes / NGP `b = +69.20°`, `Z = +2.11 kpc`, `[M/H] = -1.04`, `[Fe/H] = -1.33`, `v_tan = 250.1 km/s`, `E(B-V) = 0.0036`; inner host previously listed as one row in Sean Russell `Zenodo 25017586` without identifying the wide tertiary).

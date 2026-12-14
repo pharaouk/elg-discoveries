@@ -8,6 +8,8 @@
 
 ---
 
+> **2026-12-14 Audit Addendum (Paper VI, credit `@isbeorn` Issue #1):** Disclosed **ELG-30** low Galactic latitude (`b = -4.99 deg`), AllWISE diffraction-spike flag (`cc_flags = dd00` in W1/W2), and Gaia DR4 `SOLARLIKE` variability (`P = 2.531 d`, `0.031 mag`, `score = 0.999`). Fixed `verify_elg30_31.py` `PM_MG` table from values `0.27-1.34 mag` too bright to official Pecaut & Mamajek (2022) Gaia `M_G`; under the corrected table, equal-mass `MS+MS` photocenter-dilution exclusion still holds cleanly (`f_M,obs / max(MS+MS) = 8.6x` for ELG-30 and `5.4x` for ELG-31).
+
 ## Abstract
 
 Mining both the unpopulated `nss_masses = NULL` subset and the low-mass-host Tolman–Oppenheimer–Volkoff (TOV) boundary of Gaia DR4 `nss_two_body_orbit` — and validating every candidate directly against raw along-scan CCD centroids (`EPOCH_ASTROMETRY`, `DATA_STRUCTURE=DATAMODEL_STANDARD`) — we report four previously uncataloged dormant compact-object binaries (**ELG-28** through **ELG-31**):

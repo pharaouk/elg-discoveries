@@ -1,6 +1,8 @@
-# Multi-Epoch NASA SPHEREx DR1, Gaia DR4, and DESI DR1 Identification of Five Previously Unreported Mid-Infrared Stellar and Passive-Elliptical Anomalies (`ELG-1` through `ELG-5`)
+# Multi-Epoch NASA SPHEREx DR1, Gaia DR4, and DESI DR1 Archival Reanalysis of Five Mid-Infrared Stellar and Passive-Elliptical Anomalies (`ELG-1` through `ELG-5`)
 
 > **2026-12-13 Audit Erratum (Paper I, ELG-1 to ELG-5):** ELG-2 (offset 2.04"/3.14" unWISE onto 3.09 mJy LoTSS DR2 source; Toba+2014 SF) and ELG-3 (SDSS [N II]/H_alpha=1.18 LINER + 1.07 mJy LoTSS DR2; Toba+2014) are WITHDRAWN as passive non-AGN anomalies. ELG-1 is independently replicated at 12 um by Sahin Torlakcik (Dyson Atlas, 2.70-2.77 mJy on-star) and retained as a ~550-600 K warm debris-disk candidate (not a Dyson sphere; W4 centroid 0.97-1.45" unWISE vs 2.7" AllWISE). ELG-4 excess (~195 K, 1.8%, 0.22" W4) is reproduced; credit Chen+2020 for prior optical variability. ELG-5's 0.44% stability applies strictly to the W1 photosphere (not single-epoch 2010 W3/W4); Dyson Atlas finds W4 broadening (Delta chi^2=15.6) and MAST GALEX detects a UV source 1.87" away. SPHEREx 3.3 um PAH non-detections are ~1.2-1.6 sigma depth and not strongly constraining.
+
+> **Additional independent audit (2026-12-13):** The original blanket novelty claims in the historical text below are superseded: ELG-4's exact Gaia EDR3 identifier `1227155036451758208` is record 622 of [Mizuki et al. (2024, AJ 167, 275; arXiv:2404.03907)](https://arxiv.org/abs/2404.03907), VizieR `J/AJ/167/275`, with `DebrisW3=1`, observed/model W3 ratio 2.814, and `DebrisW4=0`. Credit the 2024 W3 excess and the later archival extension separately. Quality-filtered ZTF g/r data give a slope 1.217 across 288 paired nights (greater blue dimming), and a fixed 183 K component normalized to the entire catalog W4 flux predicts 0.00414 mJy at W2, far below the later measured 1.125 mJy W2 variation. The W1/W2 correlation does not trace the cool component directly. Approximate unWISE W3/W4 centroids relative to W1 are 0.106/2.019 arcsec (ELG-1), 0.166/0.377 arcsec (ELG-4), and 0.784/3.548 arcsec (ELG-5); the sensitivity ranges and model limitations are in the [reproducible follow-up](followups/2026-12-13_elg_ir/README.md). These results refine rather than establish the physical interpretation. Catalog detection SNR is not excess SNR; a single-band co-location or a small local catalog alignment rate cannot exclude unresolved contamination.
 
 **Author:** Farouk Elghamry  
 **Affiliation:** Independent Researcher (`github.com/pharaouk`)  
@@ -110,6 +112,7 @@ All frozen public archive tables, red-control benchmarks, compressed WebP cutout
 
 ## References
 
+- Mizuki, T., Momose, M., Aizawa, M., & Kobayashi, H. 2024, AJ, 167, 275 ([arXiv:2404.03907](https://arxiv.org/abs/2404.03907); VizieR J/AJ/167/275)
 - Contardo, G., & Hogg, D. W. 2024, AJ, 168, 22
 - Cotten, T. H., & Song, I. 2016, ApJS, 225, 15
 - Dyson, F. J. 1960, Science, 131, 1667

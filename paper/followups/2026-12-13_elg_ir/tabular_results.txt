@@ -1,0 +1,11 @@
+Mizuki et al. record 622: W3 ratio 2.814248, rank 7/373 (derived table)
+Quality-selected g/r: 551 753
+Window 0.03 d: 94 nights, OLS 1.1958, Theil-Sen 1.2068
+Window 0.05 d: 187 nights, OLS 1.1911, Theil-Sen 1.1975
+Window 0.10 d: 274 nights, OLS 1.2170, Theil-Sen 1.2139
+Window 0.20 d: 288 nights, OLS 1.2170, Theil-Sen 1.2146
+Dominant OID only: 286 nights, OLS 1.2185, Theil-Sen 1.2177
+NEOWISE: 306/311 exposures, 22 visits, 13 optical matches
+Pearson r: {'w1_med': 0.7911657598357512, 'w2_med': 0.7190255012161583}
+ELG-4 W2 span 1.12483 mJy, 183 K thermal W2 0.004140 mJy, ratio 271.7
+ELG-1 W1/W2 flux-variation slope 0.7173, fixed 547 K ratio 0.3193

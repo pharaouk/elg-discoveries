@@ -1,0 +1,120 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T10:06:22 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T10:06:22	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F328%2Fallwise&-c=238.40762+%2B40.47922&-c.rs=32&-out.all=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=238.407620+40.479220,rs=32.	
+#Constraint -out.all=1
+
+#RESOURCE=yCat_2328
+#Name: II/328
+#Title: AllWISE Data Release (Cutri+ 2013)
+#INFO	ivoid=ivo://cds.vizier/ii/328	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/328	    IVOID of underlying data collection
+#INFO	creator=Cutri R.M.	    First author or institution
+#INFO	cites=bibcode:2014yCat.2328....0C	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2014	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/328	    Dataset landing page
+#INFO	publication_date=2024-07-15	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_328_allwise:
+#Name: II/328/allwise
+#Title: *the AllWISE data release (among 747,634,026 sources) (updated version, 16-Feb-2021)
+#Column	_r	(F6.3)	Distance from center (238.4076200+40.4792200)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	AllWISE	(a19)	WISE All-Sky Release Catalog name, based on J2000 position, <WISEA JHHMMSS.ss+DDMMSS.s> (designation)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	eeMaj	(F7.4)	Semi-major axis of the error ellipse (1)	[ucd=stat.error]
+#Column	eeMin	(F7.4)	Semi-minor axis of the error ellipse (1)	[ucd=stat.error]
+#Column	eePA	(F5.1)	Position angle of the error ellipse (1)	[ucd=pos.posAng;pos.errorEllipse]
+#Column	Im	(A2)	Image of the 4 bands from the IRSA server (IPAC)	[ucd=meta.ref.url]
+#Column	W1mag	(F6.3)	? W1 magnitude (3.35um)	[ucd=phot.mag;em.IR.3-4um]
+#Column	e_W1mag	(F6.3)	? Mean error on W1 magnitude	[ucd=stat.error;phot.mag]
+#Column	W2mag	(F6.3)	? W2 magnitude (4.6um)	[ucd=phot.mag;em.IR.4-8um]
+#Column	e_W2mag	(F6.3)	? Mean error on W2 magnitude	[ucd=stat.error;phot.mag]
+#Column	W3mag	(F6.3)	? W3 magnitude (11.6um)	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	e_W3mag	(F6.3)	? Mean error on W3 magnitude	[ucd=stat.error;phot.mag]
+#Column	W4mag	(F6.3)	? W4 magnitude (22.1um)	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	e_W4mag	(F6.3)	? Mean error on W4 magnitude	[ucd=stat.error;phot.mag]
+#Column	Jmag	(F6.3)	? 2MASS J magnitude (1.25um)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	? Mean error on J magnitude	[ucd=stat.error;phot.mag]
+#Column	Hmag	(F6.3)	? 2MASS H magnitude (1.65um)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	? Mean error on H magnitude	[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)	? 2MASS Ks magnitude (2.17um)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	? Mean error on Ks magnitude	[ucd=stat.error;phot.mag]
+#Column	wx	(F8.3)	x-pixel coordinate on the Atlas Image	[ucd=pos.cartesian.x;instr.det]
+#Column	wy	(F8.3)	y-pixel coordinate on the Atlas Image	[ucd=pos.cartesian.y;instr.det]
+#Column	ID	(I19)	Unique source ID	[ucd=meta.id.part;meta.main]
+#Column	snr1	(F7.1)	? Signal to noise ratio for W1 filter	[ucd=stat.snr]
+#Column	chi2W1	(E9.2)	? Reduced {chi}^2^ of the W1 profile fit	[ucd=stat.fit.chi2]
+#Column	snr2	(F7.1)	? Signal to noise ratio for W2 filter	[ucd=stat.snr]
+#Column	chi2W2	(E9.2)	? Reduced {chi}^2^ of the W2 profile fit	[ucd=stat.fit.chi2]
+#Column	snr3	(F7.1)	? Signal to noise ratio for W3 filter	[ucd=stat.snr]
+#Column	chi2W3	(E9.2)	? Reduced {chi}^2^ of the W3 profile fit	[ucd=stat.fit.chi2]
+#Column	snr4	(F8.1)	? Signal to noise ratio for W4 filter	[ucd=stat.snr]
+#Column	chi2W4	(E9.2)	? Reduced {chi}^2^ of the W4 profile fit	[ucd=stat.fit.chi2]
+#Column	chi2	(E9.2)	All-band combined reduced {chi}^2^	[ucd=stat.fit.chi2]
+#Column	nb	(I1)	[1/4] Number of PSF components used simultaneously in the profile-fitting	[ucd=meta.number]
+#Column	na	(I1)	[0/1] Active deblending flag (1 if a detection was split into multiple sources)	[ucd=meta.number]
+#Column	sat1	(F6.3)	? Saturated pixel fraction in W1 (w1sat)	[ucd=instr.saturation]
+#Column	sat2	(F6.3)	? Saturated pixel fraction in W2 (w2sat)	[ucd=instr.saturation]
+#Column	sat3	(F6.3)	? Saturated pixel fraction in W3 (w3sat)	[ucd=instr.saturation]
+#Column	sat4	(F6.3)	? Saturated pixel fraction in W4 (w4sat)	[ucd=instr.saturation]
+#Column	ccf	(A4)	[0DHOPdhop] Contamination and confusion flag, one per band (cc_flags) (2)	[ucd=meta.code]
+#Column	ex	(I1)	[0-5] Extended source flag (ext_flg) (3)	[ucd=meta.code]
+#Column	var	(A4)	Variability flag, one per band (var_flg) (4)	[ucd=meta.code;src.var]
+#Column	nW1	(I3)	? Frame detection count in W1 (w1nm) (5)	[ucd=meta.number]
+#Column	mW1	(I3)	? Integer frame coverage in W1 (w1m) (6)	[ucd=meta.number]
+#Column	nW2	(I3)	? Frame detection count in W2 (w2nm) (5)	[ucd=meta.number]
+#Column	mW2	(I3)	? Integer frame coverage in W2 (w2m) (6)	[ucd=meta.number]
+#Column	nW3	(I3)	? Frame detection count in W3 (w3nm) (5)	[ucd=meta.number]
+#Column	mW3	(I3)	? Integer frame coverage in W3 (w3m) (6)	[ucd=meta.number]
+#Column	nW4	(I3)	? Frame detection count in W4 (w4nm) (5)	[ucd=meta.number]
+#Column	mW4	(I3)	? Integer frame coverage in W4 (w4m) (6)	[ucd=meta.number]
+#Column	satnum	(I4)	Minimum sample at which saturation occurs in each band	[ucd=instr.saturation]
+#Column	RA_pm	(F11.7)	? Right ascension at epoch MJD=55400.0 (2010.5589) from the profile-fitting measurement model that includes motion.	[ucd=pos.eq.ra]
+#Column	e_RA_pm	(F7.4)	? Error on RA_pm	[ucd=stat.error;pos.eq.ra]
+#Column	DE_pm	(F11.7)	? Declination at epoch MJD=55400.0 (2010.5589) from the profile-fitting measurement model that includes motion.	[ucd=pos.eq.dec]
+#Column	e_DE_pm	(F7.4)	? Error on DE_pm	[ucd=stat.error;pos.eq.dec]
+#Column	cosig_pm	(F8.4)	? co-sigma of the equatorial position uncertainties	[ucd=pos.posAng]
+#Column	pmRA	(I7)	? Apparent motion in RA (9)	[ucd=pos.pm]
+#Column	e_pmRA	(I7)	? Mean error on pmRA (9)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(I7)	? Apparent motion in DE (9)	[ucd=pos.pm]
+#Column	e_pmDE	(I7)	? Mean error on pmDE (9)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	chi2W1_pm	(E9.2)	? Reduced {chi}^2^ of the W1 profile fit including motion estimation	[ucd=stat.fit.chi2]
+#Column	chi2W2_pm	(E9.2)	? Reduced {chi}^2^ of the W2 profile fit including motion estimation	[ucd=stat.fit.chi2]
+#Column	chi2W3_pm	(E9.2)	? Reduced {chi}^2^ of the W3 profile fit including motion estimation	[ucd=stat.fit.chi2]
+#Column	chi2W4_pm	(E9.2)	? Reduced {chi}^2^ of the W4 profile fit including motion estimation	[ucd=stat.fit.chi2]
+#Column	chi2pm	(E9.2)	? Combined reduced {chi}^2^ profile fit including motion estimation	[ucd=stat.fit.chi2]
+#Column	qpm	(a5)	? Motion estimation quality (pmcode) (7)	[ucd=meta.code.qual]
+#Column	qph	(A4)	[ABCUXZ] Photometric quality flag (8)	[ucd=meta.code.qual;phot]
+#Column	fdet	(I2)	[0/15] Bit-encoded integer indicating bands in which a source has a w?snr>2 detection	[ucd=meta.code]
+#Column	fmoon	(I4)	Scattered moonlight contamination flag	[ucd=meta.code]
+#Column	covW1	(F7.3)	? Mean pixel coverage in W1	[ucd=src.sample;stat.mean]
+#Column	covW2	(F7.3)	? Mean pixel coverage in W2	[ucd=src.sample;stat.mean]
+#Column	covW3	(F7.3)	? Mean pixel coverage in W3	[ucd=src.sample;stat.mean]
+#Column	covW4	(F7.3)	? Mean pixel coverage in W4	[ucd=src.sample;stat.mean]
+#Column	2Mkey	(I10)	? 2MASS PSC association (not identification)	[ucd=meta.id.assoc]
+#Column	d2M	(F6.3)	? Distance separating the positions of the WISE source and associated 2MASS PSC source	[ucd=pos;arith.diff]
+#Column	2M	(A2)	Display the 2MASS data (Cutri et al. 2003, Cat. II/246)	[ucd=meta.ref.url]
+_r	AllWISE	RAJ2000	DEJ2000	eeMaj	eeMin	eePA	Im	W1mag	e_W1mag	W2mag	e_W2mag	W3mag	e_W3mag	W4mag	e_W4mag	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	wx	wy	ID	snr1	chi2W1	snr2	chi2W2	snr3	chi2W3	snr4	chi2W4	chi2	nb	na	sat1	sat2	sat3	sat4	ccf	ex	var	nW1	mW1	nW2	mW2	nW3	mW3	nW4	mW4	satnum	RA_pm	e_RA_pm	DE_pm	e_DE_pm	cosig_pm	pmRA	e_pmRA	pmDE	e_pmDE	chi2W1_pm	chi2W2_pm	chi2W3_pm	chi2W4_pm	chi2pm	qpm	qph	fdet	fmoon	covW1	covW2	covW3	covW4	2Mkey	d2M	2M
+arcsec	 	deg	deg	arcsec	arcsec	deg	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	pix	pix	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	deg	arcsec	deg	arcsec	arcsec	mas/yr	mas/yr	mas/yr	mas/yr	 	 	 	 	 	 	 	 	 	 	 	 	 	 	arcsec	
+------	-------------------	-----------	-----------	-------	-------	-----	--	------	------	------	------	------	------	------	------	------	------	------	------	------	------	--------	--------	-------------------	-------	---------	-------	---------	-------	---------	--------	---------	---------	-	-	------	------	------	------	----	-	----	---	---	---	---	---	---	---	---	----	-----------	-------	-----------	-------	--------	-------	-------	-------	-------	---------	---------	---------	---------	---------	-----	----	--	----	-------	-------	-------	-------	----------	------	--
+29.433	J155336.89+402817.7	238.4037119	+40.4716039	 0.0947	 0.0891	 85.5	Im	15.660	 0.036	15.690	 0.081	13.171	      	 9.542	      	15.923	 0.073	15.646	 0.109	15.654	 0.194	3916.269	 962.584	2393140801351013754	   30.1	 9.17e-01	   13.4	 8.39e-01	    0.2	 1.02e+00	     0.1	 9.07e-01	 9.13e-01	1	0	 0.000	 0.000	 0.000	 0.000	0000	0	0nnn	 61	 61	  8	 61	  0	 42	  0	 42	   0	238.4037144	 0.0951	+40.4716024	 0.1004	  0.0076	    130	    165	   -103	    181	 9.16e-01	 8.39e-01	 1.02e+00	 9.07e-01	 9.12e-01	1N000	AAUU	 3	   0	 60.491	 60.534	 41.874	 42.025	 220155900	 0.146	2M
+19.772	J155339.25+402856.4	238.4135680	+40.4823341	 0.1952	 0.1775	 78.4	Im	16.825	 0.066	16.447	 0.146	12.999	 0.408	 8.916	 0.289	      	      	      	      	      	      	3896.345	 990.466	2393140801351014093	   16.4	 9.71e-01	    7.4	 9.20e-01	    2.7	 9.71e-01	     3.8	 8.93e-01	 9.39e-01	1	0	 0.000	 0.000	 0.000	 0.000	0000	0	nnnn	 19	 60	  1	 60	  1	 41	  1	 41	   0	238.4135737	 0.2146	+40.4824044	 0.2350	  0.0473	    119	    450	   1852	    505	 9.67e-01	 9.17e-01	 9.70e-01	 8.92e-01	 9.37e-01	1N000	ABCB	15	   0	 60.727	 60.827	 42.405	 42.479	          	      	2M
+12.338	J155338.27+402833.9	238.4094831	+40.4760994	 0.4066	 0.2796	 91.8	Im	17.218	 0.116	16.414	 0.180	12.901	      	 9.590	 0.501	      	      	      	      	      	      	3904.651	 974.231	2393140801351016031	    9.4	 9.67e-01	    6.0	 8.86e-01	    0.4	 9.47e-01	     2.2	 9.79e-01	 9.40e-01	1	0	 0.000	 0.000	 0.000	 0.000	0000	0	nnnn	  5	 61	  0	 61	  1	 42	  0	 42	   0	238.4094478	 0.3799	+40.4761599	 0.6226	 -0.1026	   -494	    780	   1049	   1066	 9.64e-01	 8.88e-01	 9.47e-01	 9.79e-01	 9.40e-01	1N001	BBUC	11	   0	 60.682	 60.753	 41.904	 41.869	          	      	2M
+26.418	J155335.61+402837.6	238.3983756	+40.4771215	 0.6016	 0.5660	 35.6	Im	18.113	 0.197	17.227	 0.315	13.066	      	 9.541	      	      	      	      	      	      	      	3926.741	 977.143	2393140801351016105	    5.5	 9.55e-01	    3.4	 9.00e-01	    0.3	 9.83e-01	    -0.7	 9.21e-01	 9.37e-01	1	0	 0.001	 0.000	 0.000	 0.000	0000	0	nnnn	  1	 61	  2	 61	  0	 42	  0	 42	9000	238.3985315	 0.8737	+40.4770283	 0.8557	  0.1908	   2471	   1846	  -2123	   1911	 9.52e-01	 9.01e-01	 9.83e-01	 9.21e-01	 9.36e-01	1N003	BBUU	 3	   0	 59.572	 59.646	 41.946	 41.591	          	      	2M
+ 0.469	J155337.86+402844.9	238.4077574	+40.4791420	 0.0392	 0.0369	152.8	Im	12.007	 0.023	11.557	 0.021	10.083	 0.043	 8.338	 0.179	13.311	 0.024	12.669	 0.027	12.348	 0.020	3908.004	 982.233	2393140801351013584	   47.0	 1.12e+00	   51.4	 1.25e+00	   25.5	 9.90e-01	     6.1	 9.24e-01	 1.09e+00	1	0	 0.000	 0.000	 0.000	 0.000	0000	0	462n	 61	 61	 60	 60	 41	 41	  3	 42	   0	238.4077572	 0.0407	+40.4791422	 0.0393	 -0.0071	    -34	     28	     43	     28	 1.12e+00	 1.25e+00	 9.90e-01	 9.24e-01	 1.09e+00	3N000	AAAB	15	   0	 60.616	 60.838	 42.101	 42.065	 220155888	 0.779	2M
+31.215	J155336.82+402914.2	238.4034535	+40.4872909	 0.1364	 0.1264	 79.7	Im	16.345	 0.049	16.000	 0.104	13.038	      	 9.549	      	      	      	      	      	      	      	3916.347	1003.658	2393140801351013903	   22.3	 8.62e-01	   10.4	 8.71e-01	    0.5	 9.36e-01	    -0.3	 9.36e-01	 8.93e-01	1	0	 0.000	 0.000	 0.000	 0.000	0000	0	0nnn	 50	 60	  6	 60	  0	 41	  0	 41	   0	238.4034605	 0.1451	+40.4872935	 0.1550	  0.0255	    194	    288	    104	    315	 8.62e-01	 8.71e-01	 9.36e-01	 9.36e-01	 8.93e-01	1N000	AAUU	 3	   0	 60.544	 59.853	 42.076	 42.481	          	      	2M
+22.499	J155335.91+402839.9	238.3996257	+40.4777770	 0.2958	 0.2712	 77.0	Im	17.392	 0.098	16.695	 0.195	12.998	      	 9.537	      	      	      	      	      	      	      	3924.234	 978.833	2393140801351014415	   11.1	 8.99e-01	    5.6	 8.82e-01	    0.6	 9.78e-01	    -0.4	 9.08e-01	 9.11e-01	1	0	 0.000	 0.000	 0.000	 0.000	0000	0	nnnn	  6	 61	  0	 61	  0	 42	  0	 42	   0	238.3996450	 0.3569	+40.4778710	 0.3872	  0.0626	    356	    755	   2152	    828	 8.96e-01	 8.81e-01	 9.78e-01	 9.09e-01	 9.10e-01	2N000	ABUU	 3	   0	 59.671	 59.697	 41.940	 41.623	          	      	2M
+

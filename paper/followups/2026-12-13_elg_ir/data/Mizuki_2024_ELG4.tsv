@@ -1,0 +1,81 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T10:10:17 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T10:10:17	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F167%2F275&-c=214.14846+%2B13.99301&-c.rs=5&-out.all=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+#INFO	-c=214.148460+13.993010,rs=5.	
+#Constraint -out.all=1
+
+#RESOURCE=yCat_51670275
+#Name: J/AJ/167/275
+#Title: Warm debris disk candidates based on IR excess (Mizuki+, 2024)
+#INFO	ivoid=ivo://cds.vizier/j/aj/167/275	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/167/275	    IVOID of underlying data collection
+#INFO	creator=Mizuki T.	    First author or institution
+#INFO	cites=bibcode:2024AJ....167..275M	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/167/275	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/be-57-8k	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-07-02	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	J_AJ_167_275_catalog:
+#Name: J/AJ/167/275/catalog
+#Title: Catalog of 1047 stars with detected mid-infrared excesses based on a systematic analysis of archival data from Gaia eDR3, WISE (W3 and W4), and Spitzer/MIPS 24um (M1)
+#Column	_r	(F1)	Distance from center (214.148+13.993)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	GaiaEDR3	(I19)	Gaia EDR3 source ID (ID_GaiaEDR3)	[ucd=meta.id;meta.main]
+#Column	Name	(a28)	SIMBAD identifier (NAME_SIMBAD)	[ucd=meta.id]
+#Column	RA_ICRS	(F7.3)	Gaia EDR3 right ascension (ICRS) at Ep=2016.0 (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F7.3)	Gaia EDR3 declination (ICRS) at Ep=2016.0 (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F8.3)	Proper motion in RA (PM_RA)	[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F8.3)	Proper motion in Dec (PM_DEC)	[ucd=pos.pm;pos.eq.dec]
+#Column	Dist	(F7.3)	Distance from Gaia parallax (D)	[ucd=pos.distance]
+#Column	Gmag	(F6.3)	Gaia G-band magnitude (Gmag)	[ucd=phot.mag;em.opt]
+#Column	RUWE	(F6.3)	Renormalized Unit Weight Error (RUWE)	[ucd=stat.error]
+#Column	Chi2	(F6.3)	Reduced chi-square of SED fit (CHISQ)	[ucd=stat.fit.param;meta.modelled]
+#Column	Teff	(I5)	Stellar effective temperature (TEFF)	[ucd=phys.temperature.effective]
+#Column	logg	(F4.1)	Stellar surface gravity (LOGG)	[ucd=phys.gravity]
+#Column	L	(F7.3)	Stellar luminosity (L)	[ucd=phys.luminosity]
+#Column	DebrisW3	(I1)	[0/1] Excess flag at WISE W3 (Debris_W3)	[ucd=meta.code]
+#Column	DebrisW4	(I1)	[0/1] Excess flag at WISE W4 (Debris_W4)	[ucd=meta.code]
+#Column	DebrisM1	(I1)	[0/1] Excess flag at WISE M1 (Debris_M1)	[ucd=meta.code]
+#Column	FW3	(F8.3)	? Observed flux at W3 (FLUX_W3) (1)	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	e_FW3	(F6.3)	? Uncertainty in W3 flux (FERR_W3) (1)	[ucd=stat.error]
+#Column	FmodW3	(F8.3)	Model SED flux at W3 (FLUX_MODEL_W3)	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	e_FmodW3	(F6.3)	Uncertainty of model flux at W3 (FERR_MODEL_W3)	[ucd=stat.error]
+#Column	epsilonW3	(F6.3)	? Detection efficiency at W3 (epsilon_W3)	[ucd=stat.fit.param]
+#Column	pbkgW3	(F6.3)	? Background contamination probability at W3 (pbkg_W3)	[ucd=instr.background]
+#Column	pastrW3	(F4.1)	? Probability of astrophysical excess at W3 (pastr_W3)	[ucd=stat.fit.goodness]
+#Column	FW4	(F7.3)	? Observed flux at W4 (FLUX_W4) (1)	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	e_FW4	(F6.3)	? Uncertainty in W4 flux (FERR_W4)	[ucd=stat.error]
+#Column	FmodW4	(F7.3)	Model SED flux at W4 (FLUX_MODEL_W4) (1)	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	e_FmodW4	(F6.3)	Uncertainty of model flux at W4 (FERR_MODEL_W4)	[ucd=stat.error]
+#Column	epsilonW4	(F6.3)	? Detection efficiency at W4 (epsilon_W4) (1)	[ucd=stat.fit.param]
+#Column	pbkgW4	(F6.3)	? Background contamination probability at W4 (pbkg_W4)	[ucd=instr.background]
+#Column	pastrW4	(F4.1)	? Probability of astrophysical excess at W4 (pastr_W4)	[ucd=stat.fit.goodness]
+#Column	FM1	(F6.3)	? Observed flux at M1 (FLUX_M1) (1)	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	e_FM1	(F6.3)	? Uncertainty in M1 flux (FERR_M1) (1)	[ucd=stat.error]
+#Column	FmodM1	(F7.3)	Model SED flux at M1 (FLUX_MODEL_M1)	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	e_FmodM1	(F6.3)	Uncertainty of model flux at M1 (FERR_MODEL_M1)	[ucd=stat.error]
+#Column	epsilonM1	(F6.3)	? Detection efficiency at M1 (epsilon_M1) (1)	[ucd=stat.fit.param]
+#Column	pbkgM1	(F6.3)	? Background contamination probability at M1 (pbkg_M1)	[ucd=instr.background]
+#Column	pastrM1	(F4.1)	? Probability of astrophysical excess at M1 (pastr_M1)	[ucd=stat.fit.goodness]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA.icrs	(F8.4)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F8.4)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]
+_r	recno	GaiaEDR3	Name	RA_ICRS	DE_ICRS	pmRA	pmDE	Dist	Gmag	RUWE	Chi2	Teff	logg	L	DebrisW3	DebrisW4	DebrisM1	FW3	e_FW3	FmodW3	e_FmodW3	epsilonW3	pbkgW3	pastrW3	FW4	e_FW4	FmodW4	e_FmodW4	epsilonW4	pbkgW4	pastrW4	FM1	e_FM1	FmodM1	e_FmodM1	epsilonM1	pbkgM1	pastrM1	Simbad	_RA.icrs	_DE.icrs
+arcsec	 	 	 	deg	deg	mas/yr	mas/yr	pc	mag	 	 	K	[cm/s2]	Lsun	 	 	 	mJy	mJy	mJy	mJy	 	 	 	mJy	mJy	mJy	mJy	 	 	 	mJy	mJy	mJy	mJy	 	 	 	 	deg	deg
+-	--------	-------------------	----------------------------	-------	-------	--------	--------	-------	------	------	------	-----	----	-------	-	-	-	--------	------	--------	------	------	------	----	-------	------	-------	------	------	------	----	------	------	-------	------	------	------	----	------	--------	--------
+2	     622	1227155036451758208	                            	214.148	+13.993	  36.079	 -27.683	105.512	13.403	 0.993	 2.393	 3800	 4.0	  0.070	1	0	0	   8.454	 0.187	   3.004	 0.124	 1.000	 0.000	 1.0	 19.366	 1.088	  0.889	 0.047	      	      	    	      	      	  0.759	 0.041	      	      	    	Simbad	214.1478	+13.9931
+

@@ -1,9 +1,9 @@
-# Companion Research Manuscripts (`ELG-1` through `ELG-53`)
+# Companion Research Manuscripts (`ELG-1` through `ELG-54`)
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Last Updated:** December 14, 2026 *(Papers I–XI carry dated 2026-12-13 Audit/Erratum notes; Papers XII–XIV added for `ELG-51`, `ELG-52`, & `ELG-53`)*  
+**Last Updated:** December 14, 2026 *(Papers I–XI carry dated 2026-12-13 Audit/Erratum notes; Papers XII–XV added for `ELG-51`, `ELG-52`, `ELG-53`, & `ELG-54`)*  
 
-This directory contains fourteen self-contained thematic research manuscripts (each provided in both Markdown `.md` and LaTeX `.tex` formats) together with all 40 offline-regenerated verification plates (covering 53 discoveries/refutations, including the batched `ELG-25 & ELG-26`, `ELG-30 & ELG-31`, `ELG-34 & ELG-35`, `ELG-39`–`ELG-45`, `ELG-46`–`ELG-50`, and `ELG-52` collections) under [`figures/`](figures/).
+This directory contains fifteen self-contained thematic research manuscripts (each provided in both Markdown `.md` and LaTeX `.tex` formats) together with all 41 offline-regenerated verification plates (covering 54 discoveries/refutations, including the batched `ELG-25 & ELG-26`, `ELG-30 & ELG-31`, `ELG-34 & ELG-35`, `ELG-39`–`ELG-45`, `ELG-46`–`ELG-50`, and `ELG-52` collections) under [`figures/`](figures/).
 
 | Paper | Files | Scope & Designations | Core Theme |
 |---|---|---|---|
@@ -21,6 +21,7 @@ This directory contains fourteen self-contained thematic research manuscripts (e
 | **Paper XII** | [`paper12_elg51_wds01155_3plus1_quadruple.md`](paper12_elg51_wds01155_3plus1_quadruple.md) · [`paper12_elg51_wds01155_3plus1_quadruple.tex`](paper12_elg51_wds01155_3plus1_quadruple.tex) | **`ELG-51`** (standalone) | Upgrading `WDS 01155-4734` (`4932280626718920704` + `4932280557999444224`, `29.43" = 4,749 AU`) into a 6D-bound `3+1` hierarchical quadruple: 1 of 51 `strict_sample = True` Gaia DR4 triples doubly confirmed by `OrbitalAlternativeMultiple` + `SB1SB1` (`i_mut = 2.61°`, `180°` node flip broken spectroscopically, `a_0/a_1 = 0.935 & 0.939`), `42.5×` DR3→DR4 parallax snap (`5.79σ → 1.11σ`), `ΔRV = 0.11 ± 0.97 km/s`, `1 in 317M` 5D field odds (`0/50k` cones), `Y_MA01 = 1.008`, 2,000-orbit true-phase symplectic N-body stable |
 | **Paper XIII** | [`paper13_elg52_dr4_bh_impostors.md`](paper13_elg52_dr4_bh_impostors.md) · [`paper13_elg52_dr4_bh_impostors.tex`](paper13_elg52_dr4_bh_impostors.tex) | **`ELG-52`** (standalone, `N = 2` + `126`-row audit) | Refutation of unrefuted Gaia DR4 `conf=2` BH `Gaia-BHOI-085` (`FY Car` / `IRAS 10486-6216` / `AKARI 0.82"`, `prob_rv=97.6%`, `L_tot=2,645 L_☉`, `L_IR/L_*=1.04`) via parallax-independent RVS (`M_2,RV=1.59 [1.20,2.07] M_☉`, `P>3=0.63%`), conjunction-locked visit-grouped RVb dimming (`u_min=258.8°`, `p=2.21e-6`), and `+0.202 mas/+1.14 AU` VIM/bias excess explaining An+26 `K_RV/K_pred=0.62`; plus face-on dusty post-AGB candidate `Gaia-BHOI-072` (`IRAS 17339-2821` / `AKARI 0.96"`, `i=23.5°` null RVb `p=0.623`, borderline `M_2,astro=3.03 M_☉` awaiting RVs) and complete `126`-row audit |
 | **Paper XIV** | [`paper14_elg53_tic367881745b_wide_triple.md`](paper14_elg53_tic367881745b_wide_triple.md) · [`paper14_elg53_tic367881745b_wide_triple.tex`](paper14_elg53_tic367881745b_wide_triple.tex) | **`ELG-53`** (standalone, wide tertiary to known host) | Uncataloged `18,575 AU` (`0.090 pc`) 5D comoving wide tertiary candidate `TIC 367881745 B` (`4299153381592403712`) to the known Gaia DR4 `~2.2–2.4 M_☉` dark-companion giant `TIC 367881745`: `114.6×` DR3→DR4 PM snap (`ΔPM = 0.0092 mas/yr`), non-post-hoc `×82` trials `P = 1.94–6.64×10⁻⁴`, clean PS1 DR2 PSF CMD (disclosing `5.58″` neighbor `4299153381592404352`), true joint linear-prior orbit refinement (`P = 1,880 d`, `γ = +40.2 ± 0.8 km/s`, `a_0/a_1 = 0.999` on `75` AL), raw `GALEX NUV > 21.40 AB`, `ONe WD+K`/`DWD` survival vs low-kick NS/BH (`< 1.5–2.5 km/s` for `a_init = 3–12 kAU`) |
+| **Paper XV** | [`paper15_elg54_wd_gaseous_debris_disk.md`](paper15_elg54_wd_gaseous_debris_disk.md) · [`paper15_elg54_wd_gaseous_debris_disk.tex`](paper15_elg54_wd_gaseous_debris_disk.tex) | **`ELG-54`** (standalone, gaseous debris disk on known DA host) | Discovery of an uncataloged `17.51σ` eccentric, optically thick `Ca II 8500/8544/8664 Å` gaseous planetary-debris disk (`0.736:1.000:0.856`) around hot `21,029 K` DA white dwarf `WDJ095721.07+424124.64` (`Gaia DR3 807939359048085888`, `d = 555 pc`) across two raw DESI DR1 nights (`15.08σ` N1, `9.48σ` N2, `Δt = 11.96 d`, stationary `Δv = +15 km/s`), with adjacent & `25` petal-8 `SKY` nulls, `7.57 yr` quiet ZTF, eccentric profile (`+130 / -190 km/s`, `e_est ~ 0.19`, `2027–2028` precession test), tentative B-band `Fe II 5170 / Mg I 5169 Å` blend (`+4.59σ`), and explicit `7.06″` WISE blending disclosure (`fracflux_w1 = 10.87`) |
 
 ## Compiling LaTeX Sources
 
@@ -42,6 +43,7 @@ pdflatex paper11_elg46_to_50_roman_pid1020_extragalactic.tex
 pdflatex paper12_elg51_wds01155_3plus1_quadruple.tex
 pdflatex paper13_elg52_dr4_bh_impostors.tex
 pdflatex paper14_elg53_tic367881745b_wide_triple.tex
+pdflatex paper15_elg54_wd_gaseous_debris_disk.tex
 ```
 
-All underlying tables, frozen public-archive JSON/CSV bundles, and standalone verification scripts reside in the corresponding top-level `ELG-1` through `ELG-53` folders of this repository.
+All underlying tables, frozen public-archive JSON/CSV bundles, and standalone verification scripts reside in the corresponding top-level `ELG-1` through `ELG-54` folders of this repository.

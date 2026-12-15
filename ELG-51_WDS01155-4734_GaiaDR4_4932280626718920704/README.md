@@ -1,9 +1,11 @@
 # ELG-51 (`WDS 01155-4734` / `TYC 8036-482-1` / `Gaia DR4 4932280626718920704` + `4932280557999444224`)
 
-**6D-Bound `3+1` Hierarchical Quadruple Upgrading `WDS 01155-4734` (`29.43″ = 4,749 AU`) With a Doubly-Confirmed (`OrbitalAlternativeMultiple` + `SB1SB1`) Coplanar (`i_mut = 2.61°`) Inner Triple**
+**Strong `3+1` Hierarchical Quadruple Candidate Upgrading `WDS 01155-4734` (`29.43″ = 4,749 AU`) With a Doubly-Confirmed (`OrbitalAlternativeMultiple` + `SB1SB1`) Coplanar (`i_mut = 2.53°–2.61°`) Inner Triple**
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Date:** December 13, 2026  
+**Date:** December 13, 2026 (Updated December 15, 2026)  
+
+> **2026-12-15 Audit Sync (SkyDex PR `#1643`, `@tjayasinghe`):** Independent raw-epoch refits (`106` Gaia transits + `48` RVs) confirm both `+180°` node flips (`χ² = 44.24` vs `872.81` best opposite flip) and `i_mut = 2.53°` (`1.89°–3.12°` across `53` group deletions). Star B is qualified from `"6D-bound"` to a **strong physical companion candidate** (catalog `ΔRV` error `±0.966 km/s` exceeds the `±0.81 km/s` zero-depth escape window and inverse-parallax depth `d_B − d_A = -0.331 ± 0.298 pc` exceeds the `[-0.074, +0.090] pc` negative-energy window), and at nominal DR4 inputs any bound wide orbit for Star B must be tilted **`≥ 19.4°–21.2°` (`18.9°–21.0°` from epoch refit)** relative to the flat inner triple.
 
 ---
 

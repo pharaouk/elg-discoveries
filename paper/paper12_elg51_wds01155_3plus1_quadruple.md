@@ -2,7 +2,9 @@
 
 **Author:** Farouk Elghamry  
 **Affiliation:** Independent Researcher (`https://github.com/pharaouk/elg-discoveries`)  
-**Date:** December 13, 2026
+**Date:** December 13, 2026 (Revised December 15, 2026)
+
+> **2026-12-15 Audit Addendum (SkyDex PR `#1643`, `@tjayasinghe`):** Independent raw-epoch refits (`106` Gaia astrometric transits + `48` RVs) confirm both `+180°` node flips (`χ² = 44.24` vs `872.81` best opposite flip) and inner prograde coplanarity `i_mut = 2.53°` (`1.89°–3.12°` across `53` group deletions). Star B is qualified from `"6D-bound"` to a **strong physical companion candidate** (catalog `ΔRV` error `±0.966 km/s` exceeds the `±0.81 km/s` zero-depth escape window and inverse-parallax depth `d_B − d_A = -0.331 ± 0.298 pc` exceeds the `[-0.074, +0.090] pc` bound window), and at nominal DR4 inputs any bound wide orbit for Star B must be tilted **`≥ 19.4°–21.2°` (`18.9°–21.0°` from epoch refits)** relative to the flat inner triple.
 
 ---
 

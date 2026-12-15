@@ -9,6 +9,8 @@
 ---
 
 > **2026-12-14 Audit Addendum (Paper VIII, credit `@isbeorn` Issue #1):** Alongside `@WoshuaJolk` PR #973 (`1 in 1,454` on BH7 / `1 in 149` across 25 clean BHs within `12k AU`), `@isbeorn` Issue #1 independently computes continuous 2D look-elsewhere odds of **`1 in 948` (`3.07 sigma`)** across the `26` `CL = 1` BHs (`1 in 196` across all `126` BH rows), and free-`a_init` natal-kick bounds `< 3.62 / 4.91 km/s` (`90/95%` CL), agreeing closely with our updated `< 3.57-5.15 / < 4.92-7.64 km/s` range.
+>
+> **2026-12-15 Audit Addendum (SkyDex PRs `#1631` & `#1633`, `@tjayasinghe`):** (1) Replaced the `|ΔRV| ≤ 3 km/s` confirmation criterion (a true `3 km/s` offset at `11,981 AU` requires `> 60.77 M_☉`) with the exact nominal negative-energy budget **`|ΔRV| ≤ 1.052 km/s`** at `r = s` (`16.07 M_☉`, `v_t = 1.128 km/s`, vanishing at `r/s = 1.87`), requiring multi-epoch `Gaia-BH7` RVs past `K_1 = 39.25 km/s` and combined `σ(ΔRV) < 0.54 km/s`; (2) `70` raw Gaia DR4 epoch RVS spectra of `Gaia-BH7` (`44` visit groups) yield no secure systemic `γ` (`p = 0.218`, rising to `0.740` on `56` non-deblended transits); and (3) instantaneous symmetric mass loss (`ΔM = 2.985 M_☉` from `a_before = 5.857 AU`) reproduces `e_in = 0.194` with `0.616 km/s` Blaauw recoil retaining `70.2%` of circular `11,981 AU` tertiaries (hard net inner-binary recoil cutoffs `2.73 km/s` at `11,981 AU` and `5.46 km/s` at `3,000 AU`).
 
 ## Abstract
 

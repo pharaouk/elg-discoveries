@@ -1,9 +1,11 @@
 # ELG-52 (`Gaia-BHOI-085` = `FY Car` / `IRAS 10486-6216` & `Gaia-BHOI-072` = `IRAS 17339-2821`)
 
-**Refutation of Unrefuted Gaia DR4 Black-Hole Candidate `Gaia-BHOI-085` (`FY Car`) via Parallax-Independent RVS + Conjunction RVb Obscuration, Face-On Dusty Post-AGB Impostor Candidate `Gaia-BHOI-072` (`IRAS 17339-2821`), and Complete `126`-Row Post-AGB Forensic Audit of `gaiadr4.bh_two_body_orbit`**
+**Refutation of Unrefuted Gaia DR4 Black-Hole Candidate `Gaia-BHOI-085` (`FY Car`) via Parallax-Independent RVS + Conjunction RVb Obscuration, Reclassification of `Gaia-BHOI-072` (`IRAS 17339-2821` = Chandra `CX187`) as a Hard-X-Ray Symbiotic / SyXB Candidate, and Complete `126`-Row Forensic Audit of `gaiadr4.bh_two_body_orbit`**
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Date:** December 13, 2026  
+**Date:** December 13, 2026 (Updated December 15, 2026)  
+
+> **2026-12-15 Audit Sync (SkyDex PRs `#1621` `@SinatrasC` & `#1645` `@tjayasinghe`; live-verified via CfA VizieR):** (1) `Gaia-BHOI-085` (`FY Car`) refutation holds cleanly (`0` X-ray detections across CSC 2.0/4XMM/2SXPS/eRASS1; dust noted in `Lloyd Evans 1985`); independent ASAS-SN V confirms minimum light near conjunction (`260.5°` vs Gaia `258.8°`), while along-scan simple inverse-flux VIM shifts `a_0` only `0.537 → 0.522 mas` (leaving moving scattering/asymmetric obscuration/chromatic bias open for the `+0.202 mas` excess); (2) `Gaia-BHOI-072` (`IRAS 17339-2821`) matches the hard Chandra X-ray source **`2CXO J173707.2-282323` = `CX187`** at `0.43″` (`Wevers+2016` `L = 2,110.5`, `77.7%` `2–7 keV`, `HR_hs = +0.999`, `L_X,obs = 0.85–1.16 × 10³² erg/s`, no other Gaia star `< 2.85″`) atop a raw-DR4-verified `1,466.4 d` orbit (`Δχ² = 7,750`), elevating it from a benign post-AGB impostor to a **hard-X-ray symbiotic / SyXB candidate**; and (3) multi-survey photometry (`Gaia + ASAS-SN + ZTF`) establishes a predictive **`78.43 d`** pulsation waveform (`78–81%` variance, `74.2%` Gaia→ZTF transfer, superseding the Gaia-only `30.26 d` peak), with 10-epoch RV `K` (`7.2–16.6 km/s`) remaining model-dependent.
 
 ---
 

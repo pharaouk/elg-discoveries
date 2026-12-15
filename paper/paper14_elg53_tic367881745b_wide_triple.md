@@ -1,8 +1,10 @@
 # Paper XIV — `ELG-53` (`TIC 367881745 B` / `Gaia DR4 4299153381592403712`): An Uncataloged `18,575 AU` Wide Hierarchical Tertiary Candidate Around a `~2.2–2.4 M_☉` Gaia DR4 Dark-Companion Red Giant
 
 **Author:** Farouk Elghamry (`@pharaouk`)  
-**Date:** December 14, 2026  
+**Date:** December 14, 2026 (Revised December 15, 2026)  
 **Code & Data Availability:** [`ELG-53_TIC367881745B_GaiaDR4_4299153381592403712/`](../ELG-53_TIC367881745B_GaiaDR4_4299153381592403712/) (`python3 -I verify_elg53.py`)
+
+> **2026-12-15 Audit Addendum (SkyDex PRs `#1637` & `#1639`, `@tjayasinghe`):** (1) Independently verified DR3→DR4 PM snap (`0.00922 mas/yr`, correlated `χ² = 0.087`), `51 / 7,077` field density, PS1 colors, and giant `γ = +39.57 km/s` (`+40.38` clean); (2) DataLink releases `24` epoch RVS spectra (`22` clean) for Comp B (`all_source_rvs` invalid; visit sign tests `p = 0.188–0.250`, foreground `5.58″` neighbor peaks at `+34 km/s`), requiring repeated spatially resolved ground spectra within the nominal **`|ΔRV| ≤ 0.654 km/s`** binding budget; (3) `run_kick_mc` constrains **inner-binary center-of-mass recoil `w`** (`< 0.68 / 1.04 / 1.57 / 2.29 km/s`), mapping for zero mass loss via `w = (2.29/3.54) v_kick` to **remnant-only natal kick `v_kick < 1.04 / 1.61 / 2.42 / 3.53 km/s`** (symmetric `0.805 M_☉` ejection gives `2.14 km/s` Blaauw recoil requiring pre-event `a < 5,590 AU`); and (4) Gaia RVS moving-line search (`p = 0.479`) yields only `6.9%` (`8.1%` clean) known-orbit recovery for a `1.5%` G-band `5,000 K` K dwarf, confirming `ONe WD + K` remains viable pending multi-epoch high-S/N ground spectroscopy.
 
 ---
 

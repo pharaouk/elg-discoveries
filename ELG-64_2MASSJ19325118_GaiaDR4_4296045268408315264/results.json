@@ -331,5 +331,124 @@
       "alerce_ztf": 0,
       "skydex": 0
     }
+  },
+  "raw_epoch_astrometry_verification": {
+    "n_transits_total": 79,
+    "n_agis_al_ccds": 624,
+    "n_in_eclipse_agis_ccds": 139,
+    "n_early_sep21_unused_ccds": 19,
+    "n_post_eclipse_agis_ccds": 485,
+    "n_multipeak_transits": 0,
+    "n_blended_transits": 0,
+    "fit_5param": {
+      "plx_mas": 0.3173,
+      "plx_err_mas": 0.0246,
+      "pmra_mas_yr": -0.9787,
+      "pmra_err_mas_yr": 0.0129,
+      "pmdec_mas_yr": -3.1558,
+      "pmdec_err_mas_yr": 0.0106,
+      "chi2": 736.33,
+      "dof": 619,
+      "rchi2": 1.1896
+    },
+    "in_eclipse_from_post_orbit": {
+      "wmean_al_mas": -0.0114,
+      "werr_al_mas": 0.036,
+      "z_score": -0.32,
+      "rchi2": 1.027,
+      "sep21_unused_wmean_mas": -0.1168,
+      "sep21_unused_werr_mas": 0.1113,
+      "sep21_unused_rchi2": 1.0
+    },
+    "vim_photocenter_null": {
+      "wielen_d_ra_mas": -0.2013,
+      "wielen_d_ra_err_mas": 0.1166,
+      "wielen_d_dec_mas": -0.1233,
+      "wielen_d_dec_err_mas": 0.1109,
+      "wielen_delta_chi2_2dof": 3.64,
+      "wielen_p_value": 0.1617,
+      "wielen_3sig_d_ul_mas": 0.401,
+      "wielen_3sig_peak_shift_ul_mas": 0.824,
+      "blocked_frac_delta_chi2_2dof": 2.74,
+      "blocked_frac_p_value": 0.2545
+    },
+    "ipd_error_al_2psi_eclipse_proof": {
+      "all_ccds": {
+        "n_ccds": 624,
+        "mean_mas": 0.3218,
+        "amp_2psi_mas": 0.0503,
+        "frac_2psi_pct": 15.6,
+        "phase_deg": 151.9
+      },
+      "post_eclipse_only": {
+        "n_ccds": 485,
+        "mean_mas": 0.2959,
+        "amp_2psi_mas": 0.0043,
+        "frac_2psi_pct": 1.5,
+        "phase_deg": 60.2
+      },
+      "in_eclipse_only": {
+        "n_ccds": 139,
+        "mean_mas": 0.3972,
+        "amp_2psi_mas": 0.1218,
+        "frac_2psi_pct": 30.7,
+        "phase_deg": 144.6
+      }
+    },
+    "acceleration_7param": {
+      "a_ra_mas_yr2": 0.0145,
+      "a_ra_err_mas_yr2": 0.0201,
+      "a_dec_mas_yr2": -0.0063,
+      "a_dec_err_mas_yr2": 0.017,
+      "delta_chi2_2dof": 0.81,
+      "p_value": 0.667
+    },
+    "keplerian_eclipse_phased_circular_limits": [
+      {
+        "P_yr": 11.08,
+        "a1_obs_mas": 0.052,
+        "sig_a1_max_mas": 0.079,
+        "delta_chi2": 0.59,
+        "a1_3sig_ul_mas": 0.288,
+        "m2_3sig_ul_msun": 0.22,
+        "m2_3sig_noise_only_msun": 0.17
+      },
+      {
+        "P_yr": 15.0,
+        "a1_obs_mas": 0.094,
+        "sig_a1_max_mas": 0.155,
+        "delta_chi2": 0.52,
+        "a1_3sig_ul_mas": 0.559,
+        "m2_3sig_ul_msun": 0.36,
+        "m2_3sig_noise_only_msun": 0.29
+      },
+      {
+        "P_yr": 20.0,
+        "a1_obs_mas": 0.192,
+        "sig_a1_max_mas": 0.326,
+        "delta_chi2": 0.49,
+        "a1_3sig_ul_mas": 1.171,
+        "m2_3sig_ul_msun": 0.71,
+        "m2_3sig_noise_only_msun": 0.57
+      },
+      {
+        "P_yr": 30.0,
+        "a1_obs_mas": 0.584,
+        "sig_a1_max_mas": 1.014,
+        "delta_chi2": 0.48,
+        "a1_3sig_ul_mas": 3.626,
+        "m2_3sig_ul_msun": 2.55,
+        "m2_3sig_noise_only_msun": 1.89
+      },
+      {
+        "P_yr": 50.0,
+        "a1_obs_mas": 2.569,
+        "sig_a1_max_mas": 4.502,
+        "delta_chi2": 0.47,
+        "a1_3sig_ul_mas": 16.077,
+        "m2_3sig_ul_msun": 35.91,
+        "m2_3sig_noise_only_msun": 22.29
+      }
+    ]
   }
 }

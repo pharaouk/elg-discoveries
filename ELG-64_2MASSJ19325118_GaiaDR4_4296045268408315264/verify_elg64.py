@@ -177,26 +177,36 @@ def verify_epoch_astrometry(bundle, m_star, d_gsp_pc):
     sep21_rchi2 = float(np.sum(w_s * (r_s ** 2)) / int(np.sum(sep21_m)))
 
     # 3. Exact 7-parameter VIM (photocenter shift during 67.3% blackout) tests
+    rchi2_5 = chi2_5 / dof_5
+    scale_rchi2 = math.sqrt(max(1.0, rchi2_5))
     f_vim = np.where(ecl_m, (10.0 ** (0.4 * np.clip(dg_c, 0.0, 5.0)) - 1.0), 0.0)
     X_vim = np.column_stack([X5, f_vim * np.sin(psi), f_vim * np.cos(psi)])
-    bv, ev, _, chi2_v, _, _ = fit_al_wls(X_vim, y_al, sig_eff)
+    bv, ev, _, chi2_v, _, cov_v = fit_al_wls(X_vim, y_al, sig_eff)
     dchi2_vim = chi2_5 - chi2_v
-    vim_3sig_d = math.sqrt(11.83) * max(float(ev[5]), float(ev[6]))
+    vim_diag_3sig = math.sqrt(11.83) * max(float(ev[5]), float(ev[6]))
+    C2 = cov_v[5:7, 5:7]
+    vim_eig_3sig = math.sqrt(11.83 * float(np.linalg.eigvalsh(C2)[-1]))
+    th = np.linspace(0.0, 2.0 * math.pi, 720, endpoint=False)
+    ct, st = np.cos(th), np.sin(th)
+    qvar = C2[0, 0] * ct * ct + 2.0 * C2[0, 1] * ct * st + C2[1, 1] * st * st
+    vim_full_2d_3sig = float(np.max(bv[5] * ct + bv[6] * st + np.sqrt(11.83 * qvar)))
+    vim_full_2d_3sig_sc = float(np.max(bv[5] * ct + bv[6] * st + np.sqrt(11.83 * rchi2_5 * qvar)))
 
     f_blk = np.where(ecl_m, (1.0 - 10.0 ** (-0.4 * np.clip(dg_c, 0.0, 5.0))), 0.0)
     X_blk = np.column_stack([X5, f_blk * np.sin(psi), f_blk * np.cos(psi)])
     bb, eb, _, chi2_b, _, _ = fit_al_wls(X_blk, y_al, sig_eff)
     dchi2_blk = chi2_5 - chi2_b
 
-    # 4. Solve ipd_gof_harmonic_amplitude: ipd_error_al 2*psi scan-angle harmonic (post vs in-eclipse)
-    def ipd_2psi(mask):
-        ok = mask & np.isfinite(ipd_al)
+    # 4. Solve ipd_gof_harmonic_amplitude: ipd_error_al 2*psi harmonic + exact F^(1/2) Poisson collapse
+    ipd_norm = ipd_al * (10.0 ** (-0.2 * np.clip(dg_c, 0.0, 5.0)))
+    def ipd_2psi(vals, mask):
+        ok = mask & np.isfinite(vals)
         A = np.column_stack([np.ones(int(np.sum(ok))), np.cos(2.0 * psi[ok]), np.sin(2.0 * psi[ok])])
-        b = np.linalg.lstsq(A, ipd_al[ok], rcond=None)[0]
+        b = np.linalg.lstsq(A, vals[ok], rcond=None)[0]
         amp = math.hypot(float(b[1]), float(b[2]))
         ph = (0.5 * math.degrees(math.atan2(float(b[2]), float(b[1])))) % 180.0
         return {"n_ccds": int(np.sum(ok)), "mean_mas": round(float(b[0]), 4),
-                "amp_2psi_mas": round(amp, 4), "frac_2psi_pct": round(100.0 * amp / float(b[0]), 1),
+                "amp_2psi_mas": round(amp, 4), "frac_2psi_pct": round(100.0 * amp / float(b[0]), 2),
                 "phase_deg": round(ph, 1)}
 
     # 5. Exact 7-parameter astrometric acceleration
@@ -204,7 +214,8 @@ def verify_epoch_astrometry(bundle, m_star, d_gsp_pc):
     b7, e7, _, chi2_7, _, _ = fit_al_wls(X7, y_al, sig_eff)
     dchi2_acc = chi2_5 - chi2_7
 
-    # 6. Exact eclipse-phased edge-on circular Keplerian orbital fit: x_sky(t) = a_1 * sin(2*pi*(t - t_ecl)/P)
+    # 6. Exact eclipse-phased edge-on Keplerian orbital fits (circular formal, circular rchi2-scaled,
+    #    73-d gap t_ecl sensitivity, and eccentric apastron e=0.3 / 0.5 sensitivity)
     t_ecl_yr = 2010.0 + 1844.4 / 365.25  # midpoint of 73-d scan gap (~2015.050)
     t_yr_c = 2010.0 + t_d / 365.25
     d_kpc = d_gsp_pc / 1000.0
@@ -221,7 +232,7 @@ def verify_epoch_astrometry(bundle, m_star, d_gsp_pc):
         return 0.5 * (lo + hi)
 
     kep_limits = []
-    for P_yr in (11.08, 15.0, 20.0, 30.0, 50.0):
+    for P_yr in (11.09, 15.0, 20.0, 30.0, 50.0):
         n = 2.0 * math.pi / P_yr
         u = np.sin(n * (t_yr_c - t_ecl_yr))
         Xk = np.column_stack([X5, u * np.sin(psi), u * np.cos(psi)])
@@ -230,16 +241,33 @@ def verify_epoch_astrometry(bundle, m_star, d_gsp_pc):
         a1_obs = math.hypot(float(bk[5]), float(bk[6]))
         evals = np.linalg.eigvalsh(covk[5:7, 5:7])
         sig_max = math.sqrt(float(evals[-1]))
-        a1_ul_3sig = a1_obs + 3.0 * sig_max
-        m2_3sig = solve_m2_msun(a1_ul_3sig, P_yr)
+        a1_ul_formal = a1_obs + 3.0 * sig_max
+        a1_ul_scaled = a1_obs + 3.0 * sig_max * scale_rchi2
+        m2_3sig_formal = solve_m2_msun(a1_ul_formal, P_yr)
+        m2_3sig_scaled = solve_m2_msun(a1_ul_scaled, P_yr)
         m2_3sig_noise = solve_m2_msun(3.0 * sig_max, P_yr)
+        # Eccentric apastron eclipse (M = pi at t_ecl -> x_sky = a_1 * sqrt(1 - e^2) * sin(E))
+        ecc_m2 = {}
+        for ecc in (0.3, 0.5):
+            M_arr = math.pi + n * (t_yr_c - t_ecl_yr)
+            E_arr = M_arr.copy()
+            for _ in range(15):
+                E_arr = E_arr - (E_arr - ecc * np.sin(E_arr) - M_arr) / (1.0 - ecc * np.cos(E_arr))
+            ue = math.sqrt(1.0 - ecc * ecc) * np.sin(E_arr)
+            be, _, _, _, _, ce = fit_al_wls(np.column_stack([X5, ue * np.sin(psi), ue * np.cos(psi)]), y_al, sig_eff)
+            sme = math.sqrt(float(np.linalg.eigvalsh(ce[5:7, 5:7])[-1]))
+            ecc_m2[f"e{int(ecc*10)}"] = round(solve_m2_msun(math.hypot(float(be[5]), float(be[6])) + 3.0 * sme * scale_rchi2, P_yr), 2)
         kep_limits.append({
             "P_yr": P_yr,
             "a1_obs_mas": round(a1_obs, 3), "sig_a1_max_mas": round(sig_max, 3),
             "delta_chi2": round(dchi2_k, 2),
-            "a1_3sig_ul_mas": round(a1_ul_3sig, 3),
-            "m2_3sig_ul_msun": round(m2_3sig, 2),
+            "a1_3sig_ul_formal_mas": round(a1_ul_formal, 3),
+            "a1_3sig_ul_rchi2_scaled_mas": round(a1_ul_scaled, 3),
+            "m2_3sig_ul_formal_msun": round(m2_3sig_formal, 2),
+            "m2_3sig_ul_rchi2_scaled_msun": round(m2_3sig_scaled, 2),
             "m2_3sig_noise_only_msun": round(m2_3sig_noise, 2),
+            "m2_3sig_apastron_e0p3_msun": ecc_m2["e3"],
+            "m2_3sig_apastron_e0p5_msun": ecc_m2["e5"],
         })
 
     return {
@@ -254,7 +282,7 @@ def verify_epoch_astrometry(bundle, m_star, d_gsp_pc):
             "plx_mas": round(float(b5[2]), 4), "plx_err_mas": round(float(e5[2]), 4),
             "pmra_mas_yr": round(float(b5[3]), 4), "pmra_err_mas_yr": round(float(e5[3]), 4),
             "pmdec_mas_yr": round(float(b5[4]), 4), "pmdec_err_mas_yr": round(float(e5[4]), 4),
-            "chi2": round(chi2_5, 2), "dof": dof_5, "rchi2": round(chi2_5 / dof_5, 4),
+            "chi2": round(chi2_5, 2), "dof": dof_5, "rchi2": round(rchi2_5, 4),
         },
         "in_eclipse_from_post_orbit": {
             "wmean_al_mas": round(ecl_wmean, 4), "werr_al_mas": round(ecl_werr, 4),
@@ -266,15 +294,20 @@ def verify_epoch_astrometry(bundle, m_star, d_gsp_pc):
             "wielen_d_ra_mas": round(float(bv[5]), 4), "wielen_d_ra_err_mas": round(float(ev[5]), 4),
             "wielen_d_dec_mas": round(float(bv[6]), 4), "wielen_d_dec_err_mas": round(float(ev[6]), 4),
             "wielen_delta_chi2_2dof": round(dchi2_vim, 2), "wielen_p_value": round(math.exp(-0.5 * max(0.0, dchi2_vim)), 4),
-            "wielen_3sig_d_ul_mas": round(vim_3sig_d, 3),
-            "wielen_3sig_peak_shift_ul_mas": round(2.056 * vim_3sig_d, 3),
+            "wielen_3sig_diag_noise_ul_mas": round(vim_diag_3sig, 3),
+            "wielen_3sig_eig_noise_ul_mas": round(vim_eig_3sig, 3),
+            "wielen_3sig_full_2d_outer_ul_mas": round(vim_full_2d_3sig, 3),
+            "wielen_3sig_full_2d_outer_rchi2_scaled_ul_mas": round(vim_full_2d_3sig_sc, 3),
             "blocked_frac_delta_chi2_2dof": round(dchi2_blk, 2),
             "blocked_frac_p_value": round(math.exp(-0.5 * max(0.0, dchi2_blk)), 4),
         },
         "ipd_error_al_2psi_eclipse_proof": {
-            "all_ccds": ipd_2psi(np.ones_like(ecl_m)),
-            "post_eclipse_only": ipd_2psi(post_m),
-            "in_eclipse_only": ipd_2psi(ecl_m),
+            "all_ccds": ipd_2psi(ipd_al, np.ones_like(ecl_m)),
+            "post_eclipse_only": ipd_2psi(ipd_al, post_m),
+            "in_eclipse_only": ipd_2psi(ipd_al, ecl_m),
+            "poisson_scaled_all_ccds": ipd_2psi(ipd_norm, np.ones_like(ecl_m)),
+            "poisson_scaled_post_only": ipd_2psi(ipd_norm, post_m),
+            "poisson_scaled_in_eclipse_only": ipd_2psi(ipd_norm, ecl_m),
         },
         "acceleration_7param": {
             "a_ra_mas_yr2": round(float(b7[5]), 4), "a_ra_err_mas_yr2": round(float(e7[5]), 4),
@@ -835,8 +868,8 @@ def make_plate_and_cutout(bundle, res, out_fig, out_cut, raw_cutout_jpg=None):
     ax.text(0.03, 0.04,
             "Host: 1.40 M☉, 1.94 R☉, 2.41 Gyr F5V (z=−251 pc, A_V(S&F)=0.98)\n"
             "EW(Hα)=+0.38±0.23 nm · 0 H&R23 clusters · RUWE=1.066 · 0/79 blended\n"
-            "Raw 624 AL CCDs: VIM null (−0.011±0.036 mas, rχ²=1.03); M₂ < 0.22–0.71 M☉ (11–20 yr)",
-            transform=ax.transAxes, fontsize=7.6, bbox=dict(boxstyle="round,pad=0.28", fc="#F7F9FC", ec="#B0BEC5"))
+            "Raw 624 AL CCDs: VIM null (−0.011±0.036 mas); σ_IPD×F¹/² 2ψ=1.06%; M₂<0.23–0.78 M☉",
+            transform=ax.transAxes, fontsize=7.2, bbox=dict(boxstyle="round,pad=0.26", fc="#F7F9FC", ec="#B0BEC5"))
     ax.legend(loc="upper right", frameon=True, framealpha=0.92, fontsize=7.6)
 
     plt.tight_layout(rect=[0, 0, 1, 0.96])
@@ -878,8 +911,9 @@ def main():
     sc0, sc3 = ph["keplerian_scenarios"][0], ph["keplerian_scenarios"][3]
     ea = res["raw_epoch_astrometry_verification"]
     print(f"  Occulter physics: v_perp_min >= {ph['v_perp_sharp_edge_min_kms']} km/s | P=11.08-50 yr -> D_occ >= {sc3['low_mass_limit_m2_0']['D_occ_min_au']}-{sc0['low_mass_limit_m2_0']['D_occ_min_au']} AU (low-mass) or {sc3['dark_1msun_companion']['D_occ_min_au']}-{sc0['dark_1msun_companion']['D_occ_min_au']} AU (1 Msun rem) | M2_min(11.08 yr)={sc0['m2_min_0p5_rhill_mjup']} Mj (0.5 R_H) / {sc0['m2_min_0p4_rhill_mjup']} Mj (0.4 R_H)")
-    print(f"  Raw EpochAstrometry ({ea['n_agis_al_ccds']} AGIS AL CCDs across {ea['n_transits_total']} tr): in-eclipse AL={ea['in_eclipse_from_post_orbit']['wmean_al_mas']:+.4f}±{ea['in_eclipse_from_post_orbit']['werr_al_mas']:.4f} mas (rchi2={ea['in_eclipse_from_post_orbit']['rchi2']}); VIM dchi2={ea['vim_photocenter_null']['wielen_delta_chi2_2dof']} (p={ea['vim_photocenter_null']['wielen_p_value']}); ipd_err 2psi={ea['ipd_error_al_2psi_eclipse_proof']['post_eclipse_only']['frac_2psi_pct']}% post vs {ea['ipd_error_al_2psi_eclipse_proof']['in_eclipse_only']['frac_2psi_pct']}% in-dip")
-    print(f"  Astrometric companion ceilings (7-param acc dchi2={ea['acceleration_7param']['delta_chi2_2dof']}, p={ea['acceleration_7param']['p_value']}): " + ", ".join(f"P={k['P_yr']}yr: M2<{k['m2_3sig_ul_msun']}Msun" for k in ea["keplerian_eclipse_phased_circular_limits"][:4]))
+    print(f"  Raw EpochAstrometry ({ea['n_agis_al_ccds']} AGIS AL CCDs across {ea['n_transits_total']} tr): in-eclipse AL={ea['in_eclipse_from_post_orbit']['wmean_al_mas']:+.4f}±{ea['in_eclipse_from_post_orbit']['werr_al_mas']:.4f} mas (rchi2={ea['in_eclipse_from_post_orbit']['rchi2']}); VIM dchi2={ea['vim_photocenter_null']['wielen_delta_chi2_2dof']} (p={ea['vim_photocenter_null']['wielen_p_value']}, diag 3s<{ea['vim_photocenter_null']['wielen_3sig_diag_noise_ul_mas']}, full 2D rchi2-sc<{ea['vim_photocenter_null']['wielen_3sig_full_2d_outer_rchi2_scaled_ul_mas']} mas)")
+    print(f"  ipd_error_al 2psi Poisson proof: RAW all={ea['ipd_error_al_2psi_eclipse_proof']['all_ccds']['frac_2psi_pct']}% (post={ea['ipd_error_al_2psi_eclipse_proof']['post_eclipse_only']['frac_2psi_pct']}%, ecl={ea['ipd_error_al_2psi_eclipse_proof']['in_eclipse_only']['frac_2psi_pct']}%) -> F^(1/2)-scaled all={ea['ipd_error_al_2psi_eclipse_proof']['poisson_scaled_all_ccds']['frac_2psi_pct']}% ({ea['ipd_error_al_2psi_eclipse_proof']['poisson_scaled_all_ccds']['amp_2psi_mas']} mas)")
+    print(f"  Astrometric companion ceilings (7-param acc dchi2={ea['acceleration_7param']['delta_chi2_2dof']}, p={ea['acceleration_7param']['p_value']}; rchi2-scaled circ [formal] / e=0.5 apastron): " + ", ".join(f"P={k['P_yr']}yr: <{k['m2_3sig_ul_rchi2_scaled_msun']} [{k['m2_3sig_ul_formal_msun']}] (e0.5:<{k['m2_3sig_apastron_e0p5_msun']}) Msun" for k in ea["keplerian_eclipse_phased_circular_limits"][:4]))
     print(f"Wrote verified results -> {HERE / 'results.json'}")
 
     if args.make_plate:

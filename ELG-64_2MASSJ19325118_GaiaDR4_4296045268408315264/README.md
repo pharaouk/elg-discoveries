@@ -1,26 +1,34 @@
-# `ELG-64` — `2MASS J19325118+0817564` (`Gaia DR4 4296045268408315264` / `TIC 27713430`)
+# ELG-64 (`2MASS J19325118+0817564` / `Gaia DR4 4296045268408315264` / `TIC 27713430`)
 
-**Class:** ≥157-Day Strictly Achromatic Super-Eclipse of a Bare, Mature `2.4-Gyr` F5V Main-Sequence Star (`VVV-WIT-08` Main-Sequence Analog)  
-**Coordinates (ICRS, J2017.5):** `RA = 293.21329175°`, `Dec = +8.29900461°` (`l = 45.081°`, `b = -5.305°`, Aquila)  
-**Discovery Date:** 2026-12-16  
-**SkyDex ID:** `elg-64-j193251`
+**Sole All-Sky Gaia DR4 Main-Sequence Strictly Achromatic Super-Eclipse (`≥ 156.7 d`, `≥ 1.213 mag`, `WLS d(BP−RP)/dG = +0.0140 ± 0.0087`, `53.8σ` vs. Fine Dust, `100%` of `P < 11.08 yr` Excluded)**
 
----
+| Parameter | Value |
+|---|---|
+| **Designation** | `ELG-64` (`2MASS J19325118+0817564` / `Gaia DR4 4296045268408315264` / `TIC 27713430`) |
+| **Coordinates (ICRS, J2017.5)** | `RA = 293.21329175°`, `Dec = +8.29900461°` (`l = 45.081°`, `b = -5.305°`) |
+| **Host Star (`ap_xp` + `FLAME`)** | Bare mature **F5V**, `T_eff = 6,525 K`, `log g = 4.016`, `[M/H] = -0.15`, `M_* = 1.40 M_☉`, `R_* = 1.94 R_☉`, `L_* = 6.24 L_☉`, **`age = 2.41 [2.02–2.86] Gyr`** |
+| **Distance & Extinction** | `d_gspphot = 2,715 pc` (bias-corrected `ϖ = 0.3657 ± 0.0246 mas` → `2,735 pc`, `z = -251 pc`); `A_V = 0.95` (`GSP-Phot`) / `0.91` (`StarHorse`) / `0.98` (`IRSA S&F`) |
+| **Baseline Magnitudes** | `G_0 = 15.6761` (`57` post-eclipse transits: raw `MAD = 0.0018`, `σ_MAD = 0.0026 mag`), `BP_0 = 16.0761`, `RP_0 = 15.0853`, `K_s = 14.057 ± 0.069` (`-0.005 mag` vs. bare photosphere) |
+| **Super-Eclipse (`2014.72–2015.15`)** | `18` clean Gaia DR4 transits (`+57` flat = `75` total), duration **`≥ 156.70 d`** (`< 172.63 d` to recovery), **`ΔG_max ≥ +1.2131 ± 0.0048 mag`** (`≥ 67.3%` blocked; `+0.461 mag` past the `0.753 mag` equal-color detached MS+MS EB ceiling) |
+| **Achromaticity (`17` clean dip tr)** | Exact photon-error WLS **`d(BP − RP)/dG = +0.0140 ± 0.0062` formal / `± 0.0087` `rχ²`-scaled** (free-intercept `+0.0037 ± 0.0128`; OLS `ΔBP/ΔRP = 1.0148 ± 0.0085`; boot 95% CI `[0.9948, 1.0366]`) — rejects ISM dust at **`53.8σ` (`75.5σ` formal)** and `1 μm` dust at **`27.3σ`** |
+| **Forensics & Isolation** | `RUWE = 1.066`, `spurious_class = 0`, `0/79` multipeak/blended, `0` BP/RP contaminated/blended, `SEA = 1` component, `0` NSS entries, `SpuriousSignal` scan-angle S/N `1.72` (`G`) / `0.99` (astro), `4–10×` same-DOY repeats flat `≤ 8.0 mmag`, `5.91″` NE neighbor (`G = 14.91, BP−RP = 1.36`) flat `≤ 3.9 mmag` across `19` in-window transits, `EW(Hα) = +0.38 ± 0.23 nm`, `AllSourceRvs` `fraction_emission_lines = 0.0`, `0` H&R23 cluster matches |
+| **16.33-Year Flat Baseline** | `2,369` clean epochs (`76/80` PS1 DR2 + `57` Gaia DR4 + `2,236` `ZTF DR24` through `2025.80`, `0` dips `> 0.15 mag`) exclude **`100.0%` of `P < 11.08 yr`** (`P_min = 11.085 yr`) |
+| **Occulter Scale (`P = 11.08–50 yr`)** | `v_⊥ ≥ 0.52 km/s`, **`D_occ ≳ 0.82–1.35 AU`** (`M_2 ≪ M_*`) or **`0.98–1.62 AU`** (`1.0 M_☉` dark companion); Hill-sphere `M_2 ≳ 66.2 M_Jup` (`0.5 R_Hill`) / `135.1 M_Jup` (`0.4 R_Hill`) at `11.08 yr` (`10.9 / 21.3 M_Jup` at `20 yr`) |
+| **Prior Art** | **`0` hits** (`Zenodo 24912343` ZIP/CSV, Zenodo, OpenAlex, SIMBAD, VSX, VizieR variable/spec catalogs, ALeRCE, SkyDex) |
 
-## Headline Verified Summary
+## Quick Verification
 
-- **Sole main-sequence survivor across Gaia DR4:** Sweeping all 2 billion Gaia DR4 stars for thermodynamically eclipsing-binary-impossible (`ΔG > 0.7526 mag`) and long-duration achromatic blackouts (`G ≤ 17.5`, `trimmed_range ≥ 0.35`, `MAD ≤ 0.015`, `Abbe ≤ 0.35`, `ΔBP/ΔRP ∈ [0.75, 1.32]`, `ϖ/σ_ϖ ≥ 7`, `RUWE ≤ 1.35`, non-short-EB) isolates **`ELG-64` (`1 of 1`)** across the entire sky.
-- **Two-tiered asymmetric `≥ 156.7-day` super-eclipse (`2014.72–2015.15`, `18` clean Gaia DR4 transits):**
-  - **Outer gray shelf (`≥ 34.5 d`):** `+0.1471 ± 0.0031 mag` (`2014-09-21`) → `+0.2078 ± 0.0025 mag` (`2014-10-26`, slope `+0.00171 mag/d`).
-  - **Steep opaque core plunge:** Steady `+0.055–0.064 mag/day` across Dec 4 (`+0.728 → +0.770 mag`), the 8-day gap, and Dec 12 (**`≥ +1.2131 ± 0.0048 mag` [`≥ 67.3%` blocked]**, `+0.461 mag` beyond the detached equal-color MS+MS EB limit) still descending into a 73-day Gaia scan gap; egress `+0.066 mag` on `2015-02-24` (`Day +156.5`), full recovery by `2015-03-12`.
-- **Strict achromaticity (`55.6σ` from fine dust):** Across all `17` simultaneous eclipse transits: `d(BP − RP)/dG = +0.0142 ± 0.0084` (free-intercept `+0.0089 ± 0.0159`; bootstrap 95% CI `[-0.0060, +0.0356]`; deep 11 transits `+0.0135 ± 0.0102`) and `ΔBP/ΔRP = 1.0139 ± 0.0085` — ruling out ISM/fine Mie dust (`+0.48` / `1.85`) at **`55.6σ`** (`98.5σ` in `ΔBP/ΔRP`) and `1 μm` silicate dust (`+0.25`) at **`28.2σ`**.
-- **Bare, mature, isolated `2.41 Gyr` F5V host:** `T_eff = 6,525 K`, `log g = 4.016`, `M_* = 1.40 M_☉`, `R_* = 1.94 R_☉`, `d_gspphot = 2,715 pc` (bias-corrected `2,735 pc`, `z = -251 pc`). `2MASS K_s = 14.057 ± 0.069` matches `GSP-Phot` (`14.062`) to `0.005 mag`; `(H − K_s)_0 = -0.024 ± 0.084`; `AllWISE W1 − W2 = -0.002 ± 0.081` (`W3 > 12.61` non-detection, noting the `5.84″` NE `G = 14.91, W1 = 12.468` neighbor wing); `EW(Hα) = +0.38 ± 0.23 nm`; `0` Hunt & Reffert (2023) open-cluster hits; `0/79` multipeak/blended transits; `AllSource SEA = 1` component; `RUWE = 1.066`; `0` prior-art hits across `Zenodo 24912343`, OpenAlex, SIMBAD, VSX, and SkyDex.
-- **15.35-year flat baseline (`2,190` epochs):** `80` PS1 DR2 (`2009.47–2013.80`), `53` post-eclipse Gaia DR4 (`2015.19–2020.00`, `MAD = 0.0027 mag`), and `2,057` ZTF DR23 (`2018.24–2024.82`, `MAD = 0.014 mag`, `0` dips) exclude **`99.84%`** of periods `P < 10.1 yr` (`a ≳ 5.3 AU`), implying an opaque AU-scale occulter **`D_occ ≳ 1.0–1.4 AU`**.
-
-## Offline Verification
+Run the standalone pure-NumPy offline verifier (requires only `numpy`, passes under `python3 -I`):
 
 ```bash
 python3 -I verify_elg64.py
 ```
 
-Reads frozen `data_bundle.json` (`63 KB`) and regenerates `results.json` using pure NumPy. Pass `--make-plate` to regenerate `figures/figure.webp` and `figures/cutout.webp`.
+Passing `--make-plate` (requires `matplotlib` and `Pillow`) regenerates `figures/figure.webp`.
+
+## Files
+- `verify_elg64.py` — Standalone pure-NumPy offline verification & plate generator
+- `data_bundle.json` — Frozen public archive data (75 Gaia DR4 transits with exact flux errors & `VariEpochFlags`, 80 PS1 DR2 epochs, 2,236 `ZTF DR24` epochs through `2025.80`, `AllSource`/`SpuriousSignal`/`AllSourceRvs`, 2MASS, AllWISE)
+- `results.json` — Complete verified output ledger
+- `figures/cutout.webp` — Annotated `60″ × 60″` Pan-STARRS1 `gri` color cutout
+- `figures/figure.webp` — 4-panel verification plate
